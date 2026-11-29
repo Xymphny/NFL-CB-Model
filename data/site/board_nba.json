@@ -1,413 +1,19 @@
 {
  "league": "nba",
- "generated_at": "2026-11-28T15:44:42Z",
+ "generated_at": "2026-11-29T10:44:38Z",
  "note": "Daily. The model is team-level: it has no injury or minutes layer, so late scratches and rest decisions are not in its price.",
  "slate": {
   "kind": "date",
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "games": [
   {
-   "game_id": "401910046",
-   "home": "WSH",
-   "away": "ORL",
-   "home_name": "Washington Wizards",
-   "away_name": "Orlando Magic",
-   "start": "2026-11-28T22:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "team_level_model": true,
-    "home_rest_days": 3,
-    "home_back_to_back": false,
-    "away_rest_days": 3,
-    "away_back_to_back": false,
-    "key_player": [],
-    "venue": {
-     "name": "Capital One Arena",
-     "city": "Washington",
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "indoors",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "ESPN",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Jamir Watkins",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Justin Champagnie",
-        "position": "F",
-        "status": "Out"
-       },
-       {
-        "player": "Reece Beekman",
-        "position": "G",
-        "status": "Out"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 4
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Colin Castleton",
-        "position": "C",
-        "status": "Out"
-       },
-       {
-        "player": "Izaiyah Nelson",
-        "position": "F",
-        "status": "Out"
-       },
-       {
-        "player": "Jonathan Isaac",
-        "position": "F",
-        "status": "Out"
-       }
-      ],
-      "more": 4,
-      "counts": {
-       "Out": 6,
-       "Day-To-Day": 1
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_rest_days": 3,
-     "home_back_to_back": false,
-     "away_rest_days": 3,
-     "away_back_to_back": false,
-     "in_price": false
-    },
-    "travel": {
-     "away_miles": 758,
-     "in_price": false
-    },
-    "players_link": true
-   },
-   "refusal": null,
-   "model": {
-    "p_home_win": 0.48289,
-    "margin_mean": -0.608,
-    "total_mean": null,
-    "margin_pmf": {
-     "from": -40,
-     "to": 40,
-     "mass": [
-      0.00059,
-      0.00072,
-      0.00087,
-      0.00104,
-      0.00124,
-      0.00148,
-      0.00175,
-      0.00206,
-      0.00242,
-      0.00282,
-      0.00327,
-      0.00378,
-      0.00435,
-      0.00497,
-      0.00565,
-      0.0064,
-      0.00721,
-      0.00808,
-      0.00901,
-      0.01,
-      0.01104,
-      0.01213,
-      0.01326,
-      0.01442,
-      0.01561,
-      0.01681,
-      0.01801,
-      0.01921,
-      0.02038,
-      0.02152,
-      0.0226,
-      0.02363,
-      0.02457,
-      0.02543,
-      0.02619,
-      0.02683,
-      0.02736,
-      0.02776,
-      0.02802,
-      0.02814,
-      0.02813,
-      0.02797,
-      0.02768,
-      0.02726,
-      0.0267,
-      0.02603,
-      0.02525,
-      0.02438,
-      0.02341,
-      0.02237,
-      0.02127,
-      0.02013,
-      0.01895,
-      0.01775,
-      0.01655,
-      0.01535,
-      0.01417,
-      0.01301,
-      0.01189,
-      0.01081,
-      0.00978,
-      0.0088,
-      0.00788,
-      0.00703,
-      0.00623,
-      0.0055,
-      0.00483,
-      0.00422,
-      0.00367,
-      0.00317,
-      0.00273,
-      0.00234,
-      0.00199,
-      0.00169,
-      0.00143,
-      0.0012,
-      0.001,
-      0.00083,
-      0.00069,
-      0.00057,
-      0.00046
-     ],
-     "binned": true,
-     "tail_below": 0.00243,
-     "tail_above": 0.00186,
-     "key_numbers": []
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: no totals model has been graded."
-    }
-   },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/wsh.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/orl.png"
-  },
-  {
-   "game_id": "401910047",
-   "home": "CHA",
-   "away": "BKN",
-   "home_name": "Charlotte Hornets",
-   "away_name": "Brooklyn Nets",
-   "start": "2026-11-28T23:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "team_level_model": true,
-    "home_rest_days": 2,
-    "home_back_to_back": false,
-    "away_rest_days": 0,
-    "away_back_to_back": true,
-    "key_player": [],
-    "venue": {
-     "name": "Spectrum Center",
-     "city": "Charlotte",
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "indoors",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "ESPN",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Dennis Schroder",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Grayson Allen",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Kon Knueppel",
-        "position": "G",
-        "status": "Out"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 3,
-       "Day-To-Day": 1
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Nolan Traore",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Moritz Wagner",
-        "position": "C",
-        "status": "Day-To-Day"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Out": 1,
-       "Day-To-Day": 1
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_rest_days": 2,
-     "home_back_to_back": false,
-     "away_rest_days": 0,
-     "away_back_to_back": true,
-     "in_price": false
-    },
-    "travel": {
-     "away_miles": 587,
-     "in_price": false
-    },
-    "players_link": true
-   },
-   "refusal": null,
-   "model": {
-    "p_home_win": 0.68852,
-    "margin_mean": 6.965,
-    "total_mean": null,
-    "margin_pmf": {
-     "from": -40,
-     "to": 40,
-     "mass": [
-      0.00012,
-      0.00015,
-      0.00018,
-      0.00023,
-      0.00028,
-      0.00035,
-      0.00043,
-      0.00053,
-      0.00064,
-      0.00078,
-      0.00094,
-      0.00112,
-      0.00134,
-      0.00159,
-      0.00188,
-      0.00221,
-      0.00259,
-      0.00301,
-      0.00348,
-      0.00402,
-      0.0046,
-      0.00525,
-      0.00596,
-      0.00674,
-      0.00757,
-      0.00847,
-      0.00942,
-      0.01043,
-      0.0115,
-      0.0126,
-      0.01375,
-      0.01492,
-      0.01612,
-      0.01732,
-      0.01852,
-      0.01971,
-      0.02087,
-      0.02199,
-      0.02305,
-      0.02404,
-      0.02495,
-      0.02577,
-      0.02648,
-      0.02707,
-      0.02755,
-      0.02789,
-      0.02809,
-      0.02815,
-      0.02808,
-      0.02787,
-      0.02752,
-      0.02704,
-      0.02643,
-      0.02571,
-      0.02489,
-      0.02397,
-      0.02298,
-      0.02191,
-      0.02079,
-      0.01963,
-      0.01844,
-      0.01724,
-      0.01604,
-      0.01484,
-      0.01367,
-      0.01253,
-      0.01142,
-      0.01036,
-      0.00935,
-      0.0084,
-      0.00751,
-      0.00668,
-      0.00591,
-      0.00521,
-      0.00456,
-      0.00398,
-      0.00345,
-      0.00298,
-      0.00256,
-      0.00219,
-      0.00186
-     ],
-     "binned": true,
-     "tail_below": 0.0004,
-     "tail_above": 0.00896,
-     "key_numbers": []
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: no totals model has been graded."
-    }
-   },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/cha.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bkn.png"
-  },
-  {
-   "game_id": "401910048",
-   "home": "CHI",
-   "away": "IND",
-   "home_name": "Chicago Bulls",
-   "away_name": "Indiana Pacers",
-   "start": "2026-11-29T01:00:00Z",
+   "game_id": "401910054",
+   "home": "CLE",
+   "away": "MIA",
+   "home_name": "Cleveland Cavaliers",
+   "away_name": "Miami Heat",
+   "start": "2026-11-29T20:30:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
@@ -416,17 +22,10 @@
     "home_back_to_back": false,
     "away_rest_days": 1,
     "away_back_to_back": true,
-    "key_player": [
-     {
-      "team": "CHI",
-      "role": "starter",
-      "text": "Norman Powell Out",
-      "source": "ESPN injury report"
-     }
-    ],
+    "key_player": [],
     "venue": {
-     "name": "United Center",
-     "city": "Chicago",
+     "name": "Rocket Arena",
+     "city": "Cleveland",
      "neutral": false,
      "in_price": false
     },
@@ -443,18 +42,570 @@
       "status": "reported",
       "shown": [
        {
-        "player": "Caleb Wilson",
+        "player": "Evan Mobley",
+        "position": "C",
+        "status": "Out"
+       },
+       {
+        "player": "Nae'Qwan Tomlin",
+        "position": "F",
+        "status": "Out"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 2
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [],
+      "more": 0,
+      "counts": {}
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 3,
+     "home_back_to_back": false,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 404,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "model": {
+    "p_home_win": 0.49774,
+    "margin_mean": -0.08,
+    "total_mean": null,
+    "margin_pmf": {
+     "from": -40,
+     "to": 40,
+     "mass": [
+      0.00053,
+      0.00065,
+      0.00078,
+      0.00094,
+      0.00113,
+      0.00135,
+      0.0016,
+      0.00189,
+      0.00223,
+      0.0026,
+      0.00303,
+      0.00351,
+      0.00404,
+      0.00463,
+      0.00528,
+      0.006,
+      0.00677,
+      0.00761,
+      0.00851,
+      0.00947,
+      0.01048,
+      0.01155,
+      0.01265,
+      0.0138,
+      0.01498,
+      0.01617,
+      0.01738,
+      0.01858,
+      0.01976,
+      0.02092,
+      0.02204,
+      0.02309,
+      0.02408,
+      0.02499,
+      0.0258,
+      0.02651,
+      0.0271,
+      0.02756,
+      0.0279,
+      0.0281,
+      0.02815,
+      0.02807,
+      0.02785,
+      0.0275,
+      0.02701,
+      0.0264,
+      0.02568,
+      0.02485,
+      0.02393,
+      0.02293,
+      0.02186,
+      0.02074,
+      0.01958,
+      0.01839,
+      0.01718,
+      0.01598,
+      0.01479,
+      0.01362,
+      0.01247,
+      0.01137,
+      0.01031,
+      0.00931,
+      0.00836,
+      0.00747,
+      0.00664,
+      0.00588,
+      0.00518,
+      0.00453,
+      0.00395,
+      0.00343,
+      0.00296,
+      0.00254,
+      0.00217,
+      0.00185,
+      0.00156,
+      0.00131,
+      0.0011,
+      0.00092,
+      0.00076,
+      0.00063,
+      0.00052
+     ],
+     "binned": true,
+     "tail_below": 0.00216,
+     "tail_above": 0.00209,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: no totals model has been graded."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/cle.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mia.png"
+  },
+  {
+   "game_id": "401910051",
+   "home": "MEM",
+   "away": "LAL",
+   "home_name": "Memphis Grizzlies",
+   "away_name": "Los Angeles Lakers",
+   "start": "2026-11-29T21:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 1,
+    "home_back_to_back": true,
+    "away_rest_days": 1,
+    "away_back_to_back": true,
+    "key_player": [
+     {
+      "team": "MEM",
+      "role": "starter",
+      "text": "Cameron Boozer Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "FedExForum",
+     "city": "Memphis",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Cameron Boozer",
         "position": "F",
         "status": "Out"
        },
        {
-        "player": "Norman Powell",
-        "position": "G",
+        "player": "GG Jackson",
+        "position": "F",
         "status": "Out"
        },
        {
-        "player": "Jalen Smith",
+        "player": "Jerami Grant",
         "position": "F",
+        "status": "Out"
+       }
+      ],
+      "more": 4,
+      "counts": {
+       "Out": 5,
+       "Day-To-Day": 2
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [],
+      "more": 0,
+      "counts": {}
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 1,
+     "home_back_to_back": true,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 632,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "model": {
+    "p_home_win": 0.54643,
+    "margin_mean": 1.652,
+    "total_mean": null,
+    "margin_pmf": {
+     "from": -40,
+     "to": 40,
+     "mass": [
+      0.00037,
+      0.00046,
+      0.00056,
+      0.00068,
+      0.00082,
+      0.00099,
+      0.00119,
+      0.00142,
+      0.00168,
+      0.00198,
+      0.00232,
+      0.00271,
+      0.00315,
+      0.00364,
+      0.00419,
+      0.0048,
+      0.00547,
+      0.0062,
+      0.00699,
+      0.00784,
+      0.00876,
+      0.00973,
+      0.01076,
+      0.01184,
+      0.01296,
+      0.01411,
+      0.0153,
+      0.0165,
+      0.0177,
+      0.0189,
+      0.02008,
+      0.02122,
+      0.02232,
+      0.02337,
+      0.02433,
+      0.02522,
+      0.026,
+      0.02668,
+      0.02723,
+      0.02767,
+      0.02796,
+      0.02813,
+      0.02815,
+      0.02803,
+      0.02777,
+      0.02738,
+      0.02686,
+      0.02622,
+      0.02547,
+      0.02461,
+      0.02367,
+      0.02265,
+      0.02157,
+      0.02043,
+      0.01926,
+      0.01807,
+      0.01686,
+      0.01566,
+      0.01447,
+      0.01331,
+      0.01218,
+      0.01108,
+      0.01004,
+      0.00905,
+      0.00812,
+      0.00724,
+      0.00643,
+      0.00568,
+      0.005,
+      0.00437,
+      0.00381,
+      0.0033,
+      0.00284,
+      0.00244,
+      0.00208,
+      0.00177,
+      0.00149,
+      0.00125,
+      0.00105,
+      0.00087,
+      0.00072
+     ],
+     "binned": true,
+     "tail_below": 0.00146,
+     "tail_above": 0.00305,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: no totals model has been graded."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mem.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/lal.png"
+  },
+  {
+   "game_id": "401910052",
+   "home": "SA",
+   "away": "BOS",
+   "home_name": "San Antonio Spurs",
+   "away_name": "Boston Celtics",
+   "start": "2026-11-29T21:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 1,
+    "home_back_to_back": true,
+    "away_rest_days": 1,
+    "away_back_to_back": true,
+    "key_player": [],
+    "venue": {
+     "name": "Frost Bank Center",
+     "city": "San Antonio",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Jayden Quaintance",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Tobias Harris",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Keldon Johnson",
+        "position": "F",
+        "status": "Day-To-Day"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 2,
+       "Day-To-Day": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Mitchell Robinson",
+        "position": "C",
+        "status": "Out"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 1,
+     "home_back_to_back": true,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 1765,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "model": {
+    "p_home_win": 0.60291,
+    "margin_mean": 3.696,
+    "total_mean": null,
+    "margin_pmf": {
+     "from": -40,
+     "to": 40,
+     "mass": [
+      0.00024,
+      0.0003,
+      0.00037,
+      0.00046,
+      0.00056,
+      0.00068,
+      0.00082,
+      0.00098,
+      0.00118,
+      0.0014,
+      0.00167,
+      0.00196,
+      0.00231,
+      0.00269,
+      0.00313,
+      0.00362,
+      0.00417,
+      0.00477,
+      0.00544,
+      0.00616,
+      0.00695,
+      0.00781,
+      0.00872,
+      0.00969,
+      0.01071,
+      0.01179,
+      0.01291,
+      0.01406,
+      0.01524,
+      0.01644,
+      0.01765,
+      0.01885,
+      0.02003,
+      0.02117,
+      0.02228,
+      0.02332,
+      0.02429,
+      0.02518,
+      0.02597,
+      0.02665,
+      0.02721,
+      0.02765,
+      0.02795,
+      0.02812,
+      0.02815,
+      0.02804,
+      0.02779,
+      0.0274,
+      0.02689,
+      0.02625,
+      0.0255,
+      0.02465,
+      0.02371,
+      0.0227,
+      0.02161,
+      0.02048,
+      0.01931,
+      0.01812,
+      0.01691,
+      0.01571,
+      0.01452,
+      0.01336,
+      0.01222,
+      0.01113,
+      0.01009,
+      0.00909,
+      0.00816,
+      0.00728,
+      0.00647,
+      0.00572,
+      0.00503,
+      0.0044,
+      0.00383,
+      0.00332,
+      0.00286,
+      0.00245,
+      0.00209,
+      0.00178,
+      0.0015,
+      0.00126,
+      0.00106
+     ],
+     "binned": true,
+     "tail_below": 0.00091,
+     "tail_above": 0.00469,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: no totals model has been graded."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/sa.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bos.png"
+  },
+  {
+   "game_id": "401910053",
+   "home": "UTAH",
+   "away": "PHX",
+   "home_name": "Utah Jazz",
+   "away_name": "Phoenix Suns",
+   "start": "2026-11-29T22:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 1,
+    "home_back_to_back": true,
+    "away_rest_days": 1,
+    "away_back_to_back": true,
+    "key_player": [],
+    "venue": {
+     "name": "Delta Center",
+     "city": "Salt Lake City",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Jaren Jackson Jr.",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Lauri Markkanen",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Mo Bamba",
+        "position": "C",
         "status": "Day-To-Day"
        }
       ],
@@ -468,219 +619,14 @@
       "status": "reported",
       "shown": [
        {
-        "player": "Ben Sheppard",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "T.J. McConnell",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Tyrese Haliburton",
-        "position": "G",
+        "player": "Mark Williams",
+        "position": "C",
         "status": "Out"
        }
       ],
       "more": 0,
       "counts": {
-       "Out": 3
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_rest_days": 3,
-     "home_back_to_back": false,
-     "away_rest_days": 1,
-     "away_back_to_back": true,
-     "in_price": false
-    },
-    "travel": {
-     "away_miles": 165,
-     "in_price": false
-    },
-    "players_link": true
-   },
-   "refusal": null,
-   "model": {
-    "p_home_win": 0.57953,
-    "margin_mean": 2.843,
-    "total_mean": null,
-    "margin_pmf": {
-     "from": -40,
-     "to": 40,
-     "mass": [
-      0.00029,
-      0.00036,
-      0.00044,
-      0.00054,
-      0.00066,
-      0.0008,
-      0.00096,
-      0.00115,
-      0.00137,
-      0.00162,
-      0.00192,
-      0.00225,
-      0.00263,
-      0.00306,
-      0.00355,
-      0.00408,
-      0.00468,
-      0.00534,
-      0.00605,
-      0.00683,
-      0.00768,
-      0.00858,
-      0.00954,
-      0.01056,
-      0.01163,
-      0.01274,
-      0.01389,
-      0.01507,
-      0.01627,
-      0.01747,
-      0.01867,
-      0.01985,
-      0.02101,
-      0.02212,
-      0.02317,
-      0.02416,
-      0.02506,
-      0.02586,
-      0.02656,
-      0.02714,
-      0.02759,
-      0.02792,
-      0.02811,
-      0.02815,
-      0.02806,
-      0.02783,
-      0.02746,
-      0.02697,
-      0.02635,
-      0.02562,
-      0.02478,
-      0.02386,
-      0.02285,
-      0.02178,
-      0.02065,
-      0.01949,
-      0.01829,
-      0.01709,
-      0.01589,
-      0.0147,
-      0.01353,
-      0.01239,
-      0.01129,
-      0.01024,
-      0.00923,
-      0.00829,
-      0.00741,
-      0.00658,
-      0.00582,
-      0.00512,
-      0.00449,
-      0.00391,
-      0.00339,
-      0.00292,
-      0.00251,
-      0.00214,
-      0.00182,
-      0.00154,
-      0.0013,
-      0.00109,
-      0.0009
-     ],
-     "binned": true,
-     "tail_below": 0.00111,
-     "tail_above": 0.00393,
-     "key_numbers": []
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: no totals model has been graded."
-    }
-   },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/chi.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/ind.png"
-  },
-  {
-   "game_id": "401910049",
-   "home": "MIL",
-   "away": "OKC",
-   "home_name": "Milwaukee Bucks",
-   "away_name": "Oklahoma City Thunder",
-   "start": "2026-11-29T01:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "team_level_model": true,
-    "home_rest_days": 1,
-    "home_back_to_back": true,
-    "away_rest_days": 3,
-    "away_back_to_back": false,
-    "key_player": [
-     {
-      "team": "OKC",
-      "role": "starter",
-      "text": "Aday Mara Out",
-      "source": "ESPN injury report"
-     }
-    ],
-    "venue": {
-     "name": "Fiserv Forum",
-     "city": "Milwaukee",
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "indoors",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "ESPN",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Kasparas Jakucionis",
-        "position": "G",
-        "status": "Day-To-Day"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Day-To-Day": 1
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Aday Mara",
-        "position": "C",
-        "status": "Out"
-       },
-       {
-        "player": "Cason Wallace",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Chet Holmgren",
-        "position": "C",
-        "status": "Out"
-       }
-      ],
-      "more": 4,
-      "counts": {
-       "Out": 7
+       "Out": 1
       }
      },
      "counts_only": false
@@ -688,110 +634,110 @@
     "rest": {
      "home_rest_days": 1,
      "home_back_to_back": true,
-     "away_rest_days": 3,
-     "away_back_to_back": false,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
      "in_price": false
     },
     "travel": {
-     "away_miles": 733,
+     "away_miles": 505,
      "in_price": false
     },
     "players_link": true
    },
    "refusal": null,
    "model": {
-    "p_home_win": 0.26424,
-    "margin_mean": -8.93,
+    "p_home_win": 0.39371,
+    "margin_mean": -3.82,
     "total_mean": null,
     "margin_pmf": {
      "from": -40,
      "to": 40,
      "mass": [
-      0.00254,
-      0.00296,
-      0.00343,
-      0.00396,
-      0.00454,
-      0.00518,
-      0.00589,
-      0.00665,
-      0.00748,
-      0.00837,
-      0.00932,
-      0.01032,
-      0.01138,
-      0.01249,
-      0.01363,
-      0.0148,
-      0.01599,
-      0.0172,
-      0.0184,
-      0.01959,
-      0.02075,
-      0.02187,
-      0.02294,
-      0.02394,
-      0.02486,
-      0.02569,
-      0.02641,
-      0.02702,
-      0.0275,
-      0.02786,
-      0.02807,
+      0.00108,
+      0.00129,
+      0.00153,
+      0.00182,
+      0.00214,
+      0.0025,
+      0.00291,
+      0.00338,
+      0.0039,
+      0.00447,
+      0.00511,
+      0.00581,
+      0.00656,
+      0.00739,
+      0.00827,
+      0.00921,
+      0.01021,
+      0.01126,
+      0.01236,
+      0.0135,
+      0.01467,
+      0.01586,
+      0.01706,
+      0.01827,
+      0.01946,
+      0.02062,
+      0.02175,
+      0.02283,
+      0.02383,
+      0.02476,
+      0.0256,
+      0.02634,
+      0.02696,
+      0.02745,
+      0.02782,
+      0.02806,
       0.02815,
-      0.02809,
-      0.0279,
-      0.02756,
-      0.02709,
-      0.0265,
-      0.02579,
-      0.02498,
-      0.02407,
-      0.02308,
-      0.02203,
-      0.02091,
-      0.01975,
-      0.01857,
-      0.01737,
-      0.01616,
-      0.01497,
-      0.01379,
-      0.01264,
-      0.01153,
-      0.01047,
-      0.00946,
-      0.0085,
-      0.0076,
-      0.00676,
-      0.00599,
-      0.00528,
-      0.00463,
-      0.00404,
-      0.0035,
-      0.00303,
-      0.0026,
-      0.00222,
-      0.00189,
-      0.0016,
-      0.00135,
-      0.00113,
-      0.00094,
-      0.00078,
-      0.00065,
-      0.00053,
-      0.00043,
-      0.00035,
+      0.02811,
+      0.02792,
+      0.0276,
+      0.02715,
+      0.02657,
+      0.02588,
+      0.02508,
+      0.02418,
+      0.0232,
+      0.02214,
+      0.02103,
+      0.01988,
+      0.0187,
+      0.0175,
+      0.01629,
+      0.0151,
+      0.01392,
+      0.01277,
+      0.01165,
+      0.01058,
+      0.00957,
+      0.0086,
+      0.0077,
+      0.00685,
+      0.00607,
+      0.00535,
+      0.00469,
+      0.0041,
+      0.00356,
+      0.00307,
+      0.00264,
+      0.00226,
+      0.00193,
+      0.00163,
+      0.00137,
+      0.00115,
+      0.00096,
+      0.0008,
+      0.00066,
+      0.00054,
+      0.00044,
+      0.00036,
       0.00029,
-      0.00023,
-      0.00018,
-      0.00015,
-      0.00012,
-      9e-05,
-      7e-05
+      0.00024
      ],
      "binned": true,
-     "tail_below": 0.01292,
-     "tail_above": 0.00024,
+     "tail_below": 0.00481,
+     "tail_above": 0.00088,
      "key_numbers": []
     },
     "totals": {
@@ -799,35 +745,35 @@
      "reason": "Not priced: no totals model has been graded."
     }
    },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mil.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/okc.png"
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/phx.png"
   },
   {
-   "game_id": "401910050",
-   "home": "HOU",
-   "away": "PHI",
-   "home_name": "Houston Rockets",
-   "away_name": "Philadelphia 76ers",
-   "start": "2026-11-29T01:30:00Z",
+   "game_id": "401910055",
+   "home": "DET",
+   "away": "ORL",
+   "home_name": "Detroit Pistons",
+   "away_name": "Orlando Magic",
+   "start": "2026-11-29T23:00:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
     "team_level_model": true,
-    "home_rest_days": 3,
-    "home_back_to_back": false,
+    "home_rest_days": 1,
+    "home_back_to_back": true,
     "away_rest_days": 1,
     "away_back_to_back": true,
     "key_player": [
      {
-      "team": "PHI",
+      "team": "DET",
       "role": "starter",
-      "text": "Jaylen Brown Out; Joel Embiid Out; LeBron James Out",
+      "text": "Cade Cunningham Out",
       "source": "ESPN injury report"
      }
     ],
     "venue": {
-     "name": "Toyota Center (Houston)",
-     "city": "Houston",
+     "name": "Little Caesars Arena",
+     "city": "Detroit",
      "neutral": false,
      "in_price": false
     },
@@ -844,13 +790,230 @@
       "status": "reported",
       "shown": [
        {
-        "player": "Steven Adams",
-        "position": "C",
-        "status": "Day-To-Day"
+        "player": "Cade Cunningham",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Duncan Robinson",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Ebuka Okorie",
+        "position": "G",
+        "status": "Out"
        }
       ],
-      "more": 0,
+      "more": 2,
       "counts": {
+       "Out": 5
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Izaiyah Nelson",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Jonathan Isaac",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Noah Penda",
+        "position": "F",
+        "status": "Out"
+       }
+      ],
+      "more": 3,
+      "counts": {
+       "Out": 4,
+       "Day-To-Day": 2
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 1,
+     "home_back_to_back": true,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 394,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "model": {
+    "p_home_win": 0.73261,
+    "margin_mean": 8.793,
+    "total_mean": null,
+    "margin_pmf": {
+     "from": -40,
+     "to": 40,
+     "mass": [
+      7e-05,
+      0.0001,
+      0.00012,
+      0.00015,
+      0.00019,
+      0.00024,
+      0.00029,
+      0.00036,
+      0.00045,
+      0.00055,
+      0.00066,
+      0.0008,
+      0.00097,
+      0.00116,
+      0.00138,
+      0.00164,
+      0.00193,
+      0.00227,
+      0.00265,
+      0.00309,
+      0.00357,
+      0.00411,
+      0.00471,
+      0.00537,
+      0.00609,
+      0.00687,
+      0.00772,
+      0.00863,
+      0.00959,
+      0.01061,
+      0.01168,
+      0.0128,
+      0.01395,
+      0.01513,
+      0.01633,
+      0.01753,
+      0.01873,
+      0.01991,
+      0.02106,
+      0.02217,
+      0.02322,
+      0.0242,
+      0.0251,
+      0.0259,
+      0.02659,
+      0.02716,
+      0.02761,
+      0.02793,
+      0.02811,
+      0.02815,
+      0.02805,
+      0.02782,
+      0.02744,
+      0.02694,
+      0.02632,
+      0.02558,
+      0.02474,
+      0.02381,
+      0.0228,
+      0.02172,
+      0.02059,
+      0.01943,
+      0.01824,
+      0.01703,
+      0.01583,
+      0.01464,
+      0.01347,
+      0.01233,
+      0.01124,
+      0.01018,
+      0.00919,
+      0.00825,
+      0.00736,
+      0.00654,
+      0.00579,
+      0.00509,
+      0.00446,
+      0.00388,
+      0.00336,
+      0.0029,
+      0.00249
+     ],
+     "binned": true,
+     "tail_below": 0.00025,
+     "tail_above": 0.01261,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: no totals model has been graded."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/det.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/orl.png"
+  },
+  {
+   "game_id": "401910056",
+   "home": "NY",
+   "away": "ATL",
+   "home_name": "New York Knicks",
+   "away_name": "Atlanta Hawks",
+   "start": "2026-11-29T23:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 1,
+    "home_back_to_back": true,
+    "away_rest_days": 1,
+    "away_back_to_back": true,
+    "key_player": [
+     {
+      "team": "NY",
+      "role": "starter",
+      "text": "OG Anunoby Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Madison Square Garden",
+     "city": "New York",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Andre Drummond",
+        "position": "C",
+        "status": "Out"
+       },
+       {
+        "player": "Jordan Clarkson",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Miles McBride",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 4,
        "Day-To-Day": 1
       }
      },
@@ -858,18 +1021,818 @@
       "status": "reported",
       "shown": [
        {
-        "player": "Ariel Hukporti",
-        "position": "C",
+        "player": "Asa Newell",
+        "position": "F",
         "status": "Out"
        },
        {
-        "player": "Jaylen Brown",
+        "player": "CJ McCollum",
         "position": "G",
         "status": "Out"
        },
        {
-        "player": "Joel Embiid",
+        "player": "Henri Veesaar",
         "position": "C",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 5
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 1,
+     "home_back_to_back": true,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 190,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "model": {
+    "p_home_win": 0.61613,
+    "margin_mean": 4.184,
+    "total_mean": null,
+    "margin_pmf": {
+     "from": -40,
+     "to": 40,
+     "mass": [
+      0.00022,
+      0.00027,
+      0.00033,
+      0.00041,
+      0.0005,
+      0.00062,
+      0.00075,
+      0.0009,
+      0.00108,
+      0.00129,
+      0.00153,
+      0.00181,
+      0.00213,
+      0.0025,
+      0.00291,
+      0.00338,
+      0.00389,
+      0.00447,
+      0.00511,
+      0.0058,
+      0.00656,
+      0.00738,
+      0.00827,
+      0.00921,
+      0.01021,
+      0.01126,
+      0.01236,
+      0.0135,
+      0.01466,
+      0.01586,
+      0.01706,
+      0.01826,
+      0.01945,
+      0.02062,
+      0.02175,
+      0.02282,
+      0.02383,
+      0.02476,
+      0.0256,
+      0.02633,
+      0.02695,
+      0.02745,
+      0.02782,
+      0.02806,
+      0.02815,
+      0.02811,
+      0.02792,
+      0.0276,
+      0.02715,
+      0.02657,
+      0.02588,
+      0.02508,
+      0.02418,
+      0.0232,
+      0.02215,
+      0.02104,
+      0.01989,
+      0.0187,
+      0.0175,
+      0.0163,
+      0.0151,
+      0.01392,
+      0.01277,
+      0.01166,
+      0.01059,
+      0.00957,
+      0.00861,
+      0.0077,
+      0.00686,
+      0.00607,
+      0.00535,
+      0.0047,
+      0.0041,
+      0.00356,
+      0.00308,
+      0.00265,
+      0.00226,
+      0.00193,
+      0.00163,
+      0.00138,
+      0.00115
+     ],
+     "binned": true,
+     "tail_below": 0.0008,
+     "tail_above": 0.00518,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: no totals model has been graded."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/ny.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/atl.png"
+  },
+  {
+   "game_id": "401910057",
+   "home": "TOR",
+   "away": "DEN",
+   "home_name": "Toronto Raptors",
+   "away_name": "Denver Nuggets",
+   "start": "2026-11-29T23:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 1,
+    "home_back_to_back": true,
+    "away_rest_days": 1,
+    "away_back_to_back": true,
+    "key_player": [
+     {
+      "team": "TOR",
+      "role": "starter",
+      "text": "RJ Barrett Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Scotiabank Arena",
+     "city": "Toronto",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Kawhi Leonard",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "RJ Barrett",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Collin Murray-Boyles",
+        "position": "F",
+        "status": "Day-To-Day"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 2,
+       "Day-To-Day": 3
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [],
+      "more": 0,
+      "counts": {}
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 1,
+     "home_back_to_back": true,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 1665,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "model": {
+    "p_home_win": 0.50396,
+    "margin_mean": 0.141,
+    "total_mean": null,
+    "margin_pmf": {
+     "from": -40,
+     "to": 40,
+     "mass": [
+      0.00051,
+      0.00062,
+      0.00075,
+      0.00091,
+      0.00109,
+      0.0013,
+      0.00155,
+      0.00183,
+      0.00215,
+      0.00252,
+      0.00293,
+      0.0034,
+      0.00392,
+      0.0045,
+      0.00513,
+      0.00583,
+      0.0066,
+      0.00742,
+      0.00831,
+      0.00925,
+      0.01025,
+      0.01131,
+      0.01241,
+      0.01355,
+      0.01472,
+      0.01591,
+      0.01711,
+      0.01831,
+      0.0195,
+      0.02067,
+      0.02179,
+      0.02287,
+      0.02387,
+      0.0248,
+      0.02563,
+      0.02636,
+      0.02698,
+      0.02747,
+      0.02784,
+      0.02806,
+      0.02815,
+      0.0281,
+      0.02791,
+      0.02759,
+      0.02713,
+      0.02655,
+      0.02585,
+      0.02504,
+      0.02414,
+      0.02316,
+      0.0221,
+      0.02099,
+      0.01984,
+      0.01865,
+      0.01745,
+      0.01625,
+      0.01505,
+      0.01387,
+      0.01272,
+      0.01161,
+      0.01054,
+      0.00953,
+      0.00857,
+      0.00766,
+      0.00682,
+      0.00604,
+      0.00532,
+      0.00467,
+      0.00407,
+      0.00354,
+      0.00306,
+      0.00263,
+      0.00225,
+      0.00191,
+      0.00162,
+      0.00137,
+      0.00114,
+      0.00096,
+      0.00079,
+      0.00066,
+      0.00054
+     ],
+     "binned": true,
+     "tail_below": 0.00206,
+     "tail_above": 0.00219,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: no totals model has been graded."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/tor.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/den.png"
+  },
+  {
+   "game_id": "401910058",
+   "home": "POR",
+   "away": "NO",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "New Orleans Pelicans",
+   "start": "2026-11-29T23:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 1,
+    "home_back_to_back": true,
+    "away_rest_days": 1,
+    "away_back_to_back": true,
+    "key_player": [
+     {
+      "team": "POR",
+      "role": "starter",
+      "text": "Damian Lillard Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Moda Center",
+     "city": "Portland",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Chris Youngblood",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Damian Lillard",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Ja Morant",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 3,
+      "counts": {
+       "Out": 6
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Bennedict Mathurin",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Dejounte Murray",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Julian Reese",
+        "position": "F",
+        "status": "Day-To-Day"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 2,
+       "Day-To-Day": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 1,
+     "home_back_to_back": true,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 830,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "model": {
+    "p_home_win": 0.83939,
+    "margin_mean": 14.052,
+    "total_mean": null,
+    "margin_pmf": {
+     "from": -40,
+     "to": 40,
+     "mass": [
+      2e-05,
+      3e-05,
+      3e-05,
+      4e-05,
+      5e-05,
+      7e-05,
+      9e-05,
+      0.00011,
+      0.00014,
+      0.00018,
+      0.00022,
+      0.00028,
+      0.00034,
+      0.00042,
+      0.00052,
+      0.00063,
+      0.00076,
+      0.00092,
+      0.00111,
+      0.00132,
+      0.00157,
+      0.00185,
+      0.00218,
+      0.00255,
+      0.00297,
+      0.00344,
+      0.00397,
+      0.00455,
+      0.00519,
+      0.0059,
+      0.00667,
+      0.0075,
+      0.00839,
+      0.00934,
+      0.01034,
+      0.0114,
+      0.01251,
+      0.01365,
+      0.01482,
+      0.01601,
+      0.01722,
+      0.01842,
+      0.01961,
+      0.02077,
+      0.02189,
+      0.02296,
+      0.02396,
+      0.02487,
+      0.0257,
+      0.02642,
+      0.02703,
+      0.02751,
+      0.02786,
+      0.02808,
+      0.02815,
+      0.02809,
+      0.02789,
+      0.02755,
+      0.02708,
+      0.02649,
+      0.02578,
+      0.02497,
+      0.02406,
+      0.02307,
+      0.02201,
+      0.02089,
+      0.01973,
+      0.01855,
+      0.01734,
+      0.01614,
+      0.01494,
+      0.01377,
+      0.01262,
+      0.01152,
+      0.01045,
+      0.00944,
+      0.00848,
+      0.00759,
+      0.00675,
+      0.00598,
+      0.00526
+     ],
+     "binned": true,
+     "tail_below": 6e-05,
+     "tail_above": 0.03096,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: no totals model has been graded."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/por.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/no.png"
+  },
+  {
+   "game_id": "401910059",
+   "home": "GS",
+   "away": "LAC",
+   "home_name": "Golden State Warriors",
+   "away_name": "LA Clippers",
+   "start": "2026-11-30T01:30:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 2,
+    "home_back_to_back": false,
+    "away_rest_days": 2,
+    "away_back_to_back": false,
+    "key_player": [],
+    "venue": {
+     "name": "Chase Center",
+     "city": "San Francisco",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Jimmy Butler III",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Kristaps Porzingis",
+        "position": "C",
+        "status": "Out"
+       },
+       {
+        "player": "Moses Moody",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 4,
+       "Day-To-Day": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Bradley Beal",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Jordan Miller",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Yanic Konan Niederhauser",
+        "position": "C",
+        "status": "Day-To-Day"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 2,
+       "Day-To-Day": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 2,
+     "home_back_to_back": false,
+     "away_rest_days": 2,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 348,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "model": {
+    "p_home_win": 0.61263,
+    "margin_mean": 4.054,
+    "total_mean": null,
+    "margin_pmf": {
+     "from": -40,
+     "to": 40,
+     "mass": [
+      0.00022,
+      0.00028,
+      0.00034,
+      0.00042,
+      0.00052,
+      0.00063,
+      0.00076,
+      0.00092,
+      0.00111,
+      0.00132,
+      0.00157,
+      0.00185,
+      0.00218,
+      0.00255,
+      0.00297,
+      0.00344,
+      0.00397,
+      0.00455,
+      0.00519,
+      0.0059,
+      0.00666,
+      0.00749,
+      0.00839,
+      0.00934,
+      0.01034,
+      0.0114,
+      0.0125,
+      0.01365,
+      0.01482,
+      0.01601,
+      0.01722,
+      0.01842,
+      0.01961,
+      0.02077,
+      0.02189,
+      0.02296,
+      0.02396,
+      0.02487,
+      0.0257,
+      0.02642,
+      0.02703,
+      0.02751,
+      0.02786,
+      0.02808,
+      0.02815,
+      0.02809,
+      0.02789,
+      0.02755,
+      0.02708,
+      0.02649,
+      0.02578,
+      0.02497,
+      0.02406,
+      0.02307,
+      0.02201,
+      0.02089,
+      0.01973,
+      0.01855,
+      0.01735,
+      0.01614,
+      0.01495,
+      0.01377,
+      0.01263,
+      0.01152,
+      0.01045,
+      0.00944,
+      0.00849,
+      0.00759,
+      0.00675,
+      0.00598,
+      0.00527,
+      0.00462,
+      0.00403,
+      0.00349,
+      0.00302,
+      0.00259,
+      0.00222,
+      0.00189,
+      0.0016,
+      0.00135,
+      0.00113
+     ],
+     "binned": true,
+     "tail_below": 0.00083,
+     "tail_above": 0.00505,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: no totals model has been graded."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/gs.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/lac.png"
+  },
+  {
+   "game_id": "401910060",
+   "home": "SAC",
+   "away": "MIN",
+   "home_name": "Sacramento Kings",
+   "away_name": "Minnesota Timberwolves",
+   "start": "2026-11-30T02:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 4,
+    "home_back_to_back": false,
+    "away_rest_days": 2,
+    "away_back_to_back": false,
+    "key_player": [
+     {
+      "team": "MIN",
+      "role": "starter",
+      "text": "LaMelo Ball Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Golden 1 Center",
+     "city": "Sacramento",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Ben Simmons",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Maxime Raynaud",
+        "position": "C",
+        "status": "Out"
+       },
+       {
+        "player": "Zach LaVine",
+        "position": "G",
+        "status": "Day-To-Day"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 2,
+       "Day-To-Day": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Anthony Edwards",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Donte DiVincenzo",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Jaylen Clark",
+        "position": "G",
         "status": "Out"
        }
       ],
@@ -882,112 +1845,112 @@
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 3,
+     "home_rest_days": 4,
      "home_back_to_back": false,
-     "away_rest_days": 1,
-     "away_back_to_back": true,
+     "away_rest_days": 2,
+     "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 866,
+     "away_miles": 1511,
      "in_price": false
     },
     "players_link": true
    },
    "refusal": null,
    "model": {
-    "p_home_win": 0.66224,
-    "margin_mean": 5.93,
+    "p_home_win": 0.19189,
+    "margin_mean": -12.338,
     "total_mean": null,
     "margin_pmf": {
      "from": -40,
      "to": 40,
      "mass": [
-      0.00015,
-      0.00018,
-      0.00023,
-      0.00029,
-      0.00035,
-      0.00043,
-      0.00053,
-      0.00065,
-      0.00078,
-      0.00094,
-      0.00113,
-      0.00135,
-      0.0016,
-      0.00189,
-      0.00222,
-      0.0026,
-      0.00302,
-      0.0035,
-      0.00404,
-      0.00463,
-      0.00528,
-      0.00599,
-      0.00676,
-      0.0076,
-      0.0085,
-      0.00946,
-      0.01047,
-      0.01153,
-      0.01264,
-      0.01379,
-      0.01497,
-      0.01616,
-      0.01737,
-      0.01857,
-      0.01975,
-      0.02091,
-      0.02202,
-      0.02308,
-      0.02407,
-      0.02498,
-      0.02579,
-      0.0265,
-      0.02709,
-      0.02756,
-      0.02789,
-      0.02809,
+      0.00419,
+      0.00479,
+      0.00546,
+      0.00619,
+      0.00698,
+      0.00784,
+      0.00875,
+      0.00972,
+      0.01075,
+      0.01183,
+      0.01295,
+      0.0141,
+      0.01528,
+      0.01648,
+      0.01769,
+      0.01889,
+      0.02007,
+      0.02121,
+      0.02231,
+      0.02336,
+      0.02433,
+      0.02521,
+      0.02599,
+      0.02667,
+      0.02723,
+      0.02766,
+      0.02796,
+      0.02812,
       0.02815,
-      0.02807,
-      0.02786,
-      0.0275,
-      0.02702,
-      0.02641,
-      0.02569,
-      0.02486,
-      0.02394,
-      0.02294,
-      0.02187,
-      0.02075,
-      0.01959,
-      0.0184,
-      0.0172,
-      0.01599,
-      0.0148,
-      0.01363,
-      0.01249,
-      0.01138,
-      0.01033,
-      0.00932,
-      0.00837,
-      0.00748,
-      0.00665,
-      0.00589,
-      0.00518,
-      0.00454,
-      0.00396,
-      0.00343,
-      0.00296,
-      0.00254,
-      0.00217,
-      0.00185,
-      0.00156
+      0.02803,
+      0.02777,
+      0.02738,
+      0.02687,
+      0.02623,
+      0.02547,
+      0.02462,
+      0.02368,
+      0.02266,
+      0.02158,
+      0.02044,
+      0.01927,
+      0.01808,
+      0.01687,
+      0.01567,
+      0.01448,
+      0.01332,
+      0.01219,
+      0.01109,
+      0.01005,
+      0.00906,
+      0.00813,
+      0.00725,
+      0.00644,
+      0.00569,
+      0.005,
+      0.00438,
+      0.00381,
+      0.0033,
+      0.00285,
+      0.00244,
+      0.00208,
+      0.00177,
+      0.00149,
+      0.00126,
+      0.00105,
+      0.00087,
+      0.00072,
+      0.0006,
+      0.00049,
+      0.0004,
+      0.00032,
+      0.00026,
+      0.00021,
+      0.00017,
+      0.00013,
+      0.00011,
+      8e-05,
+      7e-05,
+      5e-05,
+      4e-05,
+      3e-05
      ],
      "binned": true,
-     "tail_below": 0.00052,
-     "tail_above": 0.00734,
+     "tail_below": 0.02341,
+     "tail_above": 0.0001,
      "key_numbers": []
     },
     "totals": {
@@ -995,8 +1958,8 @@
      "reason": "Not priced: no totals model has been graded."
     }
    },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/hou.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/phi.png"
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/sac.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/min.png"
   }
  ],
  "refusals": [
@@ -1012,12 +1975,17 @@
    "remaining": 18845,
    "monthly": 20000
   },
-  "latest_final": "2026-11-28 02:30:00+00:00"
+  "latest_final": "2026-11-29 01:30:00+00:00"
  },
  "teams": [
   {
    "team": "SA",
    "rating": 7.813,
+   "note": "points of margin vs an average team, as priced"
+  },
+  {
+   "team": "HOU",
+   "rating": 7.265,
    "note": "points of margin vs an average team, as priced"
   },
   {
@@ -1036,11 +2004,6 @@
    "note": "points of margin vs an average team, as priced"
   },
   {
-   "team": "HOU",
-   "rating": 5.662,
-   "note": "points of margin vs an average team, as priced"
-  },
-  {
    "team": "DET",
    "rating": 5.195,
    "note": "points of margin vs an average team, as priced"
@@ -1056,11 +2019,6 @@
    "note": "points of margin vs an average team, as priced"
   },
   {
-   "team": "OKC",
-   "rating": 3.239,
-   "note": "points of margin vs an average team, as priced"
-  },
-  {
    "team": "MEM",
    "rating": 2.98,
    "note": "points of margin vs an average team, as priced"
@@ -1068,6 +2026,11 @@
   {
    "team": "ATL",
    "rating": 2.789,
+   "note": "points of margin vs an average team, as priced"
+  },
+  {
+   "team": "OKC",
+   "rating": 2.392,
    "note": "points of margin vs an average team, as priced"
   },
   {
@@ -1081,11 +2044,6 @@
    "note": "points of margin vs an average team, as priced"
   },
   {
-   "team": "PHI",
-   "rating": 1.732,
-   "note": "points of margin vs an average team, as priced"
-  },
-  {
    "team": "TOR",
    "rating": 0.477,
    "note": "points of margin vs an average team, as priced"
@@ -1093,6 +2051,11 @@
   {
    "team": "PHX",
    "rating": 0.428,
+   "note": "points of margin vs an average team, as priced"
+  },
+  {
+   "team": "PHI",
+   "rating": 0.128,
    "note": "points of margin vs an average team, as priced"
   },
   {
@@ -1106,23 +2069,23 @@
    "note": "points of margin vs an average team, as priced"
   },
   {
+   "team": "ORL",
+   "rating": -1.599,
+   "note": "points of margin vs an average team, as priced"
+  },
+  {
    "team": "GS",
    "rating": -1.934,
    "note": "points of margin vs an average team, as priced"
   },
   {
-   "team": "ORL",
-   "rating": -2.818,
-   "note": "points of margin vs an average team, as priced"
-  },
-  {
    "team": "CHI",
-   "rating": -3.369,
+   "rating": -3.461,
    "note": "points of margin vs an average team, as priced"
   },
   {
    "team": "CHA",
-   "rating": -3.522,
+   "rating": -3.97,
    "note": "points of margin vs an average team, as priced"
   },
   {
@@ -1132,7 +2095,7 @@
   },
   {
    "team": "IND",
-   "rating": -4.212,
+   "rating": -4.12,
    "note": "points of margin vs an average team, as priced"
   },
   {
@@ -1141,23 +2104,23 @@
    "note": "points of margin vs an average team, as priced"
   },
   {
-   "team": "WSH",
-   "rating": -5.426,
-   "note": "points of margin vs an average team, as priced"
-  },
-  {
    "team": "NO",
    "rating": -5.878,
    "note": "points of margin vs an average team, as priced"
   },
   {
+   "team": "WSH",
+   "rating": -6.646,
+   "note": "points of margin vs an average team, as priced"
+  },
+  {
    "team": "MIL",
-   "rating": -7.691,
+   "rating": -6.845,
    "note": "points of margin vs an average team, as priced"
   },
   {
    "team": "BKN",
-   "rating": -8.487,
+   "rating": -8.039,
    "note": "points of margin vs an average team, as priced"
   },
   {
@@ -1188,7 +2151,7 @@
  },
  "status": {
   "state": "degraded",
-  "games": 5,
+  "games": 10,
   "priced": 0,
   "tiers": {
    "play": 0,
@@ -1202,11 +2165,11 @@
     "key": "no_line",
     "label": "No line captured yet",
     "note": "The model's number is ready; the tier appears once a line is captured.",
-    "games": 5,
+    "games": 10,
     "examples": [
-     "ORL @ WSH",
-     "BKN @ CHA",
-     "IND @ CHI"
+     "MIA @ CLE",
+     "LAL @ MEM",
+     "BOS @ SA"
     ]
    },
    {
