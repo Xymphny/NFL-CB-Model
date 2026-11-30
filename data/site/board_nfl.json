@@ -1,6 +1,6 @@
 {
  "league": "nfl",
- "generated_at": "2026-11-29T10:44:31Z",
+ "generated_at": "2026-11-30T10:44:28Z",
  "note": "Weekly slate. Spreads price key numbers (3, 7) with a measured correction.",
  "slate": {
   "kind": "week",
@@ -516,21 +516,23 @@
     "away_qb_name": "Tyler Shough",
     "roof": "outdoors",
     "div_game": 0,
-    "key_player": [],
+    "key_player": [
+     {
+      "team": "CIN",
+      "role": "QB1",
+      "text": "Joe Burrow listed Questionable",
+      "source": "ESPN injury report"
+     }
+    ],
     "venue": {
      "name": "Paycor Stadium",
      "roof": "outdoors",
-     "surface": "fieldturf",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "forecast",
-     "temp_f": 48.6,
-     "wind_mph": 8.9,
-     "precip_prob": 84,
-     "forecast_hour": "2026-11-29T13:00",
-     "source": "Open-Meteo",
+     "status": "no report",
      "in_price": false
     },
     "injuries": {
@@ -602,104 +604,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.75489,
-    "margin_mean": 8.978,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": 0.21923400613445393,
-      "rest_diff": -1.0,
-      "cpoe_diff": 6.218416951469584,
-      "separation_diff": 0.045590571893818765,
-      "yac_oe_diff": 1.3675585215660588,
-      "ryoe_diff": -0.3246064645328643,
-      "elo_diff": 217.54522950962473,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00058,
-      0.00072,
-      0.00088,
-      0.00107,
-      0.0013,
-      0.00156,
-      0.00087,
-      0.00295,
-      0.00246,
-      0.00157,
-      0.00357,
-      0.00498,
-      0.0044,
-      0.00334,
-      0.00947,
-      0.00629,
-      0.00364,
-      0.00502,
-      0.01042,
-      0.00335,
-      0.01039,
-      0.02786,
-      0.02018,
-      0.01208,
-      0.01865,
-      0.05138,
-      0.01759,
-      0.01565,
-      0.00287,
-      0.02068,
-      0.01938,
-      0.07853,
-      0.02476,
-      0.02117,
-      0.03887,
-      0.05368,
-      0.02843,
-      0.01146,
-      0.04574,
-      0.01839,
-      0.01358,
-      0.01308,
-      0.04432,
-      0.01439,
-      0.02248,
-      0.0247,
-      0.0243,
-      0.00942,
-      0.02274,
-      0.02737,
-      0.01133,
-      0.01037,
-      0.02368,
-      0.01209,
-      0.01427,
-      0.01301,
-      0.01175
-     ],
-     "binned": false,
-     "tail_below": 0.0022,
-     "tail_above": 0.07878,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/cin.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/no.png"
   },
@@ -715,22 +621,18 @@
    "context": {
     "home_qb_name": "C.J. Stroud",
     "away_qb_name": "Jacoby Brissett",
+    "roof": "closed",
     "div_game": 0,
     "key_player": [],
     "venue": {
      "name": "Reliant Stadium",
-     "roof": "nan",
-     "surface": "astroturf",
+     "roof": "closed",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "forecast",
-     "temp_f": 64.3,
-     "wind_mph": 19.1,
-     "precip_prob": 0,
-     "forecast_hour": "2026-11-29T13:00",
-     "source": "Open-Meteo",
+     "status": "indoors",
      "in_price": false
     },
     "injuries": {
@@ -800,104 +702,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.57512,
-    "margin_mean": 2.314,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.09135326174120245,
-      "rest_diff": 3.0,
-      "cpoe_diff": 3.9897659917194135,
-      "separation_diff": -0.3144705756928041,
-      "yac_oe_diff": -0.7393589683847868,
-      "ryoe_diff": -0.6135349622670998,
-      "elo_diff": 85.09472897117757,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00218,
-      0.00258,
-      0.00304,
-      0.00356,
-      0.00415,
-      0.00481,
-      0.00256,
-      0.0084,
-      0.00673,
-      0.00413,
-      0.00901,
-      0.01209,
-      0.01028,
-      0.00749,
-      0.02046,
-      0.01305,
-      0.00727,
-      0.00963,
-      0.01922,
-      0.00595,
-      0.01774,
-      0.04571,
-      0.03183,
-      0.01832,
-      0.0272,
-      0.07205,
-      0.02371,
-      0.02029,
-      0.00358,
-      0.02479,
-      0.02234,
-      0.08701,
-      0.02638,
-      0.02169,
-      0.03828,
-      0.05083,
-      0.02588,
-      0.01003,
-      0.0385,
-      0.01489,
-      0.01057,
-      0.00979,
-      0.03189,
-      0.00996,
-      0.01495,
-      0.01579,
-      0.01494,
-      0.00557,
-      0.01292,
-      0.01496,
-      0.00595,
-      0.00524,
-      0.0115,
-      0.00565,
-      0.00641,
-      0.00562,
-      0.00488
-     ],
-     "binned": false,
-     "tail_below": 0.00991,
-     "tail_above": 0.02586,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/hou.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/bal.png"
   },
@@ -913,6 +719,7 @@
    "context": {
     "home_qb_name": "Anthony Richardson",
     "away_qb_name": "J.J. McCarthy",
+    "roof": "closed",
     "div_game": 0,
     "key_player": [
      {
@@ -925,18 +732,13 @@
     ],
     "venue": {
      "name": "Lucas Oil Stadium",
-     "roof": "nan",
-     "surface": "fieldturf",
+     "roof": "closed",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "forecast",
-     "temp_f": 47.7,
-     "wind_mph": 10.5,
-     "precip_prob": 79,
-     "forecast_hour": "2026-11-29T13:00",
-     "source": "Open-Meteo",
+     "status": "indoors",
      "in_price": false
     },
     "injuries": {
@@ -1007,104 +809,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.39258,
-    "margin_mean": -3.718,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.005094726408063993,
-      "rest_diff": 3.0,
-      "cpoe_diff": 0.16852686904411351,
-      "separation_diff": 0.09357993066584536,
-      "yac_oe_diff": -0.21792202011808862,
-      "ryoe_diff": 0.14330573566783691,
-      "elo_diff": -91.96493994724142,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00589,
-      0.00673,
-      0.00765,
-      0.00864,
-      0.00971,
-      0.01085,
-      0.00557,
-      0.01762,
-      0.0136,
-      0.00806,
-      0.01695,
-      0.02191,
-      0.01797,
-      0.01263,
-      0.03324,
-      0.02045,
-      0.01098,
-      0.01403,
-      0.02699,
-      0.00805,
-      0.02315,
-      0.05753,
-      0.03863,
-      0.02143,
-      0.03068,
-      0.07837,
-      0.02487,
-      0.02052,
-      0.00349,
-      0.0233,
-      0.02024,
-      0.07603,
-      0.02223,
-      0.01762,
-      0.02998,
-      0.03839,
-      0.01885,
-      0.00704,
-      0.02606,
-      0.00972,
-      0.00665,
-      0.00594,
-      0.01865,
-      0.00562,
-      0.00813,
-      0.00828,
-      0.00755,
-      0.00272,
-      0.00607,
-      0.00678,
-      0.0026,
-      0.00221,
-      0.00467,
-      0.00221,
-      0.00242,
-      0.00204,
-      0.00171
-     ],
-     "binned": false,
-     "tail_below": 0.03261,
-     "tail_above": 0.00751,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ind.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/nyg.png"
   },
@@ -1126,17 +832,12 @@
     "venue": {
      "name": "EverBank Stadium",
      "roof": "outdoors",
-     "surface": "grass",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "forecast",
-     "temp_f": 68.1,
-     "wind_mph": 7.8,
-     "precip_prob": 4,
-     "forecast_hour": "2026-11-29T13:00",
-     "source": "Open-Meteo",
+     "status": "no report",
      "in_price": false
     },
     "injuries": {
@@ -1207,104 +908,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.8044,
-    "margin_mean": 11.276,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": 0.2186241739812279,
-      "rest_diff": 0.0,
-      "cpoe_diff": 4.002493748879017,
-      "separation_diff": -0.38585006222028717,
-      "yac_oe_diff": 0.21046401671919723,
-      "ryoe_diff": -0.8454162437357267,
-      "elo_diff": 355.95408291417425,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00036,
-      0.00044,
-      0.00055,
-      0.00068,
-      0.00083,
-      0.00102,
-      0.00057,
-      0.00198,
-      0.00167,
-      0.00108,
-      0.00248,
-      0.0035,
-      0.00314,
-      0.00241,
-      0.00693,
-      0.00466,
-      0.00273,
-      0.00382,
-      0.00803,
-      0.00262,
-      0.00822,
-      0.02232,
-      0.01638,
-      0.00993,
-      0.01554,
-      0.04336,
-      0.01503,
-      0.01356,
-      0.00252,
-      0.01838,
-      0.01745,
-      0.07161,
-      0.02288,
-      0.01981,
-      0.03685,
-      0.05155,
-      0.02766,
-      0.01129,
-      0.04567,
-      0.0186,
-      0.01391,
-      0.01358,
-      0.0466,
-      0.01533,
-      0.02426,
-      0.02699,
-      0.0269,
-      0.01057,
-      0.02583,
-      0.03151,
-      0.01321,
-      0.01225,
-      0.02833,
-      0.01465,
-      0.01753,
-      0.01618,
-      0.0148
-     ],
-     "binned": false,
-     "tail_below": 0.00127,
-     "tail_above": 0.10819,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/jax.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ten.png"
   },
@@ -1326,17 +931,12 @@
     "venue": {
      "name": "Hard Rock Stadium",
      "roof": "outdoors",
-     "surface": "grass",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "forecast",
-     "temp_f": 75.3,
-     "wind_mph": 7.3,
-     "precip_prob": 3,
-     "forecast_hour": "2026-11-29T13:00",
-     "source": "Open-Meteo",
+     "status": "no report",
      "in_price": false
     },
     "injuries": {
@@ -1407,104 +1007,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.37132,
-    "margin_mean": -4.452,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.06582780486250682,
-      "rest_diff": 0.0,
-      "cpoe_diff": -7.942702155596885,
-      "separation_diff": -0.07423179693584725,
-      "yac_oe_diff": 0.8875760499983224,
-      "ryoe_diff": -0.5268939482134165,
-      "elo_diff": 11.828740486894048,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00654,
-      0.00744,
-      0.00842,
-      0.00947,
-      0.01059,
-      0.01178,
-      0.00602,
-      0.01897,
-      0.01458,
-      0.0086,
-      0.01801,
-      0.02319,
-      0.01894,
-      0.01324,
-      0.03472,
-      0.02126,
-      0.01137,
-      0.01446,
-      0.0277,
-      0.00823,
-      0.02355,
-      0.05827,
-      0.03895,
-      0.02152,
-      0.03067,
-      0.078,
-      0.02464,
-      0.02024,
-      0.00343,
-      0.02278,
-      0.01971,
-      0.07371,
-      0.02145,
-      0.01693,
-      0.02869,
-      0.03657,
-      0.01787,
-      0.00665,
-      0.0245,
-      0.00909,
-      0.0062,
-      0.00551,
-      0.01723,
-      0.00517,
-      0.00745,
-      0.00755,
-      0.00686,
-      0.00245,
-      0.00547,
-      0.00607,
-      0.00232,
-      0.00196,
-      0.00413,
-      0.00195,
-      0.00212,
-      0.00178,
-      0.00149
-     ],
-     "binned": false,
-     "tail_below": 0.03714,
-     "tail_above": 0.00639,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/mia.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/nyj.png"
   },
@@ -1526,7 +1030,7 @@
     "venue": {
      "name": "U.S. Bank Stadium",
      "roof": "dome",
-     "surface": "sportturf",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
@@ -1601,104 +1105,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.71488,
-    "margin_mean": 7.323,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.06140441604519108,
-      "rest_diff": -7.0,
-      "cpoe_diff": 6.412292728261859,
-      "separation_diff": -0.0019271766461819162,
-      "yac_oe_diff": -2.369148631762407,
-      "ryoe_diff": -1.5211836063092625,
-      "elo_diff": 200.23195888046894,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00082,
-      0.001,
-      0.00122,
-      0.00147,
-      0.00176,
-      0.0021,
-      0.00115,
-      0.0039,
-      0.00322,
-      0.00204,
-      0.00458,
-      0.00632,
-      0.00554,
-      0.00416,
-      0.0117,
-      0.00769,
-      0.00441,
-      0.00602,
-      0.01238,
-      0.00394,
-      0.01212,
-      0.03218,
-      0.02309,
-      0.01369,
-      0.02094,
-      0.05713,
-      0.01937,
-      0.01708,
-      0.0031,
-      0.02214,
-      0.02055,
-      0.08247,
-      0.02576,
-      0.02182,
-      0.03967,
-      0.05427,
-      0.02847,
-      0.01136,
-      0.04494,
-      0.0179,
-      0.01309,
-      0.01249,
-      0.04192,
-      0.01349,
-      0.02086,
-      0.0227,
-      0.02212,
-      0.0085,
-      0.02031,
-      0.02422,
-      0.00993,
-      0.009,
-      0.02036,
-      0.01029,
-      0.01204,
-      0.01087,
-      0.00972
-     ],
-     "binned": false,
-     "tail_below": 0.00324,
-     "tail_above": 0.0614,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/min.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/atl.png"
   },
@@ -1734,7 +1142,7 @@
     "venue": {
      "name": "SoFi Stadium",
      "roof": "dome",
-     "surface": "matrixturf",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
@@ -1811,104 +1219,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.24361,
-    "margin_mean": -9.349,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.25427376837910254,
-      "rest_diff": -7.0,
-      "cpoe_diff": -5.6169896512874935,
-      "separation_diff": -0.38461773618760864,
-      "yac_oe_diff": 0.05720209044619745,
-      "ryoe_diff": -0.19610707901798563,
-      "elo_diff": -134.23692998983324,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.01195,
-      0.01321,
-      0.01452,
-      0.01588,
-      0.01726,
-      0.01866,
-      0.00927,
-      0.02838,
-      0.0212,
-      0.01215,
-      0.02473,
-      0.03095,
-      0.02456,
-      0.01669,
-      0.04253,
-      0.02532,
-      0.01315,
-      0.01626,
-      0.03028,
-      0.00874,
-      0.02431,
-      0.05846,
-      0.03798,
-      0.0204,
-      0.02825,
-      0.06983,
-      0.02144,
-      0.01712,
-      0.00282,
-      0.0182,
-      0.0153,
-      0.05561,
-      0.01573,
-      0.01206,
-      0.01987,
-      0.02461,
-      0.01169,
-      0.00423,
-      0.01514,
-      0.00546,
-      0.00362,
-      0.00313,
-      0.0095,
-      0.00277,
-      0.00388,
-      0.00382,
-      0.00337,
-      0.00117,
-      0.00254,
-      0.00274,
-      0.00102,
-      0.00084,
-      0.00171,
-      0.00078,
-      0.00083,
-      0.00068,
-      0.00055
-     ],
-     "binned": false,
-     "tail_below": 0.08079,
-     "tail_above": 0.00207,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ne.png"
   },
@@ -1924,6 +1236,7 @@
    "context": {
     "home_qb_name": "Josh Johnson",
     "away_qb_name": "Jayden Daniels",
+    "roof": "open",
     "div_game": 0,
     "key_player": [
      {
@@ -1935,18 +1248,13 @@
     ],
     "venue": {
      "name": "State Farm Stadium",
-     "roof": "nan",
-     "surface": "grass",
+     "roof": "open",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "forecast",
-     "temp_f": 76.3,
-     "wind_mph": 4.9,
-     "precip_prob": 0,
-     "forecast_hour": "2026-11-29T16:00",
-     "source": "Open-Meteo",
+     "status": "no report",
      "in_price": false
     },
     "injuries": {
@@ -2006,104 +1314,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.39146,
-    "margin_mean": -3.756,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.0667534876099268,
-      "rest_diff": 1.0,
-      "cpoe_diff": 2.7146821253071236,
-      "separation_diff": -0.2916262795075024,
-      "yac_oe_diff": -0.20011447473150765,
-      "ryoe_diff": 0.3142913234956895,
-      "elo_diff": -96.258560775065,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00592,
-      0.00677,
-      0.00769,
-      0.00868,
-      0.00975,
-      0.01089,
-      0.00559,
-      0.01769,
-      0.01365,
-      0.00808,
-      0.017,
-      0.02198,
-      0.01803,
-      0.01266,
-      0.03332,
-      0.02049,
-      0.011,
-      0.01405,
-      0.02703,
-      0.00806,
-      0.02317,
-      0.05757,
-      0.03865,
-      0.02144,
-      0.03069,
-      0.07836,
-      0.02486,
-      0.02051,
-      0.00349,
-      0.02327,
-      0.02022,
-      0.07591,
-      0.02219,
-      0.01758,
-      0.02992,
-      0.03829,
-      0.0188,
-      0.00702,
-      0.02598,
-      0.00968,
-      0.00662,
-      0.00591,
-      0.01858,
-      0.00559,
-      0.00809,
-      0.00824,
-      0.00752,
-      0.0027,
-      0.00604,
-      0.00674,
-      0.00259,
-      0.00219,
-      0.00464,
-      0.0022,
-      0.0024,
-      0.00203,
-      0.0017
-     ],
-     "binned": false,
-     "tail_below": 0.03283,
-     "tail_above": 0.00745,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ari.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/wsh.png"
   },
@@ -2132,17 +1344,12 @@
     "venue": {
      "name": "Levi's Stadium",
      "roof": "outdoors",
-     "surface": "grass",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "forecast",
-     "temp_f": 63.6,
-     "wind_mph": 11.8,
-     "precip_prob": 4,
-     "forecast_hour": "2026-11-29T16:00",
-     "source": "Open-Meteo",
+     "status": "no report",
      "in_price": false
     },
     "injuries": {
@@ -2212,104 +1419,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.53829,
-    "margin_mean": 1.096,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": 0.26143007733193147,
-      "rest_diff": -7.0,
-      "cpoe_diff": 2.690043245703877,
-      "separation_diff": -0.10224658907591921,
-      "yac_oe_diff": -0.27195200375189876,
-      "ryoe_diff": 0.4361241503921832,
-      "elo_diff": 41.31098585366044,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00271,
-      0.00319,
-      0.00373,
-      0.00434,
-      0.00502,
-      0.00577,
-      0.00305,
-      0.00993,
-      0.00789,
-      0.00481,
-      0.01042,
-      0.01388,
-      0.01172,
-      0.00848,
-      0.02297,
-      0.01455,
-      0.00804,
-      0.01058,
-      0.02096,
-      0.00644,
-      0.01905,
-      0.04874,
-      0.03369,
-      0.01925,
-      0.02837,
-      0.0746,
-      0.02437,
-      0.0207,
-      0.00362,
-      0.02492,
-      0.02229,
-      0.08618,
-      0.02594,
-      0.02117,
-      0.03709,
-      0.04888,
-      0.02471,
-      0.0095,
-      0.03622,
-      0.0139,
-      0.00979,
-      0.009,
-      0.02912,
-      0.00903,
-      0.01346,
-      0.01411,
-      0.01325,
-      0.0049,
-      0.01129,
-      0.01298,
-      0.00513,
-      0.00448,
-      0.00976,
-      0.00475,
-      0.00536,
-      0.00466,
-      0.00402
-     ],
-     "binned": false,
-     "tail_below": 0.01281,
-     "tail_above": 0.02046,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sea.png"
   },
@@ -2327,21 +1438,23 @@
     "away_qb_name": "Fernando Mendoza",
     "roof": "outdoors",
     "div_game": 0,
-    "key_player": [],
+    "key_player": [
+     {
+      "team": "CLE",
+      "role": "QB1",
+      "text": "Deshaun Watson listed Questionable",
+      "source": "ESPN injury report"
+     }
+    ],
     "venue": {
      "name": "Huntington Bank Field",
      "roof": "outdoors",
-     "surface": "grass",
+     "surface": null,
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "forecast",
-     "temp_f": 47.5,
-     "wind_mph": 8.9,
-     "precip_prob": 91,
-     "forecast_hour": "2026-11-29T20:00",
-     "source": "Open-Meteo",
+     "status": "no report",
      "in_price": false
     },
     "injuries": {
@@ -2412,104 +1525,8 @@
      "in_price": false
     }
    },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.53357,
-    "margin_mean": 0.941,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.14734093954765629,
-      "rest_diff": 7.0,
-      "cpoe_diff": -6.009091966952413,
-      "separation_diff": 0.7593015812133461,
-      "yac_oe_diff": 1.3669256932522176,
-      "ryoe_diff": -0.1922547284528719,
-      "elo_diff": 75.35549720305698,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00278,
-      0.00327,
-      0.00382,
-      0.00444,
-      0.00513,
-      0.0059,
-      0.00311,
-      0.01014,
-      0.00805,
-      0.0049,
-      0.01061,
-      0.01411,
-      0.01191,
-      0.0086,
-      0.0233,
-      0.01474,
-      0.00814,
-      0.0107,
-      0.02118,
-      0.0065,
-      0.01921,
-      0.04911,
-      0.03392,
-      0.01936,
-      0.0285,
-      0.07488,
-      0.02444,
-      0.02074,
-      0.00363,
-      0.02492,
-      0.02227,
-      0.08602,
-      0.02587,
-      0.02109,
-      0.03691,
-      0.04861,
-      0.02455,
-      0.00943,
-      0.03591,
-      0.01377,
-      0.00969,
-      0.0089,
-      0.02877,
-      0.00891,
-      0.01327,
-      0.0139,
-      0.01304,
-      0.00482,
-      0.01109,
-      0.01274,
-      0.00503,
-      0.00439,
-      0.00955,
-      0.00465,
-      0.00523,
-      0.00455,
-      0.00392
-     ],
-     "binned": false,
-     "tail_below": 0.01323,
-     "tail_above": 0.01985,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/cle.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lv.png"
   },
@@ -2537,9 +1554,9 @@
     },
     "weather": {
      "status": "forecast",
-     "temp_f": 59.5,
-     "wind_mph": 7.1,
-     "precip_prob": 6,
+     "temp_f": 66.8,
+     "wind_mph": 5.3,
+     "precip_prob": 10,
      "forecast_hour": "2026-11-30T20:00",
      "source": "Open-Meteo",
      "in_price": false
@@ -2717,7 +1734,7 @@
  "refusals": [
   {
    "scope": "league",
-   "reason": "Odds are 1029 hours old: the last capture was 2026-10-17T14:01:09Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now."
+   "reason": "Odds are 1053 hours old: the last capture was 2026-10-17T14:01:09Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now."
   }
  ],
  "freshness": {
@@ -3051,12 +2068,12 @@
   "debias_how": "0 open game(s), too few to measure and no prior",
   "debias_games": 0,
   "coefficient_sets": {
-   "full_ensemble": 11
+   "full_ensemble": 1
   }
  },
  "status": {
   "state": "degraded",
-  "games": 11,
+  "games": 1,
   "priced": 0,
   "tiers": {
    "play": 0,
@@ -3064,17 +2081,15 @@
    "coin_flip": 0,
    "no_edge": 0
   },
-  "started": 5,
+  "started": 15,
   "not_priced": [
    {
     "key": "no_line",
     "label": "No line captured yet",
     "note": "The model's number is ready; the tier appears once a line is captured.",
-    "games": 11,
+    "games": 1,
     "examples": [
-     "NO @ CIN",
-     "BAL @ HOU",
-     "NYG @ IND"
+     "CAR @ TB"
     ]
    },
    {
@@ -3095,7 +2110,7 @@
     "key": "started",
     "label": "Already kicked off",
     "note": "Never priced after kickoff.",
-    "games": 5,
+    "games": 15,
     "examples": [
      "GB @ LA",
      "CHI @ DET",
@@ -3118,11 +2133,11 @@
    }
   ],
   "refusals": 1,
-  "reason": "Odds are 1029 hours old: the last capture was 2026-10-17T14:01:09Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now.",
+  "reason": "Odds are 1053 hours old: the last capture was 2026-10-17T14:01:09Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now.",
   "game_refusals": [
    {
     "reason": "no market price captured for this game",
-    "games": 11
+    "games": 1
    }
   ]
  }
