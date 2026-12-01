@@ -1,32 +1,32 @@
 {
  "league": "nfl",
- "generated_at": "2026-11-30T10:44:28Z",
+ "generated_at": "2026-12-01T10:44:33Z",
  "note": "Weekly slate. Spreads price key numbers (3, 7) with a measured correction.",
  "slate": {
   "kind": "week",
   "season": 2026,
-  "week": 12
+  "week": 13
  },
  "games": [
   {
-   "game_id": "2026-W12-LA-GB",
+   "game_id": "2026-W13-LA-KC",
    "home": "LA",
-   "away": "GB",
+   "away": "KC",
    "home_name": "Los Angeles Rams",
-   "away_name": "Green Bay Packers",
-   "start": "2026-11-26T01:00:00Z",
+   "away_name": "Kansas City Chiefs",
+   "start": "2026-12-04T01:15:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
     "home_qb_name": "Matthew Stafford",
-    "away_qb_name": "Jordan Love",
+    "away_qb_name": "Patrick Mahomes",
     "roof": "dome",
     "div_game": 0,
     "key_player": [],
     "venue": {
      "name": "SoFi Stadium",
      "roof": "dome",
-     "surface": null,
+     "surface": "matrixturf",
      "neutral": false,
      "in_price": false
     },
@@ -36,1039 +36,209 @@
     },
     "injuries": {
      "status": "reported",
-     "source": "nflverse",
+     "source": "espn",
      "in_price": false,
      "note": "Not in the price.",
      "home": {
       "status": "reported",
       "shown": [
        {
-        "player": "Terrance Ferguson",
+        "player": "Davante Adams",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Davis Allen",
         "position": "TE",
         "status": "Out"
        },
        {
-        "player": "Coleman Shelton",
-        "position": "C",
-        "status": "Out"
-       },
-       {
-        "player": "Steve Avila",
+        "player": "Bill Murray",
         "position": "G",
         "status": "Out"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Out": 3
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Bo Melton",
-        "position": "WR",
-        "status": "Questionable"
-       },
-       {
-        "player": "Skyy Moore",
-        "position": "WR",
-        "status": "Questionable"
-       },
-       {
-        "player": "Josh Jacobs",
-        "position": "RB",
-        "status": "Questionable"
        }
       ],
       "more": 5,
       "counts": {
-       "Questionable": 8
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 10,
-     "away_days": 10,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 1764,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png"
-  },
-  {
-   "game_id": "2026-W12-DET-CHI",
-   "home": "DET",
-   "away": "CHI",
-   "home_name": "Detroit Lions",
-   "away_name": "Chicago Bears",
-   "start": "2026-11-26T18:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Jared Goff",
-    "away_qb_name": "Caleb Williams",
-    "roof": "dome",
-    "div_game": 1,
-    "key_player": [],
-    "venue": {
-     "name": "Ford Field",
-     "roof": "dome",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "indoors",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Skyler Gill-Howard",
-        "position": "DT",
-        "status": "Out"
-       },
-       {
-        "player": "Ennis Rakestraw Jr.",
-        "position": "CB",
-        "status": "Out"
-       },
-       {
-        "player": "DJ Wonnum",
-        "position": "DE",
-        "status": "Questionable"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 2,
-       "Questionable": 2
+       "Out": 5,
+       "Questionable": 3
       }
      },
      "away": {
       "status": "reported",
       "shown": [
-       {
-        "player": "Roschon Johnson",
-        "position": "RB",
-        "status": "Out"
-       },
-       {
-        "player": "Kyler Gordon",
-        "position": "CB",
-        "status": "Out"
-       },
-       {
-        "player": "Elijah Hicks",
-        "position": "S",
-        "status": "Out"
-       }
-      ],
-      "more": 2,
-      "counts": {
-       "Out": 3,
-       "Questionable": 2
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 4,
-     "away_days": 4,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 237,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/det.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/chi.png"
-  },
-  {
-   "game_id": "2026-W12-DAL-PHI",
-   "home": "DAL",
-   "away": "PHI",
-   "home_name": "Dallas Cowboys",
-   "away_name": "Philadelphia Eagles",
-   "start": "2026-11-26T21:30:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Dak Prescott",
-    "away_qb_name": "Joe Milton III",
-    "roof": "closed",
-    "div_game": 1,
-    "key_player": [],
-    "venue": {
-     "name": "AT&T Stadium",
-     "roof": "closed",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "indoors",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Jonathan Mingo",
-        "position": "WR",
-        "status": "Out"
-       },
-       {
-        "player": "Jake Ferguson",
-        "position": "TE",
-        "status": "Out"
-       },
-       {
-        "player": "Tyler Booker",
-        "position": "G",
-        "status": "Out"
-       }
-      ],
-      "more": 3,
-      "counts": {
-       "Out": 4,
-       "Questionable": 2
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Arnold Ebiketie",
-        "position": "LB",
-        "status": "Out"
-       },
-       {
-        "player": "Jonathan Jones",
-        "position": "CB",
-        "status": "Out"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Out": 2
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 4,
-     "away_days": 4,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 1313,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/dal.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/phi.png"
-  },
-  {
-   "game_id": "2026-W12-BUF-KC",
-   "home": "BUF",
-   "away": "KC",
-   "home_name": "Buffalo Bills",
-   "away_name": "Kansas City Chiefs",
-   "start": "2026-11-27T01:20:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Josh Allen",
-    "away_qb_name": "Patrick Mahomes",
-    "roof": "outdoors",
-    "div_game": 0,
-    "key_player": [],
-    "venue": {
-     "name": "Highmark Stadium",
-     "roof": "outdoors",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "no report",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Dalton Kincaid",
-        "position": "TE",
-        "status": "Questionable"
-       },
-       {
-        "player": "O'Cyrus Torrence",
-        "position": "G",
-        "status": "Questionable"
-       },
-       {
-        "player": "T.J. Sanders",
-        "position": "DE",
-        "status": "Questionable"
-       }
-      ],
-      "more": 2,
-      "counts": {
-       "Questionable": 5
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Kenneth Walker III",
-        "position": "RB",
-        "status": "Out"
-       },
        {
         "player": "Jaylon Moore",
-        "position": "T",
+        "position": "OT",
         "status": "Out"
        },
        {
         "player": "Omarr Norman-Lott",
         "position": "DT",
         "status": "Out"
+       },
+       {
+        "player": "Jalen Royals",
+        "position": "WR",
+        "status": "Questionable"
        }
       ],
       "more": 2,
       "counts": {
-       "Out": 3,
-       "Questionable": 2
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 4,
-     "away_days": 4,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 858,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/buf.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/kc.png"
-  },
-  {
-   "game_id": "2026-W12-PIT-DEN",
-   "home": "PIT",
-   "away": "DEN",
-   "home_name": "Pittsburgh Steelers",
-   "away_name": "Denver Broncos",
-   "start": "2026-11-27T20:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Mason Rudolph",
-    "away_qb_name": "Bo Nix",
-    "roof": "outdoors",
-    "div_game": 0,
-    "key_player": [
-     {
-      "team": "PIT",
-      "role": "QB1",
-      "text": "Starter unconfirmed: the feeds disagree on who is starting",
-      "source": "nflverse games.csv last start vs depth chart",
-      "source_conflict": true
-     }
-    ],
-    "venue": {
-     "name": "Acrisure Stadium",
-     "roof": "outdoors",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "no report",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Ben Skowronek",
-        "position": "WR",
-        "status": "Out"
-       },
-       {
-        "player": "Gennings Dunker",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Alex Highsmith",
-        "position": "LB",
-        "status": "Out"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 3,
-       "Questionable": 1
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Caleb Lohner",
-        "position": "TE",
-        "status": "Out"
-       },
-       {
-        "player": "Sai'vion Jones",
-        "position": "DE",
-        "status": "Out"
-       },
-       {
-        "player": "Taylor Rapp",
-        "position": "S",
-        "status": "Out"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 3,
-       "Questionable": 1
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 5,
-     "away_days": 5,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 1318,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/pit.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/den.png"
-  },
-  {
-   "game_id": "2026-W12-CIN-NO",
-   "home": "CIN",
-   "away": "NO",
-   "home_name": "Cincinnati Bengals",
-   "away_name": "New Orleans Saints",
-   "start": "2026-11-29T18:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Joe Burrow",
-    "away_qb_name": "Tyler Shough",
-    "roof": "outdoors",
-    "div_game": 0,
-    "key_player": [
-     {
-      "team": "CIN",
-      "role": "QB1",
-      "text": "Joe Burrow listed Questionable",
-      "source": "ESPN injury report"
-     }
-    ],
-    "venue": {
-     "name": "Paycor Stadium",
-     "roof": "outdoors",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "no report",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Dalton Risner",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Jalen Davis",
-        "position": "CB",
-        "status": "Doubtful"
-       },
-       {
-        "player": "Andrei Iosivas",
-        "position": "WR",
-        "status": "Questionable"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 1,
-       "Doubtful": 1,
-       "Questionable": 2
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Juwan Johnson",
-        "position": "TE",
-        "status": "Out"
-       },
-       {
-        "player": "Noah Fant",
-        "position": "TE",
-        "status": "Questionable"
-       },
-       {
-        "player": "Asim Richards",
-        "position": "T",
-        "status": "Questionable"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 1,
+       "Out": 2,
        "Questionable": 3
       }
      },
      "counts_only": false
     },
     "rest": {
-     "home_days": 6,
+     "home_days": 8,
      "away_days": 7,
      "in_price": true,
      "note": "The rest difference is one of the model's inputs."
     },
     "travel": {
-     "away_miles": 706,
+     "away_miles": 1366,
      "in_price": false
     }
    },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/cin.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/no.png"
-  },
-  {
-   "game_id": "2026-W12-HOU-BAL",
-   "home": "HOU",
-   "away": "BAL",
-   "home_name": "Houston Texans",
-   "away_name": "Baltimore Ravens",
-   "start": "2026-11-29T18:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "C.J. Stroud",
-    "away_qb_name": "Jacoby Brissett",
-    "roof": "closed",
-    "div_game": 0,
-    "key_player": [],
-    "venue": {
-     "name": "Reliant Stadium",
-     "roof": "closed",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "indoors",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Kayshon Boutte",
-        "position": "WR",
-        "status": "Out"
-       },
-       {
-        "player": "Brevin Jordan",
-        "position": "TE",
-        "status": "Out"
-       },
-       {
-        "player": "Keylan Rutledge",
-        "position": "G",
-        "status": "Out"
-       }
-      ],
-      "more": 2,
-      "counts": {
-       "Out": 4,
-       "Questionable": 1
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Olaivavega Ioane",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Nnamdi Madubuike",
-        "position": "DT",
-        "status": "Out"
-       },
-       {
-        "player": "Jaylinn Hawkins",
-        "position": "S",
-        "status": "Out"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Out": 3
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 10,
-     "away_days": 7,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 1255,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/hou.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/bal.png"
-  },
-  {
-   "game_id": "2026-W12-IND-NYG",
-   "home": "IND",
-   "away": "NYG",
-   "home_name": "Indianapolis Colts",
-   "away_name": "New York Giants",
-   "start": "2026-11-29T18:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Anthony Richardson",
-    "away_qb_name": "J.J. McCarthy",
-    "roof": "closed",
-    "div_game": 0,
-    "key_player": [
-     {
-      "team": "IND",
-      "role": "QB1",
-      "text": "Starter unconfirmed: the feeds disagree on who is starting",
-      "source": "nflverse games.csv last start vs depth chart",
-      "source_conflict": true
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.47694,
+    "margin_mean": -0.91,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": 0.00037053147614567183,
+      "rest_diff": 1.0,
+      "cpoe_diff": 1.066532544787996,
+      "separation_diff": -0.5716904806798326,
+      "yac_oe_diff": 0.5166588257348828,
+      "ryoe_diff": -0.7508485484495693,
+      "elo_diff": 43.13755488182028,
+      "is_neutral_site": false
      }
-    ],
-    "venue": {
-     "name": "Lucas Oil Stadium",
-     "roof": "closed",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
     },
-    "weather": {
-     "status": "indoors",
-     "in_price": false
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00381,
+      0.00443,
+      0.00512,
+      0.00589,
+      0.00672,
+      0.00764,
+      0.00399,
+      0.01284,
+      0.01008,
+      0.00607,
+      0.01299,
+      0.01709,
+      0.01426,
+      0.01018,
+      0.02727,
+      0.01706,
+      0.00932,
+      0.01211,
+      0.0237,
+      0.00719,
+      0.02102,
+      0.05313,
+      0.03629,
+      0.02048,
+      0.02982,
+      0.07746,
+      0.025,
+      0.02098,
+      0.00363,
+      0.02464,
+      0.02178,
+      0.08318,
+      0.02473,
+      0.01994,
+      0.03451,
+      0.04494,
+      0.02244,
+      0.00853,
+      0.0321,
+      0.01217,
+      0.00847,
+      0.0077,
+      0.02459,
+      0.00753,
+      0.01109,
+      0.01148,
+      0.01065,
+      0.0039,
+      0.00886,
+      0.01006,
+      0.00393,
+      0.00339,
+      0.00729,
+      0.00351,
+      0.00391,
+      0.00336,
+      0.00286
+     ],
+     "binned": false,
+     "tail_below": 0.01922,
+     "tail_above": 0.01366,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
     },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Seth McGowan",
-        "position": "RB",
-        "status": "Out"
-       },
-       {
-        "player": "Will Mallory",
-        "position": "TE",
-        "status": "Out"
-       },
-       {
-        "player": "Jalen Travis",
-        "position": "T",
-        "status": "Out"
-       }
-      ],
-      "more": 3,
-      "counts": {
-       "Out": 5,
-       "Questionable": 1
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Shelby Harris",
-        "position": "DT",
-        "status": "Out"
-       },
-       {
-        "player": "Elijah Campbell",
-        "position": "S",
-        "status": "Out"
-       },
-       {
-        "player": "Andru Phillips",
-        "position": "CB",
-        "status": "Questionable"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Out": 2,
-       "Questionable": 1
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 10,
-     "away_days": 7,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 641,
-     "in_price": false
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
     }
    },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ind.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/nyg.png"
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/kc.png"
   },
   {
-   "game_id": "2026-W12-JAX-TEN",
-   "home": "JAX",
-   "away": "TEN",
-   "home_name": "Jacksonville Jaguars",
-   "away_name": "Tennessee Titans",
-   "start": "2026-11-29T18:00:00Z",
+   "game_id": "2026-W13-ATL-DET",
+   "home": "ATL",
+   "away": "DET",
+   "home_name": "Atlanta Falcons",
+   "away_name": "Detroit Lions",
+   "start": "2026-12-06T18:00:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
-    "home_qb_name": "Trevor Lawrence",
-    "away_qb_name": "Cam Ward",
-    "roof": "outdoors",
-    "div_game": 1,
-    "key_player": [],
-    "venue": {
-     "name": "EverBank Stadium",
-     "roof": "outdoors",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "no report",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Parker Washington",
-        "position": "WR",
-        "status": "Out"
-       },
-       {
-        "player": "Bhayshul Tuten",
-        "position": "RB",
-        "status": "Out"
-       },
-       {
-        "player": "Patrick Mekari",
-        "position": "G",
-        "status": "Out"
-       }
-      ],
-      "more": 2,
-      "counts": {
-       "Out": 4,
-       "Questionable": 1
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Cordale Flott",
-        "position": "CB",
-        "status": "Out"
-       },
-       {
-        "player": "Terrell Burgess",
-        "position": "S",
-        "status": "Out"
-       },
-       {
-        "player": "Dan Moore Jr.",
-        "position": "T",
-        "status": "Questionable"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 2,
-       "Questionable": 2
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 7,
-     "away_days": 7,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 501,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/jax.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ten.png"
-  },
-  {
-   "game_id": "2026-W12-MIA-NYJ",
-   "home": "MIA",
-   "away": "NYJ",
-   "home_name": "Miami Dolphins",
-   "away_name": "New York Jets",
-   "start": "2026-11-29T18:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Kyle McCord",
-    "away_qb_name": "Geno Smith",
-    "roof": "outdoors",
-    "div_game": 1,
-    "key_player": [],
-    "venue": {
-     "name": "Hard Rock Stadium",
-     "roof": "outdoors",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "no report",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Jared Wayne",
-        "position": "WR",
-        "status": "Out"
-       },
-       {
-        "player": "Julius Brents",
-        "position": "CB",
-        "status": "Out"
-       },
-       {
-        "player": "Bradley Pinion",
-        "position": "P",
-        "status": "Out"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 3,
-       "Questionable": 1
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Omar Cooper Jr.",
-        "position": "WR",
-        "status": "Out"
-       },
-       {
-        "player": "David Onyemata",
-        "position": "DT",
-        "status": "Out"
-       },
-       {
-        "player": "Harrison Phillips",
-        "position": "DT",
-        "status": "Questionable"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 2,
-       "Questionable": 2
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 7,
-     "away_days": 7,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 1085,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/mia.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/nyj.png"
-  },
-  {
-   "game_id": "2026-W12-MIN-ATL",
-   "home": "MIN",
-   "away": "ATL",
-   "home_name": "Minnesota Vikings",
-   "away_name": "Atlanta Falcons",
-   "start": "2026-11-29T18:00:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Kirk Cousins",
-    "away_qb_name": "Michael Penix Jr.",
-    "roof": "dome",
+    "home_qb_name": "Michael Penix Jr.",
+    "away_qb_name": "Jared Goff",
     "div_game": 0,
     "key_player": [],
     "venue": {
-     "name": "U.S. Bank Stadium",
-     "roof": "dome",
-     "surface": null,
+     "name": "Mercedes-Benz Stadium",
+     "roof": "nan",
+     "surface": "fieldturf",
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "indoors",
+     "status": "forecast",
+     "temp_f": 71.0,
+     "wind_mph": 9.4,
+     "precip_prob": 18,
+     "forecast_hour": "2026-12-06T13:00",
+     "source": "Open-Meteo",
      "in_price": false
     },
     "injuries": {
      "status": "reported",
-     "source": "nflverse",
+     "source": "espn",
      "in_price": false,
      "note": "Not in the price.",
      "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Jordan Addison",
-        "position": "WR",
-        "status": "Out"
-       },
-       {
-        "player": "Christian Darrisaw",
-        "position": "T",
-        "status": "Out"
-       },
-       {
-        "player": "Isaiah Rodgers",
-        "position": "CB",
-        "status": "Out"
-       }
-      ],
-      "more": 1,
-      "counts": {
-       "Out": 3,
-       "Questionable": 1
-      }
-     },
-     "away": {
       "status": "reported",
       "shown": [
        {
@@ -1087,62 +257,598 @@
         "status": "Out"
        }
       ],
-      "more": 2,
+      "more": 4,
       "counts": {
-       "Out": 5
+       "Out": 6,
+       "Questionable": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Skyler Gill-Howard",
+        "position": "DT",
+        "status": "Out"
+       },
+       {
+        "player": "DJ Wonnum",
+        "position": "LB",
+        "status": "Out"
+       },
+       {
+        "player": "Jack Campbell",
+        "position": "LB",
+        "status": "Out"
+       }
+      ],
+      "more": 3,
+      "counts": {
+       "Out": 5,
+       "Questionable": 1
       }
      },
      "counts_only": false
     },
     "rest": {
      "home_days": 7,
-     "away_days": 14,
+     "away_days": 10,
      "in_price": true,
      "note": "The rest difference is one of the model's inputs."
     },
     "travel": {
-     "away_miles": 907,
+     "away_miles": 598,
      "in_price": false
     }
    },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/min.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/atl.png"
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.19967,
+    "margin_mean": -11.367,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.05237573032914439,
+      "rest_diff": -3.0,
+      "cpoe_diff": -6.084086956521744,
+      "separation_diff": -0.10838939603833486,
+      "yac_oe_diff": 1.589910203252864,
+      "ryoe_diff": 0.1232889304247331,
+      "elo_diff": -219.85490606843496,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.0146,
+      0.01596,
+      0.01735,
+      0.01876,
+      0.02016,
+      0.02154,
+      0.01058,
+      0.03203,
+      0.02365,
+      0.0134,
+      0.02698,
+      0.03338,
+      0.02619,
+      0.0176,
+      0.04433,
+      0.02609,
+      0.0134,
+      0.01638,
+      0.03016,
+      0.0086,
+      0.02367,
+      0.05627,
+      0.03615,
+      0.01919,
+      0.02628,
+      0.06422,
+      0.01949,
+      0.01539,
+      0.0025,
+      0.01599,
+      0.0133,
+      0.04777,
+      0.01336,
+      0.01013,
+      0.0165,
+      0.0202,
+      0.00949,
+      0.00339,
+      0.01201,
+      0.00428,
+      0.0028,
+      0.0024,
+      0.0072,
+      0.00207,
+      0.00287,
+      0.0028,
+      0.00244,
+      0.00084,
+      0.0018,
+      0.00192,
+      0.0007,
+      0.00057,
+      0.00116,
+      0.00052,
+      0.00055,
+      0.00044,
+      0.00036
+     ],
+     "binned": false,
+     "tail_below": 0.10651,
+     "tail_above": 0.00127,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/atl.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/det.png"
   },
   {
-   "game_id": "2026-W12-LAC-NE",
-   "home": "LAC",
-   "away": "NE",
-   "home_name": "Los Angeles Chargers",
-   "away_name": "New England Patriots",
-   "start": "2026-11-29T21:05:00Z",
+   "game_id": "2026-W13-CHI-JAX",
+   "home": "CHI",
+   "away": "JAX",
+   "home_name": "Chicago Bears",
+   "away_name": "Jacksonville Jaguars",
+   "start": "2026-12-06T18:00:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
-    "home_qb_name": "DJ Uiagalelei",
-    "away_qb_name": "Drake Maye",
-    "roof": "dome",
+    "home_qb_name": "Caleb Williams",
+    "away_qb_name": "Trevor Lawrence",
+    "roof": "outdoors",
     "div_game": 0,
     "key_player": [
      {
-      "team": "NE",
+      "team": "CHI",
+      "role": "QB1",
+      "text": "Caleb Williams listed Questionable",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Soldier Field",
+     "roof": "outdoors",
+     "surface": "grass",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 47.4,
+     "wind_mph": 6.9,
+     "precip_prob": 39,
+     "forecast_hour": "2026-12-06T13:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Roschon Johnson",
+        "position": "RB",
+        "status": "Out"
+       },
+       {
+        "player": "Colston Loveland",
+        "position": "TE",
+        "status": "Out"
+       },
+       {
+        "player": "Kyler Gordon",
+        "position": "CB",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 4,
+       "Questionable": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Parker Washington",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Bhayshul Tuten",
+        "position": "RB",
+        "status": "Out"
+       },
+       {
+        "player": "Walker Little",
+        "position": "OT",
+        "status": "Out"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 6,
+       "Questionable": 2
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 10,
+     "away_days": 7,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 864,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.50667,
+    "margin_mean": 0.061,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.046668999537458,
+      "rest_diff": 3.0,
+      "cpoe_diff": -1.1060892788645933,
+      "separation_diff": 0.4187232580241358,
+      "yac_oe_diff": -0.031758757650476976,
+      "ryoe_diff": 0.07144231424872671,
+      "elo_diff": 15.09547143350187,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00324,
+      0.00379,
+      0.0044,
+      0.00509,
+      0.00585,
+      0.00669,
+      0.00351,
+      0.01137,
+      0.00898,
+      0.00544,
+      0.01171,
+      0.0155,
+      0.01301,
+      0.00935,
+      0.02517,
+      0.01584,
+      0.0087,
+      0.01138,
+      0.0224,
+      0.00683,
+      0.02011,
+      0.05111,
+      0.03511,
+      0.01994,
+      0.0292,
+      0.07629,
+      0.02477,
+      0.02091,
+      0.00364,
+      0.02485,
+      0.02209,
+      0.08488,
+      0.02539,
+      0.02059,
+      0.03585,
+      0.04695,
+      0.02358,
+      0.00901,
+      0.03414,
+      0.01302,
+      0.00912,
+      0.00833,
+      0.02677,
+      0.00825,
+      0.01221,
+      0.01273,
+      0.01188,
+      0.00437,
+      0.01,
+      0.01142,
+      0.00448,
+      0.00389,
+      0.00842,
+      0.00408,
+      0.00457,
+      0.00395,
+      0.00338
+     ],
+     "binned": false,
+     "tail_below": 0.01583,
+     "tail_above": 0.01666,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/chi.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/jax.png"
+  },
+  {
+   "game_id": "2026-W13-CLE-CIN",
+   "home": "CLE",
+   "away": "CIN",
+   "home_name": "Cleveland Browns",
+   "away_name": "Cincinnati Bengals",
+   "start": "2026-12-06T18:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Shedeur Sanders",
+    "away_qb_name": "Joe Burrow",
+    "roof": "outdoors",
+    "div_game": 1,
+    "key_player": [
+     {
+      "team": "CIN",
+      "role": "QB1",
+      "text": "Joe Burrow listed Questionable",
+      "source": "ESPN injury report"
+     },
+     {
+      "team": "CLE",
       "role": "QB1",
       "text": "Starter unconfirmed: the feeds disagree on who is starting",
       "source": "nflverse games.csv last start vs depth chart",
       "source_conflict": true
-     },
-     {
-      "team": "LAC",
-      "role": "QB1",
-      "text": "Justin Herbert listed Out",
-      "source": "nflverse injury report"
      }
     ],
     "venue": {
-     "name": "SoFi Stadium",
+     "name": "Huntington Bank Field",
+     "roof": "outdoors",
+     "surface": "grass",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 51.8,
+     "wind_mph": 6.5,
+     "precip_prob": 8,
+     "forecast_hour": "2026-12-06T13:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Deshaun Watson",
+        "position": "QB",
+        "status": "Out"
+       },
+       {
+        "player": "Denzel Boston",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Derek Barnett",
+        "position": "DE",
+        "status": "Out"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Out": 3,
+       "Questionable": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Tee Higgins",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Dalton Risner",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Oren Burks",
+        "position": "LB",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 4,
+       "Questionable": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 7,
+     "away_days": 7,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 223,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.22239,
+    "margin_mean": -10.293,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.25435346339329223,
+      "rest_diff": 0.0,
+      "cpoe_diff": -11.034642315892215,
+      "separation_diff": 0.5548354034828535,
+      "yac_oe_diff": 0.39222487224248814,
+      "ryoe_diff": -0.32582714732057705,
+      "elo_diff": -169.39129155306637,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.01317,
+      0.01448,
+      0.01584,
+      0.01722,
+      0.01862,
+      0.02002,
+      0.00989,
+      0.03012,
+      0.02238,
+      0.01276,
+      0.02584,
+      0.03216,
+      0.02539,
+      0.01716,
+      0.04349,
+      0.02575,
+      0.01331,
+      0.01636,
+      0.03031,
+      0.0087,
+      0.02408,
+      0.05759,
+      0.03722,
+      0.01988,
+      0.02739,
+      0.06733,
+      0.02056,
+      0.01633,
+      0.00267,
+      0.01718,
+      0.01437,
+      0.05192,
+      0.01461,
+      0.01115,
+      0.01826,
+      0.0225,
+      0.01063,
+      0.00382,
+      0.01362,
+      0.00489,
+      0.00322,
+      0.00277,
+      0.00836,
+      0.00242,
+      0.00338,
+      0.00331,
+      0.00291,
+      0.00101,
+      0.00217,
+      0.00233,
+      0.00086,
+      0.0007,
+      0.00143,
+      0.00065,
+      0.00069,
+      0.00056,
+      0.00045
+     ],
+     "binned": false,
+     "tail_below": 0.09221,
+     "tail_above": 0.00165,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/cle.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/cin.png"
+  },
+  {
+   "game_id": "2026-W13-NO-GB",
+   "home": "NO",
+   "away": "GB",
+   "home_name": "New Orleans Saints",
+   "away_name": "Green Bay Packers",
+   "start": "2026-12-06T18:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Tyler Shough",
+    "away_qb_name": "Jordan Love",
+    "roof": "dome",
+    "div_game": 0,
+    "key_player": [
+     {
+      "team": "NO",
+      "role": "QB1",
+      "text": "Tyler Shough listed Questionable",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Caesars Superdome",
      "roof": "dome",
-     "surface": null,
+     "surface": "sportturf",
      "neutral": false,
      "in_price": false
     },
@@ -1152,10 +858,449 @@
     },
     "injuries": {
      "status": "reported",
-     "source": "nflverse",
+     "source": "espn",
      "in_price": false,
      "note": "Not in the price.",
      "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Juwan Johnson",
+        "position": "TE",
+        "status": "Out"
+       },
+       {
+        "player": "Asim Richards",
+        "position": "OT",
+        "status": "Out"
+       },
+       {
+        "player": "Taliese Fuaga",
+        "position": "OT",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 3,
+       "Questionable": 2
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Josh Jacobs",
+        "position": "RB",
+        "status": "Out"
+       },
+       {
+        "player": "Zaire Franklin",
+        "position": "LB",
+        "status": "Out"
+       },
+       {
+        "player": "Christian Watson",
+        "position": "WR",
+        "status": "Questionable"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Out": 2,
+       "Questionable": 2
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 7,
+     "away_days": 11,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 1011,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.31886,
+    "margin_mean": -6.34,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.1497754108138587,
+      "rest_diff": -4.0,
+      "cpoe_diff": 0.030432796803452927,
+      "separation_diff": 0.07842213877873494,
+      "yac_oe_diff": -1.0020908496282983,
+      "ryoe_diff": 0.6014900455176654,
+      "elo_diff": -164.57548040629308,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00842,
+      0.00947,
+      0.0106,
+      0.01179,
+      0.01304,
+      0.01434,
+      0.00725,
+      0.02258,
+      0.01716,
+      0.01001,
+      0.02073,
+      0.02639,
+      0.02132,
+      0.01474,
+      0.03821,
+      0.02315,
+      0.01224,
+      0.01539,
+      0.02916,
+      0.00856,
+      0.02424,
+      0.05932,
+      0.03922,
+      0.02143,
+      0.0302,
+      0.07594,
+      0.02372,
+      0.01928,
+      0.00323,
+      0.02122,
+      0.01815,
+      0.06712,
+      0.01932,
+      0.01508,
+      0.02526,
+      0.03185,
+      0.01539,
+      0.00566,
+      0.02064,
+      0.00758,
+      0.0051,
+      0.00449,
+      0.01388,
+      0.00411,
+      0.00587,
+      0.00588,
+      0.00528,
+      0.00187,
+      0.00412,
+      0.00453,
+      0.00171,
+      0.00143,
+      0.00298,
+      0.00139,
+      0.00149,
+      0.00124,
+      0.00103
+     ],
+     "binned": false,
+     "tail_below": 0.05105,
+     "tail_above": 0.00418,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/no.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png"
+  },
+  {
+   "game_id": "2026-W13-NYG-SF",
+   "home": "NYG",
+   "away": "SF",
+   "home_name": "New York Giants",
+   "away_name": "San Francisco 49ers",
+   "start": "2026-12-06T18:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "J.J. McCarthy",
+    "away_qb_name": "Brock Purdy",
+    "roof": "outdoors",
+    "div_game": 0,
+    "key_player": [
+     {
+      "team": "SF",
+      "role": "QB1",
+      "text": "Brock Purdy listed Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "MetLife Stadium",
+     "roof": "outdoors",
+     "surface": "fieldturf",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 51.2,
+     "wind_mph": 7.5,
+     "precip_prob": 1,
+     "forecast_hour": "2026-12-06T13:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Tyrone Tracy Jr.",
+        "position": "RB",
+        "status": "Out"
+       },
+       {
+        "player": "Shelby Harris",
+        "position": "DT",
+        "status": "Out"
+       },
+       {
+        "player": "Dru Phillips",
+        "position": "CB",
+        "status": "Out"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 4,
+       "Questionable": 4
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Brock Purdy",
+        "position": "QB",
+        "status": "Out"
+       },
+       {
+        "player": "Jordan Watkins",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Colton McKivitz",
+        "position": "OT",
+        "status": "Out"
+       }
+      ],
+      "more": 3,
+      "counts": {
+       "Out": 3,
+       "Doubtful": 1,
+       "Questionable": 2
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 7,
+     "away_days": 7,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 2547,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.2074,
+    "margin_mean": -10.993,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.32784786973773294,
+      "rest_diff": 0.0,
+      "cpoe_diff": -8.059900221729485,
+      "separation_diff": 0.049948589875734584,
+      "yac_oe_diff": -0.35109603530234823,
+      "ryoe_diff": -0.26907268786448124,
+      "elo_diff": -186.0843763638993,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.0141,
+      0.01544,
+      0.01682,
+      0.01822,
+      0.01963,
+      0.02102,
+      0.01034,
+      0.03138,
+      0.02322,
+      0.01319,
+      0.0266,
+      0.03297,
+      0.02593,
+      0.01746,
+      0.04407,
+      0.02599,
+      0.01338,
+      0.01639,
+      0.03023,
+      0.00864,
+      0.02383,
+      0.05677,
+      0.03654,
+      0.01944,
+      0.02668,
+      0.06533,
+      0.01987,
+      0.01572,
+      0.00256,
+      0.01641,
+      0.01367,
+      0.04921,
+      0.01379,
+      0.01048,
+      0.0171,
+      0.02099,
+      0.00988,
+      0.00354,
+      0.01256,
+      0.00449,
+      0.00294,
+      0.00252,
+      0.00759,
+      0.00219,
+      0.00304,
+      0.00297,
+      0.0026,
+      0.00089,
+      0.00192,
+      0.00205,
+      0.00076,
+      0.00061,
+      0.00125,
+      0.00057,
+      0.00059,
+      0.00048,
+      0.00039
+     ],
+     "binned": false,
+     "tail_below": 0.10138,
+     "tail_above": 0.0014,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/nyg.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png"
+  },
+  {
+   "game_id": "2026-W13-TB-LAC",
+   "home": "TB",
+   "away": "LAC",
+   "home_name": "Tampa Bay Buccaneers",
+   "away_name": "Los Angeles Chargers",
+   "start": "2026-12-06T18:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Baker Mayfield",
+    "away_qb_name": "DJ Uiagalelei",
+    "roof": "outdoors",
+    "div_game": 0,
+    "key_player": [
+     {
+      "team": "LAC",
+      "role": "QB1",
+      "text": "Justin Herbert listed Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Raymond James Stadium",
+     "roof": "outdoors",
+     "surface": "grass",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 84.1,
+     "wind_mph": 8.7,
+     "precip_prob": 0,
+     "forecast_hour": "2026-12-06T13:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Easton Stick",
+        "position": "QB",
+        "status": "Out"
+       },
+       {
+        "player": "Jalen McMillan",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Billy Schrauth",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 8
+      }
+     },
+     "away": {
       "status": "reported",
       "shown": [
        {
@@ -1169,19 +1314,977 @@
         "status": "Out"
        },
        {
-        "player": "Daiyan Henley",
-        "position": "LB",
+        "player": "Rashawn Slater",
+        "position": "OT",
         "status": "Out"
        }
       ],
       "more": 5,
       "counts": {
+       "Out": 6,
+       "Doubtful": 1,
+       "Questionable": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 6,
+     "away_days": 7,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 2152,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.55833,
+    "margin_mean": 1.756,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": 0.15325014059876035,
+      "rest_diff": -1.0,
+      "cpoe_diff": -1.259556252801433,
+      "separation_diff": 0.2156115203751412,
+      "yac_oe_diff": -0.06686772361775711,
+      "ryoe_diff": 1.0937277542463308,
+      "elo_diff": 77.76339254486788,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00241,
+      0.00284,
+      0.00334,
+      0.0039,
+      0.00453,
+      0.00523,
+      0.00277,
+      0.00908,
+      0.00724,
+      0.00444,
+      0.00964,
+      0.01289,
+      0.01093,
+      0.00794,
+      0.0216,
+      0.01373,
+      0.00762,
+      0.01007,
+      0.02002,
+      0.00617,
+      0.01835,
+      0.04712,
+      0.03271,
+      0.01876,
+      0.02776,
+      0.07329,
+      0.02404,
+      0.0205,
+      0.0036,
+      0.02487,
+      0.02234,
+      0.08673,
+      0.02621,
+      0.02147,
+      0.03777,
+      0.04999,
+      0.02537,
+      0.0098,
+      0.03748,
+      0.01444,
+      0.01022,
+      0.00943,
+      0.03063,
+      0.00953,
+      0.01426,
+      0.01502,
+      0.01416,
+      0.00526,
+      0.01216,
+      0.01403,
+      0.00557,
+      0.00488,
+      0.01068,
+      0.00522,
+      0.00591,
+      0.00516,
+      0.00447
+     ],
+     "binned": false,
+     "tail_below": 0.01116,
+     "tail_above": 0.02326,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/tb.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png"
+  },
+  {
+   "game_id": "2026-W13-TEN-WAS",
+   "home": "TEN",
+   "away": "WAS",
+   "home_name": "Tennessee Titans",
+   "away_name": "Washington Commanders",
+   "start": "2026-12-06T18:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Cam Ward",
+    "away_qb_name": "Jayden Daniels",
+    "roof": "outdoors",
+    "div_game": 0,
+    "key_player": [],
+    "venue": {
+     "name": "Nissan Stadium",
+     "roof": "outdoors",
+     "surface": "grass",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 66.9,
+     "wind_mph": 13.3,
+     "precip_prob": 59,
+     "forecast_hour": "2026-12-06T13:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Fernando Carmona",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Cor'Dale Flott",
+        "position": "CB",
+        "status": "Out"
+       },
+       {
+        "player": "Terrell Burgess",
+        "position": "S",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
        "Out": 3,
-       "Doubtful": 2,
-       "Questionable": 3
+       "Questionable": 2
       }
      },
      "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Dyami Brown",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Laremy Tunsil",
+        "position": "OT",
+        "status": "Out"
+       },
+       {
+        "player": "Amik Robertson",
+        "position": "CB",
+        "status": "Out"
+       }
+      ],
+      "more": 3,
+      "counts": {
+       "Out": 3,
+       "Doubtful": 1,
+       "Questionable": 2
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 7,
+     "away_days": 7,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 575,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.28762,
+    "margin_mean": -7.536,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.044202493954671254,
+      "rest_diff": 0.0,
+      "cpoe_diff": -1.3260850392859072,
+      "separation_diff": 0.19079023027820652,
+      "yac_oe_diff": 0.3251704692321511,
+      "ryoe_diff": 0.9055755039162213,
+      "elo_diff": -201.62338285191458,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00975,
+      0.01089,
+      0.0121,
+      0.01337,
+      0.01468,
+      0.01604,
+      0.00805,
+      0.0249,
+      0.0188,
+      0.01089,
+      0.02239,
+      0.02831,
+      0.0227,
+      0.01559,
+      0.04014,
+      0.02414,
+      0.01268,
+      0.01583,
+      0.02979,
+      0.00869,
+      0.02442,
+      0.05934,
+      0.03896,
+      0.02114,
+      0.02959,
+      0.07389,
+      0.02292,
+      0.0185,
+      0.00307,
+      0.02008,
+      0.01706,
+      0.06263,
+      0.0179,
+      0.01387,
+      0.02309,
+      0.0289,
+      0.01387,
+      0.00507,
+      0.01834,
+      0.00669,
+      0.00447,
+      0.00391,
+      0.012,
+      0.00353,
+      0.005,
+      0.00498,
+      0.00444,
+      0.00156,
+      0.00341,
+      0.00373,
+      0.0014,
+      0.00116,
+      0.0024,
+      0.00111,
+      0.00119,
+      0.00098,
+      0.0008
+     ],
+     "binned": false,
+     "tail_below": 0.0617,
+     "tail_above": 0.00317,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ten.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/wsh.png"
+  },
+  {
+   "game_id": "2026-W13-ARI-PHI",
+   "home": "ARI",
+   "away": "PHI",
+   "home_name": "Arizona Cardinals",
+   "away_name": "Philadelphia Eagles",
+   "start": "2026-12-06T21:05:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Carson Beck",
+    "away_qb_name": "Joe Milton III",
+    "div_game": 0,
+    "key_player": [
+     {
+      "team": "ARI",
+      "role": "QB1",
+      "text": "Carson Beck listed Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "State Farm Stadium",
+     "roof": "nan",
+     "surface": "grass",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 62.4,
+     "wind_mph": 4.7,
+     "precip_prob": 0,
+     "forecast_hour": "2026-12-06T16:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Carson Beck",
+        "position": "QB",
+        "status": "Out"
+       },
+       {
+        "player": "Jeremiyah Love",
+        "position": "RB",
+        "status": "Out"
+       },
+       {
+        "player": "Jon Gaines II",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 5,
+       "Doubtful": 1,
+       "Questionable": 2
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Arnold Ebiketie",
+        "position": "LB",
+        "status": "Out"
+       },
+       {
+        "player": "Jonathan Jones",
+        "position": "CB",
+        "status": "Out"
+       },
+       {
+        "player": "DeVonta Smith",
+        "position": "WR",
+        "status": "Questionable"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 2,
+       "Questionable": 6
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 7,
+     "away_days": 10,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 2086,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.41693,
+    "margin_mean": -2.893,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": 0.005077473141097619,
+      "rest_diff": -3.0,
+      "cpoe_diff": 5.204702249283557,
+      "separation_diff": -0.15960957425507605,
+      "yac_oe_diff": 0.3242773191088866,
+      "ryoe_diff": -0.00781948952785913,
+      "elo_diff": -109.88447865812782,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00521,
+      0.00599,
+      0.00684,
+      0.00776,
+      0.00876,
+      0.00984,
+      0.00507,
+      0.01614,
+      0.01252,
+      0.00745,
+      0.01576,
+      0.02048,
+      0.01688,
+      0.01192,
+      0.03153,
+      0.01949,
+      0.01052,
+      0.0135,
+      0.02611,
+      0.00783,
+      0.02262,
+      0.05648,
+      0.03811,
+      0.02126,
+      0.03058,
+      0.07849,
+      0.02503,
+      0.02076,
+      0.00355,
+      0.0238,
+      0.02078,
+      0.07844,
+      0.02305,
+      0.01836,
+      0.0314,
+      0.04039,
+      0.01993,
+      0.00748,
+      0.02783,
+      0.01043,
+      0.00717,
+      0.00644,
+      0.02032,
+      0.00615,
+      0.00895,
+      0.00916,
+      0.00839,
+      0.00303,
+      0.00682,
+      0.00765,
+      0.00295,
+      0.00251,
+      0.00535,
+      0.00254,
+      0.0028,
+      0.00238,
+      0.002
+     ],
+     "binned": false,
+     "tail_below": 0.02806,
+     "tail_above": 0.00898,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ari.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/phi.png"
+  },
+  {
+   "game_id": "2026-W13-DEN-MIA",
+   "home": "DEN",
+   "away": "MIA",
+   "home_name": "Denver Broncos",
+   "away_name": "Miami Dolphins",
+   "start": "2026-12-06T21:05:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Bo Nix",
+    "away_qb_name": "Kyle McCord",
+    "roof": "outdoors",
+    "div_game": 0,
+    "key_player": [],
+    "venue": {
+     "name": "Empower Field at Mile High",
+     "roof": "outdoors",
+     "surface": "grass",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 33.9,
+     "wind_mph": 3.1,
+     "precip_prob": 30,
+     "forecast_hour": "2026-12-06T16:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Caleb Lohner",
+        "position": "TE",
+        "status": "Out"
+       },
+       {
+        "player": "Sai'vion Jones",
+        "position": "DE",
+        "status": "Out"
+       },
+       {
+        "player": "Jonah Elliss",
+        "position": "LB",
+        "status": "Out"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Out": 4
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Malik Willis",
+        "position": "QB",
+        "status": "Out"
+       },
+       {
+        "player": "Jared Wayne",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Malik Washington",
+        "position": "WR",
+        "status": "Out"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 5,
+       "Questionable": 3
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 9,
+     "away_days": 7,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 1716,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.76709,
+    "margin_mean": 9.515,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": 0.07214862743030807,
+      "rest_diff": 2.0,
+      "cpoe_diff": -1.4387775581169584,
+      "separation_diff": 0.5985632496532984,
+      "yac_oe_diff": -1.0772326493254591,
+      "ryoe_diff": -0.6718193057044666,
+      "elo_diff": 300.8920471584886,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00052,
+      0.00064,
+      0.00079,
+      0.00096,
+      0.00117,
+      0.00142,
+      0.00079,
+      0.00269,
+      0.00225,
+      0.00144,
+      0.00328,
+      0.00459,
+      0.00408,
+      0.0031,
+      0.00882,
+      0.00587,
+      0.00341,
+      0.00472,
+      0.00982,
+      0.00317,
+      0.00986,
+      0.02651,
+      0.01926,
+      0.01156,
+      0.01791,
+      0.0495,
+      0.01699,
+      0.01517,
+      0.00279,
+      0.02017,
+      0.01896,
+      0.07705,
+      0.02437,
+      0.0209,
+      0.03849,
+      0.05331,
+      0.02832,
+      0.01145,
+      0.04584,
+      0.01849,
+      0.01369,
+      0.01323,
+      0.04497,
+      0.01465,
+      0.02295,
+      0.02529,
+      0.02495,
+      0.00971,
+      0.02349,
+      0.02837,
+      0.01178,
+      0.01081,
+      0.02477,
+      0.01268,
+      0.01502,
+      0.01373,
+      0.01244
+     ],
+     "binned": false,
+     "tail_below": 0.00194,
+     "tail_above": 0.08508,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/den.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/mia.png"
+  },
+  {
+   "game_id": "2026-W13-MIN-CAR",
+   "home": "MIN",
+   "away": "CAR",
+   "home_name": "Minnesota Vikings",
+   "away_name": "Carolina Panthers",
+   "start": "2026-12-06T21:25:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Kirk Cousins",
+    "away_qb_name": "Bryce Young",
+    "roof": "dome",
+    "div_game": 0,
+    "key_player": [],
+    "venue": {
+     "name": "U.S. Bank Stadium",
+     "roof": "dome",
+     "surface": "sportturf",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Jordan Addison",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Christian Darrisaw",
+        "position": "OT",
+        "status": "Out"
+       },
+       {
+        "player": "Blake Cashman",
+        "position": "LB",
+        "status": "Out"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Out": 4
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Haynes King",
+        "position": "QB",
+        "status": "Out"
+       },
+       {
+        "player": "Jonathon Brooks",
+        "position": "RB",
+        "status": "Out"
+       },
+       {
+        "player": "Brady Christensen",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 8
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 7,
+     "away_days": 6,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 938,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.58328,
+    "margin_mean": 2.587,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.17636928778125005,
+      "rest_diff": 1.0,
+      "cpoe_diff": -0.9396439985540785,
+      "separation_diff": 0.12888331100042683,
+      "yac_oe_diff": -0.43234917239597837,
+      "ryoe_diff": -1.4923135072762517,
+      "elo_diff": 132.5122706736081,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00207,
+      0.00246,
+      0.0029,
+      0.0034,
+      0.00397,
+      0.00461,
+      0.00246,
+      0.00808,
+      0.00648,
+      0.00399,
+      0.00872,
+      0.01171,
+      0.00998,
+      0.00728,
+      0.01991,
+      0.01273,
+      0.0071,
+      0.00942,
+      0.01883,
+      0.00584,
+      0.01743,
+      0.045,
+      0.03139,
+      0.0181,
+      0.02691,
+      0.07141,
+      0.02354,
+      0.02018,
+      0.00356,
+      0.02473,
+      0.02232,
+      0.08709,
+      0.02645,
+      0.02178,
+      0.03851,
+      0.05121,
+      0.02612,
+      0.01014,
+      0.03898,
+      0.0151,
+      0.01073,
+      0.00996,
+      0.0325,
+      0.01017,
+      0.01529,
+      0.01618,
+      0.01533,
+      0.00572,
+      0.0133,
+      0.01543,
+      0.00615,
+      0.00542,
+      0.01192,
+      0.00586,
+      0.00666,
+      0.00585,
+      0.00509
+     ],
+     "binned": false,
+     "tail_below": 0.00935,
+     "tail_above": 0.02722,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/min.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png"
+  },
+  {
+   "game_id": "2026-W13-NE-BUF",
+   "home": "NE",
+   "away": "BUF",
+   "home_name": "New England Patriots",
+   "away_name": "Buffalo Bills",
+   "start": "2026-12-06T21:25:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Drake Maye",
+    "away_qb_name": "Josh Allen",
+    "roof": "outdoors",
+    "div_game": 1,
+    "key_player": [
+     {
+      "team": "NE",
+      "role": "QB1",
+      "text": "Starter unconfirmed: the feeds disagree on who is starting",
+      "source": "nflverse games.csv last start vs depth chart",
+      "source_conflict": true
+     }
+    ],
+    "venue": {
+     "name": "Gillette Stadium",
+     "roof": "outdoors",
+     "surface": "fieldturf",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 42.4,
+     "wind_mph": 5.5,
+     "precip_prob": 2,
+     "forecast_hour": "2026-12-06T16:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
       "status": "reported",
       "shown": [
        {
@@ -1200,98 +2303,17 @@
         "status": "Out"
        }
       ],
-      "more": 5,
-      "counts": {
-       "Out": 4,
-       "Questionable": 4
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 7,
-     "away_days": 14,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 2589,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ne.png"
-  },
-  {
-   "game_id": "2026-W12-ARI-WAS",
-   "home": "ARI",
-   "away": "WAS",
-   "home_name": "Arizona Cardinals",
-   "away_name": "Washington Commanders",
-   "start": "2026-11-29T21:25:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Josh Johnson",
-    "away_qb_name": "Jayden Daniels",
-    "roof": "open",
-    "div_game": 0,
-    "key_player": [
-     {
-      "team": "ARI",
-      "role": "QB1",
-      "text": "Carson Beck listed Out",
-      "source": "nflverse injury report"
-     }
-    ],
-    "venue": {
-     "name": "State Farm Stadium",
-     "roof": "open",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "no report",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Carson Beck",
-        "position": "QB",
-        "status": "Out"
-       },
-       {
-        "player": "Jon Gaines II",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Zachary Carter",
-        "position": "DT",
-        "status": "Out"
-       }
-      ],
       "more": 3,
       "counts": {
-       "Out": 3,
-       "Questionable": 3
+       "Out": 5,
+       "Questionable": 1
       }
      },
      "away": {
       "status": "reported",
       "shown": [
        {
-        "player": "Amik Robertson",
+        "player": "Christian Benford",
         "position": "CB",
         "status": "Out"
        }
@@ -1305,347 +2327,32 @@
     },
     "rest": {
      "home_days": 7,
-     "away_days": 6,
+     "away_days": 10,
      "in_price": true,
      "note": "The rest difference is one of the model's inputs."
     },
     "travel": {
-     "away_miles": 1995,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ari.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/wsh.png"
-  },
-  {
-   "game_id": "2026-W12-SF-SEA",
-   "home": "SF",
-   "away": "SEA",
-   "home_name": "San Francisco 49ers",
-   "away_name": "Seattle Seahawks",
-   "start": "2026-11-29T21:25:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Mac Jones",
-    "away_qb_name": "Sam Darnold",
-    "roof": "outdoors",
-    "div_game": 1,
-    "key_player": [
-     {
-      "team": "SF",
-      "role": "QB1",
-      "text": "Brock Purdy listed Out",
-      "source": "nflverse injury report"
-     }
-    ],
-    "venue": {
-     "name": "Levi's Stadium",
-     "roof": "outdoors",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "no report",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Brock Purdy",
-        "position": "QB",
-        "status": "Out"
-       },
-       {
-        "player": "Jordan Watkins",
-        "position": "WR",
-        "status": "Out"
-       },
-       {
-        "player": "Mike Evans",
-        "position": "WR",
-        "status": "Questionable"
-       }
-      ],
-      "more": 4,
-      "counts": {
-       "Out": 2,
-       "Questionable": 5
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Abraham Lucas",
-        "position": "T",
-        "status": "Out"
-       },
-       {
-        "player": "Quenton Nelson",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Jarran Reed",
-        "position": "DT",
-        "status": "Out"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Out": 3
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 7,
-     "away_days": 14,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 704,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sea.png"
-  },
-  {
-   "game_id": "2026-W12-CLE-LV",
-   "home": "CLE",
-   "away": "LV",
-   "home_name": "Cleveland Browns",
-   "away_name": "Las Vegas Raiders",
-   "start": "2026-11-30T01:20:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Deshaun Watson",
-    "away_qb_name": "Fernando Mendoza",
-    "roof": "outdoors",
-    "div_game": 0,
-    "key_player": [
-     {
-      "team": "CLE",
-      "role": "QB1",
-      "text": "Deshaun Watson listed Questionable",
-      "source": "ESPN injury report"
-     }
-    ],
-    "venue": {
-     "name": "Huntington Bank Field",
-     "roof": "outdoors",
-     "surface": null,
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "no report",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Derek Barnett",
-        "position": "DE",
-        "status": "Out"
-       },
-       {
-        "player": "Denzel Boston",
-        "position": "WR",
-        "status": "Questionable"
-       },
-       {
-        "player": "Austin Barber",
-        "position": "G",
-        "status": "Questionable"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Out": 1,
-       "Questionable": 2
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Jackson Powers-Johnson",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Adam Butler",
-        "position": "DT",
-        "status": "Out"
-       },
-       {
-        "player": "Tim Keenan III",
-        "position": "DT",
-        "status": "Out"
-       }
-      ],
-      "more": 5,
-      "counts": {
-       "Out": 4,
-       "Questionable": 4
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 14,
-     "away_days": 7,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 1829,
-     "in_price": false
-    }
-   },
-   "refusal": null,
-   "started": true,
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/cle.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lv.png"
-  },
-  {
-   "game_id": "2026-W12-TB-CAR",
-   "home": "TB",
-   "away": "CAR",
-   "home_name": "Tampa Bay Buccaneers",
-   "away_name": "Carolina Panthers",
-   "start": "2026-12-01T01:15:00Z",
-   "markets": {},
-   "headline": "spread",
-   "context": {
-    "home_qb_name": "Baker Mayfield",
-    "away_qb_name": "Bryce Young",
-    "roof": "outdoors",
-    "div_game": 1,
-    "key_player": [],
-    "venue": {
-     "name": "Raymond James Stadium",
-     "roof": "outdoors",
-     "surface": "grass",
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "forecast",
-     "temp_f": 66.8,
-     "wind_mph": 5.3,
-     "precip_prob": 10,
-     "forecast_hour": "2026-11-30T20:00",
-     "source": "Open-Meteo",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "nflverse",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Benjamin Morrison",
-        "position": "CB",
-        "status": "Out"
-       },
-       {
-        "player": "Josh Hayes",
-        "position": "CB",
-        "status": "Out"
-       },
-       {
-        "player": "Antoine Winfield Jr.",
-        "position": "S",
-        "status": "Out"
-       }
-      ],
-      "more": 4,
-      "counts": {
-       "Out": 3,
-       "Questionable": 4
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Bobby Okereke",
-        "position": "LB",
-        "status": "Out"
-       },
-       {
-        "player": "Patrick Jones II",
-        "position": "LB",
-        "status": "Out"
-       },
-       {
-        "player": "Jonathon Brooks",
-        "position": "RB",
-        "status": "Questionable"
-       }
-      ],
-      "more": 2,
-      "counts": {
-       "Out": 2,
-       "Questionable": 3
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_days": 8,
-     "away_days": 8,
-     "in_price": true,
-     "note": "The rest difference is one of the model's inputs."
-    },
-    "travel": {
-     "away_miles": 510,
+     "away_miles": 386,
      "in_price": false
     }
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.46034,
-    "margin_mean": -1.454,
+    "p_home_win": 0.37812,
+    "margin_mean": -4.215,
     "total_mean": null,
     "provenance": {
      "coefficient_set": "full_ensemble",
      "ngs_present": true,
      "reason": null,
      "feature_values": {
-      "rating_diff": -0.11425071941274513,
-      "rest_diff": 0.0,
-      "cpoe_diff": -5.274233223062376,
-      "separation_diff": 0.29372035376356553,
-      "yac_oe_diff": 0.2928826404592392,
-      "ryoe_diff": 0.15491952318735902,
-      "elo_diff": 33.973441706453286,
+      "rating_diff": -0.040413123423784836,
+      "rest_diff": -3.0,
+      "cpoe_diff": 5.759449689691744,
+      "separation_diff": 0.09289790314574953,
+      "yac_oe_diff": -0.2152226643923087,
+      "ryoe_diff": -0.5589131928436288,
+      "elo_diff": -170.30514825549426,
       "is_neutral_site": false
      }
     },
@@ -1653,67 +2360,67 @@
      "from": -28,
      "to": 28,
      "mass": [
-      0.00417,
-      0.00483,
-      0.00556,
-      0.00637,
-      0.00725,
-      0.00821,
-      0.00427,
-      0.0137,
-      0.01072,
-      0.00644,
-      0.01373,
-      0.018,
-      0.01497,
-      0.01066,
-      0.02845,
-      0.01774,
-      0.00966,
-      0.01251,
-      0.0244,
-      0.00738,
+      0.00633,
+      0.00721,
+      0.00817,
+      0.0092,
+      0.0103,
+      0.01148,
+      0.00587,
+      0.01853,
+      0.01426,
+      0.00842,
+      0.01767,
+      0.02278,
+      0.01863,
+      0.01305,
+      0.03425,
+      0.02101,
+      0.01125,
+      0.01432,
+      0.02748,
+      0.00817,
+      0.02343,
+      0.05805,
+      0.03886,
       0.0215,
-      0.05416,
-      0.03687,
-      0.02074,
-      0.0301,
-      0.07793,
-      0.02506,
-      0.02097,
-      0.00361,
-      0.02446,
-      0.02155,
-      0.08204,
-      0.02432,
-      0.01954,
-      0.03371,
-      0.04374,
-      0.02177,
-      0.00825,
-      0.03094,
-      0.01169,
-      0.00811,
-      0.00734,
-      0.02339,
-      0.00714,
-      0.01048,
-      0.01082,
-      0.01,
-      0.00364,
-      0.00826,
-      0.00935,
-      0.00364,
-      0.00313,
-      0.00671,
-      0.00322,
-      0.00357,
-      0.00306,
-      0.0026
+      0.03069,
+      0.07815,
+      0.02472,
+      0.02034,
+      0.00345,
+      0.02296,
+      0.01989,
+      0.07447,
+      0.02171,
+      0.01715,
+      0.02911,
+      0.03715,
+      0.01819,
+      0.00677,
+      0.025,
+      0.00929,
+      0.00634,
+      0.00565,
+      0.01768,
+      0.00531,
+      0.00766,
+      0.00778,
+      0.00708,
+      0.00254,
+      0.00566,
+      0.00629,
+      0.00241,
+      0.00204,
+      0.0043,
+      0.00203,
+      0.00221,
+      0.00186,
+      0.00156
      ],
      "binned": false,
-     "tail_below": 0.02137,
-     "tail_above": 0.0122,
+     "tail_below": 0.03563,
+     "tail_above": 0.00673,
      "key_numbers": [
       -7,
       -3,
@@ -1727,14 +2434,415 @@
      "reason": "Not priced: the totals model failed its grade."
     }
    },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/tb.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png"
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ne.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/buf.png"
+  },
+  {
+   "game_id": "2026-W13-PIT-HOU",
+   "home": "PIT",
+   "away": "HOU",
+   "home_name": "Pittsburgh Steelers",
+   "away_name": "Houston Texans",
+   "start": "2026-12-07T01:20:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Mason Rudolph",
+    "away_qb_name": "C.J. Stroud",
+    "roof": "outdoors",
+    "div_game": 0,
+    "key_player": [],
+    "venue": {
+     "name": "Acrisure Stadium",
+     "roof": "outdoors",
+     "surface": "grass",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 53.7,
+     "wind_mph": 14.0,
+     "precip_prob": 72,
+     "forecast_hour": "2026-12-06T20:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Alex Highsmith",
+        "position": "LB",
+        "status": "Out"
+       },
+       {
+        "player": "Cole Holcomb",
+        "position": "LB",
+        "status": "Out"
+       },
+       {
+        "player": "Jack Sawyer",
+        "position": "LB",
+        "status": "Questionable"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Out": 2,
+       "Questionable": 2
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Kayshon Boutte",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Brevin Jordan",
+        "position": "TE",
+        "status": "Out"
+       },
+       {
+        "player": "Keylan Rutledge",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 5,
+       "Questionable": 3
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 9,
+     "away_days": 7,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 1142,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.43772,
+    "margin_mean": -2.2,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.019519538953830646,
+      "rest_diff": 2.0,
+      "cpoe_diff": -6.859439853780875,
+      "separation_diff": 0.14561147872580227,
+      "yac_oe_diff": 0.48239050843503756,
+      "ryoe_diff": 1.625117049631702,
+      "elo_diff": 27.202653079700212,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00469,
+      0.00541,
+      0.0062,
+      0.00707,
+      0.00801,
+      0.00903,
+      0.00468,
+      0.01494,
+      0.01164,
+      0.00696,
+      0.01477,
+      0.01928,
+      0.01596,
+      0.01131,
+      0.03005,
+      0.01866,
+      0.01011,
+      0.01303,
+      0.02531,
+      0.00762,
+      0.02211,
+      0.05544,
+      0.03757,
+      0.02104,
+      0.03039,
+      0.07834,
+      0.02508,
+      0.02089,
+      0.00358,
+      0.02415,
+      0.02118,
+      0.08028,
+      0.02368,
+      0.01894,
+      0.03254,
+      0.04204,
+      0.02083,
+      0.00785,
+      0.02933,
+      0.01104,
+      0.00762,
+      0.00687,
+      0.02177,
+      0.00662,
+      0.00967,
+      0.00993,
+      0.00914,
+      0.00332,
+      0.00749,
+      0.00844,
+      0.00327,
+      0.0028,
+      0.00597,
+      0.00285,
+      0.00315,
+      0.00269,
+      0.00227
+     ],
+     "binned": false,
+     "tail_below": 0.02465,
+     "tail_above": 0.01042,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/pit.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/hou.png"
+  },
+  {
+   "game_id": "2026-W13-SEA-DAL",
+   "home": "SEA",
+   "away": "DAL",
+   "home_name": "Seattle Seahawks",
+   "away_name": "Dallas Cowboys",
+   "start": "2026-12-08T01:15:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "home_qb_name": "Sam Darnold",
+    "away_qb_name": "Dak Prescott",
+    "roof": "outdoors",
+    "div_game": 0,
+    "key_player": [],
+    "venue": {
+     "name": "Lumen Field",
+     "roof": "outdoors",
+     "surface": "fieldturf",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "forecast",
+     "temp_f": 39.9,
+     "wind_mph": 1.3,
+     "precip_prob": 6,
+     "forecast_hour": "2026-12-07T20:00",
+     "source": "Open-Meteo",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "espn",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "George Holani",
+        "position": "RB",
+        "status": "Out"
+       },
+       {
+        "player": "Abraham Lucas",
+        "position": "OT",
+        "status": "Out"
+       },
+       {
+        "player": "Quenton Nelson",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 4,
+       "Questionable": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Jonathan Mingo",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Jake Ferguson",
+        "position": "TE",
+        "status": "Out"
+       },
+       {
+        "player": "Tyler Booker",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 5,
+      "counts": {
+       "Out": 6,
+       "Doubtful": 1,
+       "Questionable": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_days": 8,
+     "away_days": 11,
+     "in_price": true,
+     "note": "The rest difference is one of the model's inputs."
+    },
+    "travel": {
+     "away_miles": 1669,
+     "in_price": false
+    }
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.65555,
+    "margin_mean": 5.089,
+    "total_mean": null,
+    "provenance": {
+     "coefficient_set": "full_ensemble",
+     "ngs_present": true,
+     "reason": null,
+     "feature_values": {
+      "rating_diff": -0.08157347594423053,
+      "rest_diff": -3.0,
+      "cpoe_diff": 1.5156095779220828,
+      "separation_diff": 0.16148875060798806,
+      "yac_oe_diff": 0.2888683059934274,
+      "ryoe_diff": -0.46453702231163674,
+      "elo_diff": 163.1000798698767,
+      "is_neutral_site": false
+     }
+    },
+    "margin_pmf": {
+     "from": -28,
+     "to": 28,
+     "mass": [
+      0.00128,
+      0.00155,
+      0.00185,
+      0.00221,
+      0.00262,
+      0.00308,
+      0.00167,
+      0.00557,
+      0.00453,
+      0.00283,
+      0.00628,
+      0.00857,
+      0.00741,
+      0.00549,
+      0.01524,
+      0.00989,
+      0.0056,
+      0.00754,
+      0.01531,
+      0.00481,
+      0.0146,
+      0.03826,
+      0.02709,
+      0.01585,
+      0.02393,
+      0.06446,
+      0.02157,
+      0.01877,
+      0.00336,
+      0.0237,
+      0.02172,
+      0.08601,
+      0.02652,
+      0.02216,
+      0.03978,
+      0.0537,
+      0.0278,
+      0.01095,
+      0.04276,
+      0.01681,
+      0.01213,
+      0.01142,
+      0.03785,
+      0.01202,
+      0.01835,
+      0.0197,
+      0.01895,
+      0.00718,
+      0.01695,
+      0.01995,
+      0.00807,
+      0.00722,
+      0.01612,
+      0.00805,
+      0.00929,
+      0.00828,
+      0.00731
+     ],
+     "binned": false,
+     "tail_below": 0.00539,
+     "tail_above": 0.04261,
+     "key_numbers": [
+      -7,
+      -3,
+      3,
+      7,
+      14
+     ]
+    },
+    "totals": {
+     "priced": false,
+     "reason": "Not priced: the totals model failed its grade."
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sea.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/dal.png"
   }
  ],
  "refusals": [
   {
    "scope": "league",
-   "reason": "Odds are 1053 hours old: the last capture was 2026-10-17T14:01:09Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now."
+   "reason": "Odds are 1077 hours old: the last capture was 2026-10-17T14:01:09Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now."
   }
  ],
  "freshness": {
@@ -2068,12 +3176,12 @@
   "debias_how": "0 open game(s), too few to measure and no prior",
   "debias_games": 0,
   "coefficient_sets": {
-   "full_ensemble": 1
+   "full_ensemble": 14
   }
  },
  "status": {
   "state": "degraded",
-  "games": 1,
+  "games": 14,
   "priced": 0,
   "tiers": {
    "play": 0,
@@ -2081,15 +3189,17 @@
    "coin_flip": 0,
    "no_edge": 0
   },
-  "started": 15,
+  "started": 0,
   "not_priced": [
    {
     "key": "no_line",
     "label": "No line captured yet",
     "note": "The model's number is ready; the tier appears once a line is captured.",
-    "games": 1,
+    "games": 14,
     "examples": [
-     "CAR @ TB"
+     "KC @ LA",
+     "DET @ ATL",
+     "JAX @ CHI"
     ]
    },
    {
@@ -2110,12 +3220,8 @@
     "key": "started",
     "label": "Already kicked off",
     "note": "Never priced after kickoff.",
-    "games": 15,
-    "examples": [
-     "GB @ LA",
-     "CHI @ DET",
-     "PHI @ DAL"
-    ]
+    "games": 0,
+    "examples": []
    },
    {
     "key": "neutral",
@@ -2133,11 +3239,11 @@
    }
   ],
   "refusals": 1,
-  "reason": "Odds are 1053 hours old: the last capture was 2026-10-17T14:01:09Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now.",
+  "reason": "Odds are 1077 hours old: the last capture was 2026-10-17T14:01:09Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now.",
   "game_refusals": [
    {
     "reason": "no market price captured for this game",
-    "games": 1
+    "games": 14
    }
   ]
  }
