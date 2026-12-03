@@ -1,24 +1,264 @@
 {
  "league": "nhl",
- "generated_at": "2026-12-01T10:44:40Z",
+ "generated_at": "2026-12-03T10:44:57Z",
  "note": "Daily. Ratings reset every season, so early-season prices carry little information by design.",
  "slate": {
   "kind": "date",
-  "date": "2026-12-01"
+  "date": "2026-12-03"
  },
  "games": [
   {
-   "game_id": "2026020436",
-   "home": "DET",
-   "away": "CGY",
-   "home_name": "Detroit Red Wings",
-   "away_name": "Calgary Flames",
-   "start": "2026-12-02T00:00:00Z",
+   "game_id": "2026020448",
+   "home": "TOR",
+   "away": "FLA",
+   "home_name": "Toronto Maple Leafs",
+   "away_name": "Florida Panthers",
+   "start": "2026-12-04T00:00:00Z",
    "markets": {},
    "headline": "moneyline",
    "context": {
-    "home_games_played": 26,
+    "home_games_played": 29,
     "away_games_played": 28,
+    "low_information": false,
+    "key_player": [],
+    "venue": {
+     "name": "Scotiabank Arena",
+     "city": "Toronto",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Cade Webber",
+        "position": "D",
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Chris Tanev",
+        "position": "D",
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Cole McWard",
+        "position": "D",
+        "status": "Injured Reserve"
+       }
+      ],
+      "more": 3,
+      "counts": {
+       "Injured Reserve": 6
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Garnet Hathaway",
+        "position": "RW",
+        "status": "Out"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 3,
+     "home_back_to_back": false,
+     "away_rest_days": 2,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 355,
+     "in_price": false
+    },
+    "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.46636,
+    "margin_mean": -0.251,
+    "total_mean": 6.361,
+    "margin_pmf": {
+     "from": -8,
+     "to": 8,
+     "mass": [
+      0.00128,
+      0.00376,
+      0.00993,
+      0.02326,
+      0.06517,
+      0.13784,
+      0.09918,
+      0.19267,
+      0.0,
+      0.19453,
+      0.08757,
+      0.11258,
+      0.04755,
+      0.01521,
+      0.00597,
+      0.00207,
+      0.00065
+     ],
+     "binned": false,
+     "tail_below": 0.00054,
+     "tail_above": 0.00024,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": true,
+     "reason": null
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/tor.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/fla.png"
+  },
+  {
+   "game_id": "2026020449",
+   "home": "OTT",
+   "away": "NJD",
+   "home_name": "Ottawa Senators",
+   "away_name": "New Jersey Devils",
+   "start": "2026-12-04T00:00:00Z",
+   "markets": {},
+   "headline": "moneyline",
+   "context": {
+    "home_games_played": 29,
+    "away_games_played": 28,
+    "low_information": false,
+    "key_player": [],
+    "venue": {
+     "name": "Canadian Tire Centre",
+     "city": "Ottawa",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "William Eklund",
+        "position": "LW",
+        "status": "Injured Reserve"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Injured Reserve": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Jesper Bratt",
+        "position": "LW",
+        "status": "Out"
+       },
+       {
+        "player": "Brenden Dillon",
+        "position": "D",
+        "status": "Suspended"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 1,
+       "Suspended": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 4,
+     "home_back_to_back": false,
+     "away_rest_days": 2,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 327,
+     "in_price": false
+    },
+    "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.516,
+    "margin_mean": 0.084,
+    "total_mean": 6.434,
+    "margin_pmf": {
+     "from": -8,
+     "to": 8,
+     "mass": [
+      0.00088,
+      0.00269,
+      0.00744,
+      0.01821,
+      0.05408,
+      0.12177,
+      0.09167,
+      0.18691,
+      0.0,
+      0.19956,
+      0.09489,
+      0.12881,
+      0.05902,
+      0.02048,
+      0.00857,
+      0.00318,
+      0.00106
+     ],
+     "binned": false,
+     "tail_below": 0.00035,
+     "tail_above": 0.00044,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": true,
+     "reason": null
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/ott.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nj.png"
+  },
+  {
+   "game_id": "2026020450",
+   "home": "DET",
+   "away": "COL",
+   "home_name": "Detroit Red Wings",
+   "away_name": "Colorado Avalanche",
+   "start": "2026-12-04T00:00:00Z",
+   "markets": {},
+   "headline": "moneyline",
+   "context": {
+    "home_games_played": 27,
+    "away_games_played": 27,
     "low_information": false,
     "key_player": [],
     "venue": {
@@ -45,33 +285,38 @@
         "status": "Injured Reserve"
        },
        {
-        "player": "William Wallinder",
+        "player": "Simon Edvinsson",
         "position": "D",
-        "status": "Out"
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Mason Appleton",
+        "position": "C",
+        "status": "Day-To-Day"
        }
       ],
-      "more": 0,
+      "more": 1,
       "counts": {
-       "Injured Reserve": 1,
-       "Out": 1
+       "Injured Reserve": 2,
+       "Day-To-Day": 2
       }
      },
      "away": {
       "status": "reported",
       "shown": [
        {
-        "player": "Brennan Othmann",
-        "position": "LW",
+        "player": "Martin Necas",
+        "position": "C",
         "status": "Out"
        },
        {
-        "player": "Jonathan Huberdeau",
-        "position": "LW",
+        "player": "Nathan MacKinnon",
+        "position": "C",
         "status": "Injured Reserve"
        },
        {
-        "player": "Kevin Bahl",
-        "position": "D",
+        "player": "Zachary L'Heureux",
+        "position": "LW",
         "status": "Injured Reserve"
        }
       ],
@@ -84,48 +329,48 @@
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 3,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 3,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 481,
+     "away_miles": 612,
      "in_price": false
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.54126,
-    "margin_mean": 0.237,
-    "total_mean": 5.549,
+    "p_home_win": 0.39416,
+    "margin_mean": -0.731,
+    "total_mean": 6.103,
     "margin_pmf": {
      "from": -8,
      "to": 8,
      "mass": [
-      0.00034,
-      0.00123,
-      0.00403,
-      0.01158,
-      0.04166,
-      0.11079,
-      0.09138,
-      0.19763,
+      0.00195,
+      0.00552,
+      0.01396,
+      0.03126,
+      0.08222,
+      0.1615,
+      0.10959,
+      0.19897,
       0.0,
-      0.21777,
-      0.10341,
-      0.13545,
-      0.05706,
-      0.01773,
-      0.00671,
-      0.00224,
-      0.00066
+      0.1844,
+      0.07574,
+      0.0886,
+      0.03224,
+      0.00883,
+      0.00306,
+      0.00094,
+      0.00026
      ],
      "binned": false,
-     "tail_below": 0.00011,
-     "tail_above": 0.00023,
+     "tail_below": 0.00087,
+     "tail_above": 8e-05,
      "key_numbers": []
     },
     "totals": {
@@ -134,25 +379,25 @@
     }
    },
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/det.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cgy.png"
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/col.png"
   },
   {
-   "game_id": "2026020438",
-   "home": "NYI",
-   "away": "FLA",
-   "home_name": "New York Islanders",
-   "away_name": "Florida Panthers",
-   "start": "2026-12-02T00:00:00Z",
+   "game_id": "2026020451",
+   "home": "NYR",
+   "away": "SJS",
+   "home_name": "New York Rangers",
+   "away_name": "San Jose Sharks",
+   "start": "2026-12-04T00:00:00Z",
    "markets": {},
    "headline": "moneyline",
    "context": {
-    "home_games_played": 26,
-    "away_games_played": 27,
+    "home_games_played": 27,
+    "away_games_played": 30,
     "low_information": false,
     "key_player": [],
     "venue": {
-     "name": "UBS Arena",
-     "city": "Elmont",
+     "name": "Madison Square Garden",
+     "city": "New York",
      "neutral": false,
      "in_price": false
     },
@@ -166,6 +411,256 @@
      "in_price": false,
      "note": "Not in the price.",
      "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Adam Sykora",
+        "position": "LW",
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Aidan Thompson",
+        "position": "C",
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Alberts Smits",
+        "position": "D",
+        "status": "Injured Reserve"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Injured Reserve": 4
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Igor Chernyshov",
+        "position": "LW",
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Kiefer Sherwood",
+        "position": "LW",
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Kyle Keyser",
+        "position": "G",
+        "status": "Injured Reserve"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Injured Reserve": 4
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 3,
+     "home_back_to_back": false,
+     "away_rest_days": 2,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 9,
+     "in_price": false
+    },
+    "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.58125,
+    "margin_mean": 0.501,
+    "total_mean": 5.737,
+    "margin_pmf": {
+     "from": -8,
+     "to": 8,
+     "mass": [
+      0.00027,
+      0.00099,
+      0.0033,
+      0.00966,
+      0.03572,
+      0.09828,
+      0.08334,
+      0.1871,
+      0.0,
+      0.21618,
+      0.10802,
+      0.14982,
+      0.06904,
+      0.02356,
+      0.00962,
+      0.00346,
+      0.00111
+     ],
+     "binned": false,
+     "tail_below": 8e-05,
+     "tail_above": 0.00043,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": true,
+     "reason": null
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyr.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/sj.png"
+  },
+  {
+   "game_id": "2026020453",
+   "home": "CAR",
+   "away": "CBJ",
+   "home_name": "Carolina Hurricanes",
+   "away_name": "Columbus Blue Jackets",
+   "start": "2026-12-04T00:00:00Z",
+   "markets": {},
+   "headline": "moneyline",
+   "context": {
+    "home_games_played": 27,
+    "away_games_played": 25,
+    "low_information": false,
+    "key_player": [],
+    "venue": {
+     "name": "Lenovo Center",
+     "city": "Raleigh",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Nikolaj Ehlers",
+        "position": "LW",
+        "status": "Day-To-Day"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Day-To-Day": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Denton Mateychuk",
+        "position": "D",
+        "status": "Out"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 3,
+     "home_back_to_back": false,
+     "away_rest_days": 3,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 330,
+     "in_price": false
+    },
+    "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
+   },
+   "refusal": "no market price captured for this game",
+   "model": {
+    "p_home_win": 0.74726,
+    "margin_mean": 1.707,
+    "total_mean": 6.08,
+    "margin_pmf": {
+     "from": -8,
+     "to": 8,
+     "mass": [
+      5e-05,
+      0.00022,
+      0.00085,
+      0.00297,
+      0.01397,
+      0.04936,
+      0.04957,
+      0.13574,
+      0.0,
+      0.1938,
+      0.11779,
+      0.20103,
+      0.12509,
+      0.05747,
+      0.0298,
+      0.01364,
+      0.00558
+     ],
+     "binned": false,
+     "tail_below": 1e-05,
+     "tail_above": 0.00306,
+     "key_numbers": []
+    },
+    "totals": {
+     "priced": true,
+     "reason": null
+    }
+   },
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/car.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cbj.png"
+  },
+  {
+   "game_id": "2026020452",
+   "home": "PHI",
+   "away": "NYI",
+   "home_name": "Philadelphia Flyers",
+   "away_name": "New York Islanders",
+   "start": "2026-12-04T00:30:00Z",
+   "markets": {},
+   "headline": "moneyline",
+   "context": {
+    "home_games_played": 30,
+    "away_games_played": 27,
+    "low_information": false,
+    "key_player": [],
+    "venue": {
+     "name": "Xfinity Mobile Arena",
+     "city": "Philadelphia",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [],
+      "more": 0,
+      "counts": {}
+     },
+     "away": {
       "status": "reported",
       "shown": [
        {
@@ -190,65 +685,51 @@
        "Out": 1
       }
      },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Garnet Hathaway",
-        "position": "RW",
-        "status": "Out"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Out": 1
-      }
-     },
      "counts_only": false
     },
     "rest": {
      "home_rest_days": 3,
      "home_back_to_back": false,
-     "away_rest_days": 4,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 1071,
+     "away_miles": 92,
      "in_price": false
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.5467,
-    "margin_mean": 0.279,
-    "total_mean": 5.855,
+    "p_home_win": 0.44588,
+    "margin_mean": -0.382,
+    "total_mean": 6.051,
     "margin_pmf": {
      "from": -8,
      "to": 8,
      "mass": [
-      0.00042,
-      0.00147,
-      0.00458,
-      0.01262,
-      0.04317,
-      0.11022,
-      0.08915,
-      0.19152,
+      0.00122,
+      0.00369,
+      0.00996,
+      0.02376,
+      0.06775,
+      0.14448,
+      0.10377,
+      0.19898,
       0.0,
-      0.21215,
-      0.10244,
-      0.13813,
-      0.06142,
-      0.02033,
-      0.00812,
-      0.00286,
-      0.0009
+      0.19594,
+      0.08525,
+      0.10497,
+      0.04116,
+      0.01213,
+      0.00444,
+      0.00144,
+      0.00042
      ],
      "binned": false,
-     "tail_below": 0.00014,
-     "tail_above": 0.00034,
+     "tail_below": 0.0005,
+     "tail_above": 0.00014,
      "key_numbers": []
     },
     "totals": {
@@ -256,159 +737,26 @@
      "reason": null
     }
    },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyi.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/fla.png"
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/phi.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyi.png"
   },
   {
-   "game_id": "2026020439",
-   "home": "WSH",
-   "away": "VAN",
-   "home_name": "Washington Capitals",
-   "away_name": "Vancouver Canucks",
-   "start": "2026-12-02T00:00:00Z",
-   "markets": {},
-   "headline": "moneyline",
-   "context": {
-    "home_games_played": 24,
-    "away_games_played": 29,
-    "low_information": false,
-    "key_player": [],
-    "venue": {
-     "name": "Capital One Arena",
-     "city": "Washington",
-     "neutral": false,
-     "in_price": false
-    },
-    "weather": {
-     "status": "indoors",
-     "in_price": false
-    },
-    "injuries": {
-     "status": "reported",
-     "source": "ESPN",
-     "in_price": false,
-     "note": "Not in the price.",
-     "home": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Jakob Chychrun",
-        "position": "D",
-        "status": "Injured Reserve"
-       },
-       {
-        "player": "Jordan Kyrou",
-        "position": "RW",
-        "status": "Injured Reserve"
-       },
-       {
-        "player": "Rasmus Sandin",
-        "position": "D",
-        "status": "Injured Reserve"
-       }
-      ],
-      "more": 0,
-      "counts": {
-       "Injured Reserve": 3
-      }
-     },
-     "away": {
-      "status": "reported",
-      "shown": [
-       {
-        "player": "Elias Pettersson",
-        "position": "C",
-        "status": "Injured Reserve"
-       },
-       {
-        "player": "Filip Chytil",
-        "position": "C",
-        "status": "Injured Reserve"
-       },
-       {
-        "player": "Guillaume Brisebois",
-        "position": "D",
-        "status": "Injured Reserve"
-       }
-      ],
-      "more": 2,
-      "counts": {
-       "Injured Reserve": 4,
-       "Day-To-Day": 1
-      }
-     },
-     "counts_only": false
-    },
-    "rest": {
-     "home_rest_days": 3,
-     "home_back_to_back": false,
-     "away_rest_days": 3,
-     "away_back_to_back": false,
-     "in_price": false
-    },
-    "travel": {
-     "away_miles": 394,
-     "in_price": false
-    },
-    "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
-   },
-   "refusal": "no market price captured for this game",
-   "model": {
-    "p_home_win": 0.68531,
-    "margin_mean": 1.359,
-    "total_mean": 7.436,
-    "margin_pmf": {
-     "from": -8,
-     "to": 8,
-     "mass": [
-      0.00033,
-      0.00109,
-      0.00319,
-      0.00836,
-      0.02765,
-      0.07144,
-      0.06018,
-      0.14231,
-      0.0,
-      0.18252,
-      0.10474,
-      0.1758,
-      0.11171,
-      0.05439,
-      0.03019,
-      0.01498,
-      0.00671
-     ],
-     "binned": false,
-     "tail_below": 0.00012,
-     "tail_above": 0.00427,
-     "key_numbers": []
-    },
-    "totals": {
-     "priced": true,
-     "reason": null
-    }
-   },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/van.png"
-  },
-  {
-   "game_id": "2026020437",
-   "home": "NJD",
-   "away": "SJS",
-   "home_name": "New Jersey Devils",
-   "away_name": "San Jose Sharks",
-   "start": "2026-12-02T00:30:00Z",
+   "game_id": "2026020454",
+   "home": "NSH",
+   "away": "CHI",
+   "home_name": "Nashville Predators",
+   "away_name": "Chicago Blackhawks",
+   "start": "2026-12-04T01:00:00Z",
    "markets": {},
    "headline": "moneyline",
    "context": {
     "home_games_played": 27,
-    "away_games_played": 29,
+    "away_games_played": 28,
     "low_information": false,
     "key_player": [],
     "venue": {
-     "name": "Prudential Center",
-     "city": "Newark",
+     "name": "Bridgestone Arena",
+     "city": "Nashville",
      "neutral": false,
      "in_price": false
     },
@@ -423,88 +771,80 @@
      "note": "Not in the price.",
      "home": {
       "status": "reported",
-      "shown": [
-       {
-        "player": "Brenden Dillon",
-        "position": "D",
-        "status": "Suspended"
-       }
-      ],
+      "shown": [],
       "more": 0,
-      "counts": {
-       "Suspended": 1
-      }
+      "counts": {}
      },
      "away": {
       "status": "reported",
       "shown": [
        {
-        "player": "Igor Chernyshov",
-        "position": "LW",
+        "player": "Bowen Byram",
+        "position": "D",
         "status": "Injured Reserve"
        },
        {
-        "player": "Kiefer Sherwood",
-        "position": "LW",
+        "player": "Connor Bedard",
+        "position": "C",
         "status": "Injured Reserve"
        },
        {
-        "player": "Kyle Keyser",
-        "position": "G",
+        "player": "Patrick Kane",
+        "position": "RW",
         "status": "Injured Reserve"
        }
       ],
-      "more": 2,
+      "more": 1,
       "counts": {
-       "Injured Reserve": 4,
+       "Injured Reserve": 3,
        "Day-To-Day": 1
       }
      },
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 3,
+     "home_rest_days": 4,
      "home_back_to_back": false,
      "away_rest_days": 3,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 1619,
+     "away_miles": 1081,
      "in_price": false
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.64877,
-    "margin_mean": 1.019,
-    "total_mean": 6.655,
+    "p_home_win": 0.57507,
+    "margin_mean": 0.476,
+    "total_mean": 6.157,
     "margin_pmf": {
      "from": -8,
      "to": 8,
      "mass": [
-      0.00029,
-      0.00099,
-      0.00309,
-      0.00857,
-      0.02999,
-      0.08035,
-      0.06834,
-      0.15952,
+      0.00041,
+      0.00141,
+      0.00433,
+      0.01179,
+      0.03993,
+      0.10193,
+      0.08305,
+      0.18193,
       0.0,
-      0.19794,
-      0.10844,
-      0.17014,
-      0.09632,
-      0.0412,
-      0.02038,
-      0.00896,
-      0.00353
+      0.20802,
+      0.10445,
+      0.14798,
+      0.0714,
+      0.02583,
+      0.01111,
+      0.00423,
+      0.00144
      ],
      "binned": false,
-     "tail_below": 0.0001,
-     "tail_above": 0.00185,
+     "tail_below": 0.00014,
+     "tail_above": 0.00061,
      "key_numbers": []
     },
     "totals": {
@@ -512,26 +852,26 @@
      "reason": null
     }
    },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nj.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/sj.png"
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nsh.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/chi.png"
   },
   {
-   "game_id": "2026020440",
-   "home": "BOS",
-   "away": "COL",
-   "home_name": "Boston Bruins",
-   "away_name": "Colorado Avalanche",
-   "start": "2026-12-02T01:00:00Z",
+   "game_id": "2026020455",
+   "home": "CGY",
+   "away": "BUF",
+   "home_name": "Calgary Flames",
+   "away_name": "Buffalo Sabres",
+   "start": "2026-12-04T01:00:00Z",
    "markets": {},
    "headline": "moneyline",
    "context": {
-    "home_games_played": 26,
-    "away_games_played": 26,
+    "home_games_played": 29,
+    "away_games_played": 27,
     "low_information": false,
     "key_player": [],
     "venue": {
-     "name": "TD Garden",
-     "city": "Boston",
+     "name": "Scotiabank Saddledome",
+     "city": "Calgary",
      "neutral": false,
      "in_price": false
     },
@@ -548,37 +888,43 @@
       "status": "reported",
       "shown": [
        {
-        "player": "David Pastrnak",
-        "position": "RW",
+        "player": "Jonathan Huberdeau",
+        "position": "LW",
         "status": "Injured Reserve"
        },
        {
-        "player": "Elias Lindholm",
-        "position": "C",
+        "player": "Kevin Bahl",
+        "position": "D",
         "status": "Injured Reserve"
+       },
+       {
+        "player": "Brennan Othmann",
+        "position": "LW",
+        "status": "Day-To-Day"
        }
       ],
       "more": 0,
       "counts": {
-       "Injured Reserve": 2
+       "Injured Reserve": 2,
+       "Day-To-Day": 1
       }
      },
      "away": {
       "status": "reported",
       "shown": [
        {
-        "player": "Nathan MacKinnon",
+        "player": "Noah Ostlund",
         "position": "C",
         "status": "Injured Reserve"
        },
        {
-        "player": "Zachary L'Heureux",
+        "player": "Tyson Kozak",
+        "position": "C",
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Zach Benson",
         "position": "LW",
-        "status": "Injured Reserve"
-       },
-       {
-        "player": "Martin Necas",
-        "position": "C",
         "status": "Day-To-Day"
        }
       ],
@@ -591,48 +937,48 @@
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 3,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 3,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 1765,
+     "away_miles": 174,
      "in_price": false
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.45517,
-    "margin_mean": -0.331,
-    "total_mean": 6.566,
+    "p_home_win": 0.48627,
+    "margin_mean": -0.116,
+    "total_mean": 6.163,
     "margin_pmf": {
      "from": -8,
      "to": 8,
      "mass": [
-      0.0016,
-      0.00452,
-      0.01149,
-      0.02592,
-      0.06951,
-      0.14141,
-      0.09948,
-      0.19019,
+      0.00094,
+      0.0029,
+      0.00807,
+      0.01981,
+      0.0588,
+      0.13114,
+      0.09746,
+      0.19424,
       0.0,
-      0.18977,
-      0.08499,
-      0.10947,
-      0.04668,
-      0.01516,
-      0.00604,
-      0.00213,
-      0.00068
+      0.2005,
+      0.0916,
+      0.11857,
+      0.05025,
+      0.01603,
+      0.00625,
+      0.00216,
+      0.00067
      ],
      "binned": false,
-     "tail_below": 0.00071,
-     "tail_above": 0.00026,
+     "tail_below": 0.00037,
+     "tail_above": 0.00025,
      "key_numbers": []
     },
     "totals": {
@@ -640,21 +986,21 @@
      "reason": null
     }
    },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/bos.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/col.png"
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cgy.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/buf.png"
   },
   {
-   "game_id": "2026020441",
+   "game_id": "2026020456",
    "home": "EDM",
-   "away": "BUF",
+   "away": "WSH",
    "home_name": "Edmonton Oilers",
-   "away_name": "Buffalo Sabres",
-   "start": "2026-12-02T01:00:00Z",
+   "away_name": "Washington Capitals",
+   "start": "2026-12-04T01:00:00Z",
    "markets": {},
    "headline": "moneyline",
    "context": {
-    "home_games_played": 29,
-    "away_games_played": 26,
+    "home_games_played": 30,
+    "away_games_played": 25,
     "low_information": false,
     "key_player": [],
     "venue": {
@@ -681,92 +1027,91 @@
         "status": "Injured Reserve"
        },
        {
-        "player": "Colton Dach",
-        "position": "C",
-        "status": "Out"
-       },
-       {
         "player": "Filip Hallander",
         "position": "C",
         "status": "Injured Reserve"
+       },
+       {
+        "player": "Frederik Andersen",
+        "position": "G",
+        "status": "Injured Reserve"
        }
       ],
-      "more": 3,
+      "more": 2,
       "counts": {
        "Injured Reserve": 4,
-       "Out": 2
+       "Day-To-Day": 1
       }
      },
      "away": {
       "status": "reported",
       "shown": [
        {
-        "player": "Noah Ostlund",
-        "position": "C",
+        "player": "Jakob Chychrun",
+        "position": "D",
         "status": "Injured Reserve"
        },
        {
-        "player": "Tyson Kozak",
-        "position": "C",
+        "player": "Jordan Kyrou",
+        "position": "RW",
         "status": "Injured Reserve"
        },
        {
-        "player": "Zach Benson",
-        "position": "LW",
-        "status": "Out"
+        "player": "Rasmus Sandin",
+        "position": "D",
+        "status": "Injured Reserve"
        }
       ],
       "more": 0,
       "counts": {
-       "Injured Reserve": 2,
-       "Out": 1
+       "Injured Reserve": 3
       }
      },
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 3,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 4,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 1733,
+     "away_miles": 1984,
      "in_price": false
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.58549,
-    "margin_mean": 0.571,
-    "total_mean": 6.771,
+    "p_home_win": 0.56503,
+    "margin_mean": 0.427,
+    "total_mean": 6.773,
     "margin_pmf": {
      "from": -8,
      "to": 8,
      "mass": [
-      0.00059,
-      0.00186,
-      0.0053,
-      0.01341,
-      0.04187,
-      0.10022,
-      0.07923,
-      0.1718,
+      0.00071,
+      0.0022,
+      0.00612,
+      0.01515,
+      0.04592,
+      0.10665,
+      0.0826,
+      0.17533,
       0.0,
-      0.19798,
-      0.10186,
-      0.1508,
-      0.07901,
-      0.0315,
-      0.01476,
-      0.00615,
-      0.00231
+      0.19749,
+      0.09955,
+      0.14447,
+      0.0736,
+      0.02857,
+      0.01311,
+      0.00535,
+      0.00197
      ],
      "binned": false,
-     "tail_below": 0.00023,
-     "tail_above": 0.00112,
+     "tail_below": 0.00028,
+     "tail_above": 0.00093,
      "key_numbers": []
     },
     "totals": {
@@ -775,20 +1120,20 @@
     }
    },
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/edm.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/buf.png"
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png"
   },
   {
-   "game_id": "2026020442",
+   "game_id": "2026020457",
    "home": "SEA",
    "away": "DAL",
    "home_name": "Seattle Kraken",
    "away_name": "Dallas Stars",
-   "start": "2026-12-02T02:40:00Z",
+   "start": "2026-12-04T03:00:00Z",
    "markets": {},
    "headline": "moneyline",
    "context": {
-    "home_games_played": 24,
-    "away_games_played": 26,
+    "home_games_played": 25,
+    "away_games_played": 27,
     "low_information": false,
     "key_player": [],
     "venue": {
@@ -844,62 +1189,61 @@
         "status": "Injured Reserve"
        },
        {
-        "player": "Matt Duchene",
+        "player": "Radek Faksa",
         "position": "C",
         "status": "Injured Reserve"
        }
       ],
-      "more": 1,
+      "more": 0,
       "counts": {
-       "Injured Reserve": 3,
-       "Day-To-Day": 1
+       "Injured Reserve": 3
       }
      },
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 3,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 3,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 1680,
+     "away_miles": 0,
      "in_price": false
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.50075,
-    "margin_mean": -0.02,
-    "total_mean": 5.974,
+    "p_home_win": 0.47868,
+    "margin_mean": -0.163,
+    "total_mean": 5.897,
     "margin_pmf": {
      "from": -8,
      "to": 8,
      "mass": [
-      0.00071,
-      0.00232,
-      0.00672,
-      0.01725,
-      0.05389,
-      0.12597,
-      0.09624,
-      0.19589,
+      0.00082,
+      0.00262,
+      0.00752,
+      0.01903,
+      0.0583,
+      0.13326,
+      0.10004,
+      0.19942,
       0.0,
-      0.20557,
-      0.09477,
-      0.12286,
-      0.05183,
-      0.01636,
-      0.00631,
-      0.00215,
-      0.00066
+      0.20392,
+      0.09148,
+      0.11523,
+      0.04647,
+      0.014,
+      0.00521,
+      0.00171,
+      0.0005
      ],
      "binned": false,
-     "tail_below": 0.00026,
-     "tail_above": 0.00024,
+     "tail_below": 0.00031,
+     "tail_above": 0.00017,
      "key_numbers": []
     },
     "totals": {
@@ -911,22 +1255,22 @@
    "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/dal.png"
   },
   {
-   "game_id": "2026020443",
-   "home": "ANA",
-   "away": "MIN",
-   "home_name": "Anaheim Ducks",
-   "away_name": "Minnesota Wild",
-   "start": "2026-12-02T03:00:00Z",
+   "game_id": "2026020458",
+   "home": "VGK",
+   "away": "UTA",
+   "home_name": "Vegas Golden Knights",
+   "away_name": "Utah Hockey Club",
+   "start": "2026-12-04T03:00:00Z",
    "markets": {},
    "headline": "moneyline",
    "context": {
-    "home_games_played": 28,
-    "away_games_played": 29,
+    "home_games_played": 29,
+    "away_games_played": 30,
     "low_information": false,
     "key_player": [],
     "venue": {
-     "name": "Honda Center",
-     "city": "Anaheim",
+     "name": "T-Mobile Arena",
+     "city": "Las Vegas",
      "neutral": false,
      "in_price": false
     },
@@ -943,97 +1287,91 @@
       "status": "reported",
       "shown": [
        {
-        "player": "A.J. Greer",
+        "player": "Mark Stone",
+        "position": "RW",
+        "status": "Day-To-Day"
+       },
+       {
+        "player": "Trevor Connelly",
         "position": "LW",
-        "status": "Injured Reserve"
-       },
-       {
-        "player": "Leo Carlsson",
-        "position": "C",
-        "status": "Injured Reserve"
-       },
-       {
-        "player": "Laurent Brossoit",
-        "position": "G",
         "status": "Day-To-Day"
        }
       ],
       "more": 0,
       "counts": {
-       "Injured Reserve": 2,
-       "Day-To-Day": 1
+       "Day-To-Day": 2
       }
      },
      "away": {
       "status": "reported",
       "shown": [
        {
-        "player": "Danila Yurov",
-        "position": "RW",
+        "player": "Daniil But",
+        "position": "LW",
         "status": "Out"
        },
        {
-        "player": "Olli Maatta",
+        "player": "John Marino",
         "position": "D",
         "status": "Injured Reserve"
        },
        {
-        "player": "Quinn Hughes",
+        "player": "Maveric Lamoureux",
         "position": "D",
         "status": "Injured Reserve"
        }
       ],
-      "more": 0,
+      "more": 4,
       "counts": {
        "Out": 1,
-       "Injured Reserve": 2
+       "Injured Reserve": 6
       }
      },
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 3,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 3,
-     "away_back_to_back": false,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
      "in_price": false
     },
     "travel": {
-     "away_miles": 1732,
+     "away_miles": 363,
      "in_price": false
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.37772,
-    "margin_mean": -0.871,
-    "total_mean": 6.549,
+    "p_home_win": 0.58097,
+    "margin_mean": 0.541,
+    "total_mean": 6.808,
     "margin_pmf": {
      "from": -8,
      "to": 8,
      "mass": [
-      0.00292,
-      0.00764,
-      0.01794,
-      0.03737,
-      0.09054,
-      0.16551,
-      0.10787,
-      0.19102,
+      0.00063,
+      0.00197,
+      0.00555,
+      0.01393,
+      0.04296,
+      0.10171,
+      0.07986,
+      0.17216,
       0.0,
-      0.17448,
-      0.07168,
-      0.08517,
-      0.0322,
-      0.00929,
-      0.00337,
-      0.00109,
-      0.00031
+      0.19735,
+      0.10115,
+      0.14935,
+      0.07805,
+      0.03107,
+      0.01455,
+      0.00607,
+      0.00227
      ],
      "binned": false,
-     "tail_below": 0.00146,
-     "tail_above": 0.00011,
+     "tail_below": 0.00025,
+     "tail_above": 0.00111,
      "key_numbers": []
     },
     "totals": {
@@ -1041,21 +1379,21 @@
      "reason": null
     }
    },
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/ana.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/min.png"
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/vgk.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/utah.png"
   },
   {
-   "game_id": "2026020444",
+   "game_id": "2026020459",
    "home": "LAK",
-   "away": "VGK",
+   "away": "MIN",
    "home_name": "Los Angeles Kings",
-   "away_name": "Vegas Golden Knights",
-   "start": "2026-12-02T03:00:00Z",
+   "away_name": "Minnesota Wild",
+   "start": "2026-12-04T03:00:00Z",
    "markets": {},
    "headline": "moneyline",
    "context": {
-    "home_games_played": 24,
-    "away_games_played": 28,
+    "home_games_played": 25,
+    "away_games_played": 30,
     "low_information": false,
     "key_player": [],
     "venue": {
@@ -1094,55 +1432,74 @@
      },
      "away": {
       "status": "reported",
-      "shown": [],
+      "shown": [
+       {
+        "player": "Danila Yurov",
+        "position": "RW",
+        "status": "Out"
+       },
+       {
+        "player": "Olli Maatta",
+        "position": "D",
+        "status": "Injured Reserve"
+       },
+       {
+        "player": "Quinn Hughes",
+        "position": "D",
+        "status": "Injured Reserve"
+       }
+      ],
       "more": 0,
-      "counts": {}
+      "counts": {
+       "Out": 1,
+       "Injured Reserve": 2
+      }
      },
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 3,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 4,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 228,
+     "away_miles": 24,
      "in_price": false
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": "no market price captured for this game",
    "model": {
-    "p_home_win": 0.46572,
-    "margin_mean": -0.254,
-    "total_mean": 6.261,
+    "p_home_win": 0.38465,
+    "margin_mean": -0.784,
+    "total_mean": 5.879,
     "margin_pmf": {
      "from": -8,
      "to": 8,
      "mass": [
-      0.0012,
-      0.00358,
-      0.00958,
-      0.02272,
-      0.06453,
-      0.13801,
-      0.09984,
-      0.19432,
+      0.00181,
+      0.00524,
+      0.01354,
+      0.0309,
+      0.0829,
+      0.16498,
+      0.11232,
+      0.20288,
       0.0,
-      0.19598,
-      0.08785,
-      0.1121,
-      0.04668,
-      0.01468,
-      0.00567,
-      0.00194,
-      0.0006
+      0.18538,
+      0.07446,
+      0.08459,
+      0.02921,
+      0.00754,
+      0.00249,
+      0.00073,
+      0.00019
      ],
      "binned": false,
-     "tail_below": 0.0005,
-     "tail_above": 0.00022,
+     "tail_below": 0.00078,
+     "tail_above": 6e-05,
      "key_numbers": []
     },
     "totals": {
@@ -1151,13 +1508,13 @@
     }
    },
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/la.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/vgk.png"
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/min.png"
   }
  ],
  "refusals": [
   {
    "scope": "league",
-   "reason": "Odds are 1074 hours old: the last capture was 2026-10-17T17:05:00Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now."
+   "reason": "Odds are 1122 hours old: the last capture was 2026-10-17T17:05:00Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now."
   }
  ],
  "freshness": {
@@ -1167,7 +1524,7 @@
    "remaining": 18845,
    "monthly": 20000
   },
-  "latest_final": "2026-12-01 02:30:00+00:00"
+  "latest_final": "2026-12-03 02:30:00+00:00"
  },
  "teams": [
   {
@@ -1176,24 +1533,24 @@
    "defence": -0.2242
   },
   {
-   "team": "MIN",
-   "attack": 0.085,
-   "defence": -0.1481
+   "team": "COL",
+   "attack": 0.1752,
+   "defence": -0.0659
   },
   {
-   "team": "COL",
-   "attack": 0.1534,
-   "defence": -0.0647
+   "team": "MIN",
+   "attack": 0.0942,
+   "defence": -0.1382
   },
   {
    "team": "NJD",
-   "attack": 0.1108,
-   "defence": -0.0248
+   "attack": 0.1187,
+   "defence": -0.0334
   },
   {
    "team": "EDM",
-   "attack": 0.0978,
-   "defence": -0.0123
+   "attack": 0.0917,
+   "defence": -0.023
   },
   {
    "team": "OTT",
@@ -1201,29 +1558,29 @@
    "defence": -0.0514
   },
   {
-   "team": "BOS",
-   "attack": 0.0363,
-   "defence": -0.0429
+   "team": "FLA",
+   "attack": 0.0305,
+   "defence": -0.0511
   },
   {
    "team": "TBL",
-   "attack": 0.0389,
-   "defence": -0.0299
+   "attack": 0.0275,
+   "defence": -0.0495
+  },
+  {
+   "team": "DAL",
+   "attack": -0.0242,
+   "defence": -0.0839
+  },
+  {
+   "team": "BOS",
+   "attack": 0.0352,
+   "defence": -0.0211
   },
   {
    "team": "VGK",
-   "attack": 0.0573,
-   "defence": -0.0092
-  },
-  {
-   "team": "STL",
-   "attack": 0.0579,
-   "defence": 0.0064
-  },
-  {
-   "team": "FLA",
-   "attack": -0.0012,
-   "defence": -0.0514
+   "attack": 0.0542,
+   "defence": -0.0001
   },
   {
    "team": "NSH",
@@ -1231,59 +1588,59 @@
    "defence": -0.0351
   },
   {
-   "team": "DAL",
-   "attack": -0.0327,
-   "defence": -0.0744
-  },
-  {
-   "team": "NYI",
-   "attack": -0.0248,
-   "defence": -0.0641
+   "team": "STL",
+   "attack": 0.0441,
+   "defence": 0.0057
   },
   {
    "team": "WPG",
-   "attack": 0.0019,
-   "defence": -0.0164
+   "attack": 0.0174,
+   "defence": 0.0088
+  },
+  {
+   "team": "NYI",
+   "attack": -0.0245,
+   "defence": -0.0324
   },
   {
    "team": "UTA",
-   "attack": 0.0335,
-   "defence": 0.0525
-  },
-  {
-   "team": "ANA",
-   "attack": 0.084,
-   "defence": 0.1194
-  },
-  {
-   "team": "DET",
-   "attack": -0.1082,
-   "defence": -0.0651
+   "attack": 0.0587,
+   "defence": 0.068
   },
   {
    "team": "WSH",
-   "attack": 0.0647,
-   "defence": 0.1087
+   "attack": 0.0557,
+   "defence": 0.0787
+  },
+  {
+   "team": "ANA",
+   "attack": 0.0938,
+   "defence": 0.1286
   },
   {
    "team": "LAK",
-   "attack": -0.0359,
-   "defence": 0.0116
-  },
-  {
-   "team": "SEA",
-   "attack": -0.0169,
-   "defence": 0.0327
+   "attack": -0.0268,
+   "defence": 0.0085
   },
   {
    "team": "BUF",
-   "attack": 0.0053,
-   "defence": 0.0581
+   "attack": -0.0053,
+   "defence": 0.0521
   },
   {
    "team": "NYR",
    "attack": -0.1277,
    "defence": -0.0614
+  },
+  {
+   "team": "SEA",
+   "attack": -0.0264,
+   "defence": 0.0412
+  },
+  {
+   "team": "DET",
+   "attack": -0.1279,
+   "defence": -0.0597
   },
   {
    "team": "TOR",
@@ -1292,18 +1649,23 @@
   },
   {
    "team": "MTL",
-   "attack": -0.079,
-   "defence": -0.0074
+   "attack": -0.0985,
+   "defence": -0.0187
   },
   {
    "team": "PIT",
-   "attack": -0.0243,
-   "defence": 0.0843
+   "attack": -0.0249,
+   "defence": 0.0706
   },
   {
    "team": "CBJ",
    "attack": -0.1256,
    "defence": 0.0007
+  },
+  {
+   "team": "CGY",
+   "attack": -0.1324,
+   "defence": -0.0054
   },
   {
    "team": "CHI",
@@ -1316,19 +1678,14 @@
    "defence": 0.0483
   },
   {
-   "team": "CGY",
-   "attack": -0.1377,
-   "defence": 0.0143
-  },
-  {
    "team": "SJS",
-   "attack": -0.0828,
-   "defence": 0.0994
+   "attack": -0.0913,
+   "defence": 0.1073
   },
   {
    "team": "VAN",
-   "attack": -0.0694,
-   "defence": 0.2241
+   "attack": -0.0994,
+   "defence": 0.2151
   }
  ],
  "grade": {
@@ -1352,7 +1709,7 @@
  },
  "status": {
   "state": "degraded",
-  "games": 9,
+  "games": 12,
   "priced": 0,
   "tiers": {
    "play": 0,
@@ -1366,11 +1723,11 @@
     "key": "no_line",
     "label": "No line captured yet",
     "note": "The model's number is ready; the tier appears once a line is captured.",
-    "games": 9,
+    "games": 12,
     "examples": [
-     "CGY @ DET",
-     "FLA @ NYI",
-     "VAN @ WSH"
+     "FLA @ TOR",
+     "NJD @ OTT",
+     "COL @ DET"
     ]
    },
    {
@@ -1410,11 +1767,11 @@
    }
   ],
   "refusals": 1,
-  "reason": "Odds are 1074 hours old: the last capture was 2026-10-17T17:05:00Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now.",
+  "reason": "Odds are 1122 hours old: the last capture was 2026-10-17T17:05:00Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now.",
   "game_refusals": [
    {
     "reason": "no market price captured for this game",
-    "games": 9
+    "games": 12
    }
   ]
  }
