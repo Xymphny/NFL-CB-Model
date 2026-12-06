@@ -1,6 +1,6 @@
 {
  "league": "nfl",
- "generated_at": "2026-12-06T20:31:20Z",
+ "generated_at": "2026-12-06T22:01:19Z",
  "note": "Weekly slate. Spreads price key numbers (3, 7) with a measured correction.",
  "slate": {
   "kind": "week",
@@ -108,6 +108,7 @@
    "context": {
     "home_qb_name": "Michael Penix Jr.",
     "away_qb_name": "Jared Goff",
+    "roof": "closed",
     "div_game": 0,
     "key_player": [
      {
@@ -119,13 +120,13 @@
     ],
     "venue": {
      "name": "Mercedes-Benz Stadium",
-     "roof": "nan",
+     "roof": "closed",
      "surface": "fieldturf",
      "neutral": false,
      "in_price": false
     },
     "weather": {
-     "status": "no report",
+     "status": "indoors",
      "in_price": false
     },
     "injuries": {
@@ -839,50 +840,7 @@
    "home_name": "Arizona Cardinals",
    "away_name": "Philadelphia Eagles",
    "start": "2026-12-06T21:05:00Z",
-   "markets": {
-    "spread": {
-     "market": "spread",
-     "status": "priced",
-     "refusal": null,
-     "line": 4.0,
-     "side": "home",
-     "selection": "Arizona Cardinals",
-     "best_price_decimal": 1.99,
-     "best_price_american": -101,
-     "best_book": "matchbook",
-     "books": 8,
-     "p_model": 0.65885,
-     "p_market": 0.5,
-     "edge": 0.15885,
-     "tier": "lean",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": 3.5,
-     "open_p_market": 0.47866,
-     "open_at": "2026-12-06T15:46:22Z"
-    },
-    "moneyline": {
-     "market": "moneyline",
-     "status": "priced",
-     "refusal": null,
-     "line": null,
-     "side": "home",
-     "selection": "Arizona Cardinals",
-     "best_price_decimal": 2.95,
-     "best_price_american": 195,
-     "best_book": "coolbet",
-     "books": 20,
-     "p_model": 0.51669,
-     "p_market": 0.33712,
-     "edge": 0.17957,
-     "tier": "lean",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": null,
-     "open_p_market": 0.33796,
-     "open_at": "2026-12-06T15:46:22Z"
-    }
-   },
+   "markets": {},
    "headline": "spread",
    "context": {
     "home_qb_name": "Kedon Slovis",
@@ -977,137 +935,7 @@
     }
    },
    "refusal": null,
-   "model": {
-    "p_home_win": 0.51669,
-    "margin_mean": 0.389,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": 0.005077473141097619,
-      "rest_diff": -3.0,
-      "cpoe_diff": 5.204702249283557,
-      "separation_diff": -0.13950113917572748,
-      "yac_oe_diff": 0.4139872342323332,
-      "ryoe_diff": -0.00781948952785913,
-      "elo_diff": -109.88447865812782,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00306,
-      0.00359,
-      0.00418,
-      0.00484,
-      0.00558,
-      0.00639,
-      0.00336,
-      0.0109,
-      0.00863,
-      0.00524,
-      0.0113,
-      0.01498,
-      0.01259,
-      0.00907,
-      0.02447,
-      0.01543,
-      0.00849,
-      0.01113,
-      0.02195,
-      0.00671,
-      0.01978,
-      0.05039,
-      0.03468,
-      0.01973,
-      0.02895,
-      0.07581,
-      0.02466,
-      0.02086,
-      0.00363,
-      0.02489,
-      0.02217,
-      0.08535,
-      0.02558,
-      0.02078,
-      0.03626,
-      0.04759,
-      0.02395,
-      0.00917,
-      0.03481,
-      0.0133,
-      0.00933,
-      0.00854,
-      0.02751,
-      0.00849,
-      0.0126,
-      0.01316,
-      0.0123,
-      0.00453,
-      0.0104,
-      0.0119,
-      0.00468,
-      0.00407,
-      0.00883,
-      0.00428,
-      0.00481,
-      0.00416,
-      0.00357
-     ],
-     "binned": false,
-     "tail_below": 0.01482,
-     "tail_above": 0.01779,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
-   "event_id": "f4897f48a5351881280f7598bd826408",
-   "line_history": {
-    "points": [
-     {
-      "captured_at": "2026-12-06T15:46:22Z",
-      "kind": "early",
-      "line": 3.75,
-      "price": 1.93,
-      "p_market": 0.49809,
-      "books": 18
-     },
-     {
-      "captured_at": "2026-12-06T17:55:00Z",
-      "kind": "current",
-      "line": 4.0,
-      "price": 1.91,
-      "p_market": 0.50201,
-      "books": 18
-     },
-     {
-      "captured_at": "2026-12-06T18:00:00Z",
-      "kind": "current",
-      "line": 4.0,
-      "price": 1.915,
-      "p_market": 0.5,
-      "books": 18
-     }
-    ],
-    "captures": 3,
-    "close_at": null,
-    "frozen": false,
-    "missed_windows": []
-   },
-   "fair_line": -0.39,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ari.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/phi.png"
   },
@@ -1118,50 +946,7 @@
    "home_name": "Denver Broncos",
    "away_name": "Miami Dolphins",
    "start": "2026-12-06T21:05:00Z",
-   "markets": {
-    "spread": {
-     "market": "spread",
-     "status": "priced",
-     "refusal": null,
-     "line": 17.0,
-     "side": "away",
-     "selection": "Miami Dolphins",
-     "best_price_decimal": 1.96,
-     "best_price_american": -104,
-     "best_book": "matchbook",
-     "books": 9,
-     "p_model": 0.6269,
-     "p_market": 0.5,
-     "edge": 0.1269,
-     "tier": "coin_flip",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": 17.0,
-     "open_p_market": 0.49747,
-     "open_at": "2026-12-06T15:46:22Z"
-    },
-    "moneyline": {
-     "market": "moneyline",
-     "status": "priced",
-     "refusal": null,
-     "line": null,
-     "side": "away",
-     "selection": "Miami Dolphins",
-     "best_price_decimal": 12.5,
-     "best_price_american": 1150,
-     "best_book": "matchbook",
-     "books": 19,
-     "p_model": 0.16681,
-     "p_market": 0.05841,
-     "edge": 0.1084,
-     "tier": "coin_flip",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": null,
-     "open_p_market": 0.05841,
-     "open_at": "2026-12-06T15:46:22Z"
-    }
-   },
+   "markets": {},
    "headline": "spread",
    "context": {
     "home_qb_name": "Bo Nix",
@@ -1187,8 +972,19 @@
      "note": "Not in the price.",
      "home": {
       "status": "reported",
-      "shown": [],
-      "more": 2,
+      "shown": [
+       {
+        "player": "Caleb Lohner",
+        "position": "TE",
+        "status": "Out"
+       },
+       {
+        "player": "RJ Harvey",
+        "position": "RB",
+        "status": "Questionable"
+       }
+      ],
+      "more": 0,
       "counts": {
        "Out": 1,
        "Questionable": 1
@@ -1196,14 +992,30 @@
      },
      "away": {
       "status": "reported",
-      "shown": [],
-      "more": 7,
+      "shown": [
+       {
+        "player": "Jared Wayne",
+        "position": "WR",
+        "status": "Out"
+       },
+       {
+        "player": "Austin Jackson",
+        "position": "T",
+        "status": "Out"
+       },
+       {
+        "player": "Bradley Pinion",
+        "position": "P",
+        "status": "Out"
+       }
+      ],
+      "more": 4,
       "counts": {
        "Out": 3,
        "Questionable": 4
       }
      },
-     "counts_only": true
+     "counts_only": false
     },
     "rest": {
      "home_days": 9,
@@ -1217,137 +1029,7 @@
     }
    },
    "refusal": null,
-   "model": {
-    "p_home_win": 0.83319,
-    "margin_mean": 12.794,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": 0.07214862743030807,
-      "rest_diff": 2.0,
-      "cpoe_diff": -1.4387775581169584,
-      "separation_diff": 0.5219209230445205,
-      "yac_oe_diff": -1.0839017321074325,
-      "ryoe_diff": -0.6718193057044666,
-      "elo_diff": 300.8920471584886,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.00025,
-      0.00032,
-      0.0004,
-      0.0005,
-      0.00062,
-      0.00076,
-      0.00043,
-      0.0015,
-      0.00127,
-      0.00083,
-      0.00193,
-      0.00275,
-      0.00248,
-      0.00192,
-      0.00557,
-      0.00378,
-      0.00224,
-      0.00315,
-      0.00667,
-      0.00219,
-      0.00695,
-      0.01903,
-      0.01408,
-      0.00861,
-      0.01358,
-      0.03822,
-      0.01336,
-      0.01215,
-      0.00228,
-      0.01675,
-      0.01604,
-      0.06639,
-      0.02139,
-      0.01868,
-      0.03503,
-      0.04942,
-      0.02674,
-      0.01101,
-      0.04489,
-      0.01844,
-      0.01391,
-      0.01369,
-      0.04738,
-      0.01572,
-      0.02508,
-      0.02814,
-      0.02828,
-      0.0112,
-      0.02762,
-      0.03397,
-      0.01436,
-      0.01343,
-      0.03132,
-      0.01633,
-      0.01971,
-      0.01834,
-      0.01692
-     ],
-     "binned": false,
-     "tail_below": 0.00088,
-     "tail_above": 0.13111,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
-   "event_id": "9a55467e1cd6310ae2af20d8154612e1",
-   "line_history": {
-    "points": [
-     {
-      "captured_at": "2026-12-06T15:46:22Z",
-      "kind": "early",
-      "line": 17.0,
-      "price": 1.915,
-      "p_market": 0.49873,
-      "books": 18
-     },
-     {
-      "captured_at": "2026-12-06T17:55:00Z",
-      "kind": "current",
-      "line": 17.0,
-      "price": 1.92,
-      "p_market": 0.49788,
-      "books": 18
-     },
-     {
-      "captured_at": "2026-12-06T18:00:00Z",
-      "kind": "current",
-      "line": 17.0,
-      "price": 1.92,
-      "p_market": 0.49788,
-      "books": 18
-     }
-    ],
-    "captures": 3,
-    "close_at": null,
-    "frozen": false,
-    "missed_windows": []
-   },
-   "fair_line": 12.79,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/den.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/mia.png"
   },
@@ -1358,50 +1040,7 @@
    "home_name": "Minnesota Vikings",
    "away_name": "Carolina Panthers",
    "start": "2026-12-06T21:25:00Z",
-   "markets": {
-    "spread": {
-     "market": "spread",
-     "status": "priced",
-     "refusal": null,
-     "line": 6.5,
-     "side": "away",
-     "selection": "Carolina Panthers",
-     "best_price_decimal": 2.05,
-     "best_price_american": 105,
-     "best_book": "leovegas_se",
-     "books": 10,
-     "p_model": 0.54377,
-     "p_market": 0.47621,
-     "edge": 0.06756,
-     "tier": "no_edge",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": 6.5,
-     "open_p_market": 0.47468,
-     "open_at": "2026-12-06T15:46:22Z"
-    },
-    "moneyline": {
-     "market": "moneyline",
-     "status": "priced",
-     "refusal": null,
-     "line": null,
-     "side": "away",
-     "selection": "Carolina Panthers",
-     "best_price_decimal": 3.75,
-     "best_price_american": 275,
-     "best_book": "leovegas_se",
-     "books": 20,
-     "p_model": 0.32356,
-     "p_market": 0.25322,
-     "edge": 0.07034,
-     "tier": "no_edge",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": null,
-     "open_p_market": 0.25243,
-     "open_at": "2026-12-06T15:46:22Z"
-    }
-   },
+   "markets": {},
    "headline": "spread",
    "context": {
     "home_qb_name": "Kirk Cousins",
@@ -1488,137 +1127,7 @@
     }
    },
    "refusal": null,
-   "model": {
-    "p_home_win": 0.67644,
-    "margin_mean": 5.852,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.17636928778125005,
-      "rest_diff": 1.0,
-      "cpoe_diff": -0.9396439985540785,
-      "separation_diff": 0.12888331100042683,
-      "yac_oe_diff": -0.4323491761412138,
-      "ryoe_diff": -1.4923135076658607,
-      "elo_diff": 132.5122706736081,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.0011,
-      0.00134,
-      0.00161,
-      0.00193,
-      0.00229,
-      0.00271,
-      0.00147,
-      0.00494,
-      0.00404,
-      0.00254,
-      0.00565,
-      0.00774,
-      0.00673,
-      0.00501,
-      0.01396,
-      0.0091,
-      0.00518,
-      0.007,
-      0.01428,
-      0.00451,
-      0.01374,
-      0.03617,
-      0.02573,
-      0.01512,
-      0.02293,
-      0.06205,
-      0.02085,
-      0.01823,
-      0.00328,
-      0.02323,
-      0.02138,
-      0.08505,
-      0.02634,
-      0.02212,
-      0.03987,
-      0.05407,
-      0.02812,
-      0.01113,
-      0.04364,
-      0.01723,
-      0.01249,
-      0.01182,
-      0.03933,
-      0.01254,
-      0.01924,
-      0.02076,
-      0.02005,
-      0.00764,
-      0.0181,
-      0.0214,
-      0.0087,
-      0.00781,
-      0.01753,
-      0.00879,
-      0.01019,
-      0.00912,
-      0.00809
-     ],
-     "binned": false,
-     "tail_below": 0.00454,
-     "tail_above": 0.04845,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
-   "event_id": "c186c605febd6370b292469c9151cfb3",
-   "line_history": {
-    "points": [
-     {
-      "captured_at": "2026-12-06T15:46:22Z",
-      "kind": "early",
-      "line": 6.5,
-      "price": 1.945,
-      "p_market": 0.48812,
-      "books": 18
-     },
-     {
-      "captured_at": "2026-12-06T17:55:00Z",
-      "kind": "current",
-      "line": 6.5,
-      "price": 1.945,
-      "p_market": 0.48851,
-      "books": 18
-     },
-     {
-      "captured_at": "2026-12-06T18:00:00Z",
-      "kind": "current",
-      "line": 6.5,
-      "price": 1.94,
-      "p_market": 0.48862,
-      "books": 18
-     }
-    ],
-    "captures": 3,
-    "close_at": null,
-    "frozen": false,
-    "missed_windows": []
-   },
-   "fair_line": 5.85,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/min.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png"
   },
@@ -1629,50 +1138,7 @@
    "home_name": "New England Patriots",
    "away_name": "Buffalo Bills",
    "start": "2026-12-06T21:25:00Z",
-   "markets": {
-    "spread": {
-     "market": "spread",
-     "status": "priced",
-     "refusal": null,
-     "line": 8.5,
-     "side": "home",
-     "selection": "New England Patriots",
-     "best_price_decimal": 1.92,
-     "best_price_american": -109,
-     "best_book": "gtbets",
-     "books": 11,
-     "p_model": 0.76338,
-     "p_market": 0.50423,
-     "edge": 0.25915,
-     "tier": "play",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": 8.5,
-     "open_p_market": 0.50137,
-     "open_at": "2026-12-06T15:46:22Z"
-    },
-    "moneyline": {
-     "market": "moneyline",
-     "status": "priced",
-     "refusal": null,
-     "line": null,
-     "side": "home",
-     "selection": "New England Patriots",
-     "best_price_decimal": 4.75,
-     "best_price_american": 375,
-     "best_book": "unibet_nl",
-     "books": 20,
-     "p_model": 0.4774,
-     "p_market": 0.19459,
-     "edge": 0.28281,
-     "tier": "play",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": null,
-     "open_p_market": 0.19459,
-     "open_at": "2026-12-06T15:46:22Z"
-    }
-   },
+   "markets": {},
    "headline": "spread",
    "context": {
     "home_qb_name": "Tommy DeVito",
@@ -1721,14 +1187,9 @@
         "player": "Carlton Davis III",
         "position": "CB",
         "status": "Out"
-       },
-       {
-        "player": "Romeo Doubs",
-        "position": "WR",
-        "status": "Questionable"
        }
       ],
-      "more": 4,
+      "more": 5,
       "counts": {
        "Out": 3,
        "Questionable": 5
@@ -1767,137 +1228,7 @@
     }
    },
    "refusal": null,
-   "model": {
-    "p_home_win": 0.4774,
-    "margin_mean": -0.895,
-    "total_mean": null,
-    "provenance": {
-     "coefficient_set": "full_ensemble",
-     "ngs_present": true,
-     "reason": null,
-     "feature_values": {
-      "rating_diff": -0.040413123423784836,
-      "rest_diff": -3.0,
-      "cpoe_diff": 5.759449689691744,
-      "separation_diff": 0.12483261748155172,
-      "yac_oe_diff": -0.20812897588376902,
-      "ryoe_diff": -0.5589131928436288,
-      "elo_diff": -170.30514825549426,
-      "is_neutral_site": false
-     }
-    },
-    "margin_pmf": {
-     "from": -28,
-     "to": 28,
-     "mass": [
-      0.0038,
-      0.00442,
-      0.00511,
-      0.00587,
-      0.00671,
-      0.00763,
-      0.00398,
-      0.01281,
-      0.01006,
-      0.00606,
-      0.01297,
-      0.01706,
-      0.01424,
-      0.01017,
-      0.02724,
-      0.01704,
-      0.00931,
-      0.0121,
-      0.02368,
-      0.00718,
-      0.02101,
-      0.0531,
-      0.03627,
-      0.02047,
-      0.02981,
-      0.07745,
-      0.02499,
-      0.02098,
-      0.00363,
-      0.02465,
-      0.02178,
-      0.08321,
-      0.02475,
-      0.01995,
-      0.03454,
-      0.04497,
-      0.02246,
-      0.00853,
-      0.03213,
-      0.01219,
-      0.00848,
-      0.0077,
-      0.02462,
-      0.00754,
-      0.0111,
-      0.0115,
-      0.01067,
-      0.0039,
-      0.00888,
-      0.01008,
-      0.00393,
-      0.00339,
-      0.00731,
-      0.00352,
-      0.00392,
-      0.00337,
-      0.00287
-     ],
-     "binned": false,
-     "tail_below": 0.01916,
-     "tail_above": 0.0137,
-     "key_numbers": [
-      -7,
-      -3,
-      3,
-      7,
-      14
-     ]
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: the totals model failed its grade."
-    }
-   },
-   "event_id": "4116dbff75ab7957b69c2152f204b74d",
-   "line_history": {
-    "points": [
-     {
-      "captured_at": "2026-12-06T15:46:22Z",
-      "kind": "early",
-      "line": 8.5,
-      "price": 1.91,
-      "p_market": 0.50069,
-      "books": 18
-     },
-     {
-      "captured_at": "2026-12-06T17:55:00Z",
-      "kind": "current",
-      "line": 8.5,
-      "price": 1.905,
-      "p_market": 0.5035,
-      "books": 18
-     },
-     {
-      "captured_at": "2026-12-06T18:00:00Z",
-      "kind": "current",
-      "line": 8.5,
-      "price": 1.905,
-      "p_market": 0.50212,
-      "books": 18
-     }
-    ],
-    "captures": 3,
-    "close_at": null,
-    "frozen": false,
-    "missed_windows": []
-   },
-   "fair_line": 0.89,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ne.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/buf.png"
   },
@@ -2449,8 +1780,8 @@
  "freshness": {
   "odds_captured_at": "2026-12-06T18:00:00Z",
   "credits": {
-   "as_of": "2026-12-06T20:31:08Z",
-   "remaining": 19931,
+   "as_of": "2026-12-06T22:01:03Z",
+   "remaining": 19925,
    "monthly": 20000
   },
   "ratings_version": "2026-week-05.json",
@@ -2774,23 +2105,23 @@
    "elo": true
   },
   "debias_offset": 3.447981993680802,
-  "debias_how": "6 open game(s), too few to measure; this week's previous board offset",
-  "debias_games": 6,
+  "debias_how": "2 open game(s), too few to measure; this week's previous board offset",
+  "debias_games": 2,
   "coefficient_sets": {
-   "full_ensemble": 6
+   "full_ensemble": 2
   }
  },
  "status": {
   "state": "up",
-  "games": 6,
-  "priced": 6,
+  "games": 2,
+  "priced": 2,
   "tiers": {
-   "play": 1,
-   "lean": 1,
-   "coin_flip": 1,
-   "no_edge": 3
+   "play": 0,
+   "lean": 0,
+   "coin_flip": 0,
+   "no_edge": 2
   },
-  "started": 8,
+  "started": 12,
   "not_priced": [
    {
     "key": "no_line",
@@ -2817,7 +2148,7 @@
     "key": "started",
     "label": "Already kicked off",
     "note": "Never priced after kickoff.",
-    "games": 8,
+    "games": 12,
     "examples": [
      "KC @ LA",
      "DET @ ATL",

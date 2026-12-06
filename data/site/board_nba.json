@@ -1,6 +1,6 @@
 {
  "league": "nba",
- "generated_at": "2026-12-06T20:31:38Z",
+ "generated_at": "2026-12-06T22:01:36Z",
  "note": "Daily. The model is team-level: it has no injury or minutes layer, so late scratches and rest decisions are not in its price.",
  "slate": {
   "kind": "date",
@@ -103,50 +103,7 @@
    "home_name": "Utah Jazz",
    "away_name": "Milwaukee Bucks",
    "start": "2026-12-06T22:00:00Z",
-   "markets": {
-    "spread": {
-     "market": "spread",
-     "status": "priced",
-     "refusal": null,
-     "line": -2.5,
-     "side": "home",
-     "selection": "Utah Jazz",
-     "best_price_decimal": 1.91,
-     "best_price_american": -110,
-     "best_book": "sport888",
-     "books": 7,
-     "p_model": 0.50399,
-     "p_market": 0.50277,
-     "edge": 0.00122,
-     "tier": "no_edge",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": -2.5,
-     "open_p_market": 0.50074,
-     "open_at": "2026-12-06T15:46:22Z"
-    },
-    "moneyline": {
-     "market": "moneyline",
-     "status": "priced",
-     "refusal": null,
-     "line": null,
-     "side": "away",
-     "selection": "Milwaukee Bucks",
-     "best_price_decimal": 2.32,
-     "best_price_american": 132,
-     "best_book": "betfair_ex_eu",
-     "books": 25,
-     "p_model": 0.42604,
-     "p_market": 0.42481,
-     "edge": 0.00123,
-     "tier": "no_edge",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": null,
-     "open_p_market": 0.42895,
-     "open_at": "2026-12-06T15:46:22Z"
-    }
-   },
+   "markets": {},
    "headline": "spread",
    "context": {
     "team_level_model": true,
@@ -242,132 +199,7 @@
     "players_link": true
    },
    "refusal": null,
-   "model": {
-    "p_home_win": 0.57396,
-    "margin_mean": 2.642,
-    "total_mean": null,
-    "margin_pmf": {
-     "from": -40,
-     "to": 40,
-     "mass": [
-      0.0003,
-      0.00038,
-      0.00046,
-      0.00056,
-      0.00068,
-      0.00083,
-      0.00099,
-      0.00119,
-      0.00142,
-      0.00168,
-      0.00198,
-      0.00233,
-      0.00272,
-      0.00316,
-      0.00365,
-      0.0042,
-      0.00481,
-      0.00548,
-      0.00621,
-      0.007,
-      0.00785,
-      0.00877,
-      0.00974,
-      0.01077,
-      0.01185,
-      0.01297,
-      0.01413,
-      0.01531,
-      0.01651,
-      0.01771,
-      0.01891,
-      0.02009,
-      0.02124,
-      0.02234,
-      0.02338,
-      0.02434,
-      0.02523,
-      0.02601,
-      0.02668,
-      0.02724,
-      0.02767,
-      0.02797,
-      0.02813,
-      0.02815,
-      0.02803,
-      0.02777,
-      0.02738,
-      0.02685,
-      0.02621,
-      0.02546,
-      0.0246,
-      0.02366,
-      0.02264,
-      0.02155,
-      0.02042,
-      0.01925,
-      0.01805,
-      0.01685,
-      0.01565,
-      0.01446,
-      0.01329,
-      0.01216,
-      0.01107,
-      0.01003,
-      0.00904,
-      0.00811,
-      0.00724,
-      0.00642,
-      0.00568,
-      0.00499,
-      0.00437,
-      0.0038,
-      0.00329,
-      0.00284,
-      0.00243,
-      0.00208,
-      0.00176,
-      0.00149,
-      0.00125,
-      0.00105,
-      0.00087
-     ],
-     "binned": true,
-     "tail_below": 0.00116,
-     "tail_above": 0.00377,
-     "key_numbers": []
-    },
-    "totals": {
-     "priced": false,
-     "reason": "Not priced: no totals model has been graded."
-    }
-   },
-   "event_id": "98ce6561f79a35dda6053e2004aa78fc",
-   "line_history": {
-    "points": [
-     {
-      "captured_at": "2026-12-06T15:46:22Z",
-      "kind": "early",
-      "line": -2.5,
-      "price": 1.905,
-      "p_market": 0.5,
-      "books": 16
-     },
-     {
-      "captured_at": "2026-12-06T20:35:00Z",
-      "kind": "current",
-      "line": -3.0,
-      "price": 1.91,
-      "p_market": 0.5,
-      "books": 16
-     }
-    ],
-    "captures": 2,
-    "close_at": null,
-    "frozen": false,
-    "missed_windows": []
-   },
-   "fair_line": -2.64,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mil.png"
   },
@@ -389,7 +221,7 @@
      "best_price_decimal": null,
      "best_price_american": null,
      "best_book": null,
-     "books": 7,
+     "books": 8,
      "p_model": null,
      "p_market": null,
      "edge": null,
@@ -407,13 +239,13 @@
      "line": null,
      "side": "home",
      "selection": "Cleveland Cavaliers",
-     "best_price_decimal": 2.0,
-     "best_price_american": 100,
-     "best_book": "betfair_ex_eu",
+     "best_price_decimal": 1.99,
+     "best_price_american": -101,
+     "best_book": "matchbook",
      "books": 25,
      "p_model": 0.54389,
-     "p_market": 0.50636,
-     "edge": 0.03753,
+     "p_market": 0.50143,
+     "edge": 0.04246,
      "tier": "no_edge",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -628,9 +460,17 @@
       "price": 1.92,
       "p_market": 0.49407,
       "books": 16
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": -1.0,
+      "price": 1.915,
+      "p_market": 0.5,
+      "books": 16
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
@@ -649,7 +489,7 @@
     "spread": {
      "market": "spread",
      "status": "refused",
-     "refusal": "line -10.0: an integer line and no key-number correction (ADR 0022)",
+     "refusal": "line -9.0: an integer line and no key-number correction (ADR 0022)",
      "line": null,
      "side": null,
      "selection": null,
@@ -674,13 +514,13 @@
      "line": null,
      "side": "away",
      "selection": "Washington Wizards",
-     "best_price_decimal": 4.9,
-     "best_price_american": 390,
-     "best_book": "matchbook",
+     "best_price_decimal": 4.3,
+     "best_price_american": 330,
+     "best_book": "betfair_ex_eu",
      "books": 25,
      "p_model": 0.22391,
-     "p_market": 0.19543,
-     "edge": 0.02848,
+     "p_market": 0.22024,
+     "edge": 0.00367,
      "tier": "no_edge",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -896,9 +736,17 @@
       "price": 1.91,
       "p_market": 0.5,
       "books": 16
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": -9.0,
+      "price": 1.91,
+      "p_market": 0.50774,
+      "books": 16
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
@@ -921,13 +769,13 @@
      "line": -7.5,
      "side": "home",
      "selection": "Minnesota Timberwolves",
-     "best_price_decimal": 1.96,
-     "best_price_american": -104,
+     "best_price_decimal": 1.99,
+     "best_price_american": -101,
      "best_book": "matchbook",
-     "books": 11,
+     "books": 18,
      "p_model": 0.60205,
-     "p_market": 0.51108,
-     "edge": 0.09098,
+     "p_market": 0.5,
+     "edge": 0.10205,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -942,13 +790,13 @@
      "line": null,
      "side": "home",
      "selection": "Minnesota Timberwolves",
-     "best_price_decimal": 1.35,
-     "best_price_american": -286,
-     "best_book": "betfair_ex_eu",
+     "best_price_decimal": 1.38,
+     "best_price_american": -263,
+     "best_book": "matchbook",
      "books": 25,
      "p_model": 0.78467,
-     "p_market": 0.74492,
-     "edge": 0.03975,
+     "p_market": 0.7355,
+     "edge": 0.04918,
      "tier": "no_edge",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -1137,9 +985,17 @@
       "price": 1.89,
       "p_market": 0.5062,
       "books": 18
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": -7.5,
+      "price": 1.91,
+      "p_market": 0.5,
+      "books": 18
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
@@ -1189,8 +1045,8 @@
      "best_book": "betfair_ex_eu",
      "books": 25,
      "p_model": 0.51239,
-     "p_market": 0.47715,
-     "edge": 0.03524,
+     "p_market": 0.4778,
+     "edge": 0.03459,
      "tier": "no_edge",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -1370,9 +1226,17 @@
       "price": 1.91,
       "p_market": 0.49927,
       "books": 18
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": 1.5,
+      "price": 1.91,
+      "p_market": 0.5,
+      "books": 18
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
@@ -1391,24 +1255,24 @@
    "markets": {
     "spread": {
      "market": "spread",
-     "status": "refused",
-     "refusal": "line -14.0: an integer line and no key-number correction (ADR 0022)",
-     "line": null,
-     "side": null,
-     "selection": null,
-     "best_price_decimal": null,
-     "best_price_american": null,
-     "best_book": null,
-     "books": 7,
-     "p_model": null,
-     "p_market": null,
-     "edge": null,
-     "tier": null,
+     "status": "priced",
+     "refusal": null,
+     "line": 14.5,
+     "side": "away",
+     "selection": "Sacramento Kings",
+     "best_price_decimal": 1.97,
+     "best_price_american": -103,
+     "best_book": "matchbook",
+     "books": 12,
+     "p_model": 0.57304,
+     "p_market": 0.5,
+     "edge": 0.07304,
+     "tier": "coin_flip",
      "stake_fraction": 0.0,
-     "unsized_reason": null,
-     "open_line": null,
-     "open_p_market": null,
-     "open_at": null
+     "unsized_reason": "Unsized \u2014 not yet graded against the market",
+     "open_line": 14.5,
+     "open_p_market": 0.51102,
+     "open_at": "2026-12-06T15:46:22Z"
     },
     "moneyline": {
      "market": "moneyline",
@@ -1422,8 +1286,8 @@
      "best_book": "betfair_ex_eu",
      "books": 25,
      "p_model": 0.20062,
-     "p_market": 0.11046,
-     "edge": 0.09016,
+     "p_market": 0.10984,
+     "edge": 0.09078,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -1464,38 +1328,21 @@
      "note": "Not in the price.",
      "home": {
       "status": "reported",
-      "shown": [
-       {
-        "player": "Spencer Jones",
-        "position": "F",
-        "status": "Out"
-       }
-      ],
-      "more": 0,
+      "shown": [],
+      "more": 1,
       "counts": {
        "Out": 1
       }
      },
      "away": {
       "status": "reported",
-      "shown": [
-       {
-        "player": "Ben Simmons",
-        "position": "G",
-        "status": "Out"
-       },
-       {
-        "player": "Zach LaVine",
-        "position": "G",
-        "status": "Out"
-       }
-      ],
-      "more": 0,
+      "shown": [],
+      "more": 2,
       "counts": {
        "Out": 2
       }
      },
-     "counts_only": false
+     "counts_only": true
     },
     "rest": {
      "home_rest_days": 4,
@@ -1617,35 +1464,44 @@
      {
       "captured_at": "2026-12-06T15:46:22Z",
       "kind": "early",
-      "line": -14.5,
-      "price": 1.93,
-      "p_market": 0.49862,
+      "line": 14.5,
+      "price": 1.91,
+      "p_market": 0.50138,
       "books": 16
      },
      {
       "captured_at": "2026-12-06T20:35:00Z",
       "kind": "current",
-      "line": -14.25,
-      "price": 1.895,
-      "p_market": 0.50568,
+      "line": 14.25,
+      "price": 1.92,
+      "p_market": 0.49432,
+      "books": 16
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": 14.5,
+      "price": 1.91,
+      "p_market": 0.49926,
       "books": 16
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
    },
+   "fair_line": 11.89,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/den.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/sac.png"
   }
  ],
  "refusals": [],
  "freshness": {
-  "odds_captured_at": "2026-12-06T20:35:00Z",
+  "odds_captured_at": "2026-12-06T22:05:00Z",
   "credits": {
-   "as_of": "2026-12-06T20:31:08Z",
-   "remaining": 19931,
+   "as_of": "2026-12-06T22:01:03Z",
+   "remaining": 19925,
    "monthly": 20000
   },
   "latest_final": "2026-12-06 03:00:00+00:00"
@@ -1824,15 +1680,15 @@
  },
  "status": {
   "state": "degraded",
-  "games": 6,
+  "games": 5,
   "priced": 3,
   "tiers": {
    "play": 0,
    "lean": 0,
-   "coin_flip": 2,
-   "no_edge": 1
+   "coin_flip": 3,
+   "no_edge": 0
   },
-  "started": 1,
+  "started": 2,
   "not_priced": [
    {
     "key": "no_line",
@@ -1852,20 +1708,20 @@
     "key": "whole_number",
     "label": "Whole-number spread",
     "note": "Priced since the measured key-number table (ADR 0028); refused only where a league has none.",
-    "games": 3,
+    "games": 2,
     "examples": [
      "ORL @ CLE",
-     "WSH @ NY",
-     "SAC @ DEN"
+     "WSH @ NY"
     ]
    },
    {
     "key": "started",
     "label": "Already kicked off",
     "note": "Never priced after kickoff.",
-    "games": 1,
+    "games": 2,
     "examples": [
-     "PHX @ HOU"
+     "PHX @ HOU",
+     "MIL @ UTAH"
     ]
    },
    {
@@ -1888,7 +1744,7 @@
   "game_refusals": [
    {
     "reason": "an integer line and no key-number correction (ADR 0022)",
-    "games": 3
+    "games": 2
    }
   ]
  }

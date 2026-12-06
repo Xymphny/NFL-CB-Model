@@ -1,6 +1,6 @@
 {
  "league": "nhl",
- "generated_at": "2026-12-06T20:31:35Z",
+ "generated_at": "2026-12-06T22:01:34Z",
  "note": "Daily. Ratings reset every season, so early-season prices carry little information by design.",
  "slate": {
   "kind": "date",
@@ -113,71 +113,7 @@
    "home_name": "St. Louis Blues",
    "away_name": "Nashville Predators",
    "start": "2026-12-06T22:00:00Z",
-   "markets": {
-    "moneyline": {
-     "market": "moneyline",
-     "status": "priced",
-     "refusal": null,
-     "line": null,
-     "side": "away",
-     "selection": "Nashville Predators",
-     "best_price_decimal": 3.15,
-     "best_price_american": 215,
-     "best_book": "leovegas_se",
-     "books": 23,
-     "p_model": 0.48205,
-     "p_market": 0.41626,
-     "edge": 0.06579,
-     "tier": "coin_flip",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": null,
-     "open_p_market": 0.42014,
-     "open_at": "2026-12-06T15:46:22Z"
-    },
-    "total": {
-     "market": "total",
-     "status": "priced",
-     "refusal": null,
-     "line": 5.5,
-     "side": "under",
-     "selection": "Under",
-     "best_price_decimal": 2.22,
-     "best_price_american": 122,
-     "best_book": "matchbook",
-     "books": 8,
-     "p_model": 0.4561,
-     "p_market": 0.44614,
-     "edge": 0.00995,
-     "tier": "no_edge",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": 5.5,
-     "open_p_market": 0.44553,
-     "open_at": "2026-12-06T15:46:22Z"
-    },
-    "puck_line": {
-     "market": "puck_line",
-     "status": "priced",
-     "refusal": null,
-     "line": 1.5,
-     "side": "away",
-     "selection": "Nashville Predators",
-     "best_price_decimal": 1.56,
-     "best_price_american": -179,
-     "best_book": "matchbook",
-     "books": 15,
-     "p_model": 0.68713,
-     "p_market": 0.63699,
-     "edge": 0.05014,
-     "tier": "coin_flip",
-     "stake_fraction": 0.0,
-     "unsized_reason": "Unsized \u2014 not yet graded against the market",
-     "open_line": 1.5,
-     "open_p_market": 0.64322,
-     "open_at": "2026-12-06T15:46:22Z"
-    }
-   },
+   "markets": {},
    "headline": "moneyline",
    "context": {
     "home_games_played": 29,
@@ -201,21 +137,33 @@
      "note": "Not in the price.",
      "home": {
       "status": "reported",
-      "shown": [],
-      "more": 1,
+      "shown": [
+       {
+        "player": "Pavel Buchnevich",
+        "position": "LW",
+        "status": "Out"
+       }
+      ],
+      "more": 0,
       "counts": {
-       "Day-To-Day": 1
+       "Out": 1
       }
      },
      "away": {
       "status": "reported",
-      "shown": [],
-      "more": 1,
+      "shown": [
+       {
+        "player": "Nino Niederreiter",
+        "position": "RW",
+        "status": "Out"
+       }
+      ],
+      "more": 0,
       "counts": {
-       "Day-To-Day": 1
+       "Out": 1
       }
      },
-     "counts_only": true
+     "counts_only": false
     },
     "rest": {
      "home_rest_days": 1,
@@ -231,68 +179,7 @@
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
    "refusal": null,
-   "model": {
-    "p_home_win": 0.51795,
-    "margin_mean": 0.094,
-    "total_mean": 6.111,
-    "margin_pmf": {
-     "from": -8,
-     "to": 8,
-     "mass": [
-      0.00068,
-      0.0022,
-      0.00638,
-      0.01635,
-      0.05121,
-      0.12054,
-      0.09285,
-      0.19159,
-      0.0,
-      0.20508,
-      0.09678,
-      0.12894,
-      0.05688,
-      0.01884,
-      0.00756,
-      0.00268,
-      0.00085
-     ],
-     "binned": false,
-     "tail_below": 0.00025,
-     "tail_above": 0.00033,
-     "key_numbers": []
-    },
-    "totals": {
-     "priced": true,
-     "reason": null
-    }
-   },
-   "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
-   "line_history": {
-    "points": [
-     {
-      "captured_at": "2026-12-06T15:46:22Z",
-      "kind": "early",
-      "line": null,
-      "price": 2.8,
-      "p_market": 0.42014,
-      "books": 23
-     },
-     {
-      "captured_at": "2026-12-06T20:05:00Z",
-      "kind": "current",
-      "line": null,
-      "price": 2.85,
-      "p_market": 0.41626,
-      "books": 23
-     }
-    ],
-    "captures": 2,
-    "close_at": null,
-    "frozen": false,
-    "missed_windows": []
-   },
-   "fair_p": 0.48205,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/stl.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nsh.png"
   },
@@ -311,13 +198,13 @@
      "line": null,
      "side": "away",
      "selection": "Ottawa Senators",
-     "best_price_decimal": 2.69,
-     "best_price_american": 169,
+     "best_price_decimal": 2.72,
+     "best_price_american": 172,
      "best_book": "onexbet",
      "books": 23,
      "p_model": 0.53827,
-     "p_market": 0.47515,
-     "edge": 0.06312,
+     "p_market": 0.47398,
+     "edge": 0.06428,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -332,13 +219,13 @@
      "line": 5.5,
      "side": "under",
      "selection": "Under",
-     "best_price_decimal": 2.2,
-     "best_price_american": 120,
-     "best_book": "unibet_nl",
+     "best_price_decimal": 2.22,
+     "best_price_american": 122,
+     "best_book": "matchbook",
      "books": 8,
      "p_model": 0.52393,
-     "p_market": 0.44662,
-     "edge": 0.0773,
+     "p_market": 0.44502,
+     "edge": 0.0789,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -353,13 +240,13 @@
      "line": 1.5,
      "side": "away",
      "selection": "Ottawa Senators",
-     "best_price_decimal": 1.46,
-     "best_price_american": -217,
-     "best_book": "nordicbet",
+     "best_price_decimal": 1.45,
+     "best_price_american": -222,
+     "best_book": "matchbook",
      "books": 15,
      "p_model": 0.74251,
-     "p_market": 0.68889,
-     "edge": 0.05363,
+     "p_market": 0.69038,
+     "edge": 0.05213,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -478,9 +365,17 @@
       "price": 2.45,
       "p_market": 0.47515,
       "books": 23
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": null,
+      "price": 2.45,
+      "p_market": 0.47398,
+      "books": 23
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
@@ -504,13 +399,13 @@
      "line": null,
      "side": "home",
      "selection": "Chicago Blackhawks",
-     "best_price_decimal": 4.1,
-     "best_price_american": 310,
+     "best_price_decimal": 4.2,
+     "best_price_american": 320,
      "best_book": "unibet_se",
      "books": 23,
      "p_model": 0.39626,
-     "p_market": 0.34365,
-     "edge": 0.05262,
+     "p_market": 0.34033,
+     "edge": 0.05594,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -525,13 +420,13 @@
      "line": 5.5,
      "side": "over",
      "selection": "Over",
-     "best_price_decimal": 1.81,
-     "best_price_american": -123,
+     "best_price_decimal": 1.8,
+     "best_price_american": -125,
      "best_book": "onexbet",
      "books": 8,
      "p_model": 0.56081,
-     "p_market": 0.55229,
-     "edge": 0.00852,
+     "p_market": 0.55331,
+     "edge": 0.00751,
      "tier": "no_edge",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -546,13 +441,13 @@
      "line": 1.5,
      "side": "home",
      "selection": "Chicago Blackhawks",
-     "best_price_decimal": 1.75,
-     "best_price_american": -133,
-     "best_book": "onexbet",
+     "best_price_decimal": 1.76,
+     "best_price_american": -132,
+     "best_book": "matchbook",
      "books": 16,
      "p_model": 0.59348,
-     "p_market": 0.56392,
-     "edge": 0.02957,
+     "p_market": 0.5613,
+     "edge": 0.03219,
      "tier": "no_edge",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -669,9 +564,17 @@
       "price": 3.45,
       "p_market": 0.34365,
       "books": 23
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": null,
+      "price": 3.45,
+      "p_market": 0.34033,
+      "books": 23
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
@@ -700,8 +603,8 @@
      "best_book": "leovegas_se",
      "books": 23,
      "p_model": 0.48401,
-     "p_market": 0.42596,
-     "edge": 0.05805,
+     "p_market": 0.42701,
+     "edge": 0.057,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -721,8 +624,8 @@
      "best_book": "onexbet",
      "books": 14,
      "p_model": 0.6042,
-     "p_market": 0.55133,
-     "edge": 0.05287,
+     "p_market": 0.55229,
+     "edge": 0.05191,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -737,13 +640,13 @@
      "line": 1.5,
      "side": "away",
      "selection": "Winnipeg Jets",
-     "best_price_decimal": 1.56,
-     "best_price_american": -179,
-     "best_book": "betsson",
+     "best_price_decimal": 1.55,
+     "best_price_american": -182,
+     "best_book": "matchbook",
      "books": 15,
      "p_model": 0.67289,
-     "p_market": 0.63699,
-     "edge": 0.0359,
+     "p_market": 0.63875,
+     "edge": 0.03415,
      "tier": "no_edge",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -855,9 +758,17 @@
       "price": 2.7,
       "p_market": 0.42596,
       "books": 23
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": null,
+      "price": 2.7,
+      "p_market": 0.42701,
+      "books": 23
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
@@ -886,8 +797,8 @@
      "best_book": "leovegas_se",
      "books": 23,
      "p_model": 0.48188,
-     "p_market": 0.40423,
-     "edge": 0.07765,
+     "p_market": 0.40525,
+     "edge": 0.07663,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -907,9 +818,9 @@
      "best_book": "onexbet",
      "books": 14,
      "p_model": 0.56211,
-     "p_market": 0.51933,
-     "edge": 0.04278,
-     "tier": "coin_flip",
+     "p_market": 0.52283,
+     "edge": 0.03928,
+     "tier": "no_edge",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
      "open_line": 6.5,
@@ -926,10 +837,10 @@
      "best_price_decimal": 1.62,
      "best_price_american": -161,
      "best_book": "betsson",
-     "books": 16,
+     "books": 15,
      "p_model": 0.6657,
-     "p_market": 0.6115,
-     "edge": 0.0542,
+     "p_market": 0.61165,
+     "edge": 0.05405,
      "tier": "coin_flip",
      "stake_fraction": 0.0,
      "unsized_reason": "Unsized \u2014 not yet graded against the market",
@@ -1045,9 +956,17 @@
       "price": 2.95,
       "p_market": 0.40423,
       "books": 23
+     },
+     {
+      "captured_at": "2026-12-06T22:05:00Z",
+      "kind": "current",
+      "line": null,
+      "price": 2.9,
+      "p_market": 0.40525,
+      "books": 23
      }
     ],
-    "captures": 2,
+    "captures": 3,
     "close_at": null,
     "frozen": false,
     "missed_windows": []
@@ -1059,10 +978,10 @@
  ],
  "refusals": [],
  "freshness": {
-  "odds_captured_at": "2026-12-06T20:05:00Z",
+  "odds_captured_at": "2026-12-06T22:05:00Z",
   "credits": {
-   "as_of": "2026-12-06T20:31:08Z",
-   "remaining": 19931,
+   "as_of": "2026-12-06T22:01:03Z",
+   "remaining": 19925,
    "monthly": 20000
   },
   "latest_final": "2026-12-06 03:00:00+00:00"
@@ -1250,15 +1169,15 @@
  },
  "status": {
   "state": "up",
-  "games": 5,
-  "priced": 5,
+  "games": 4,
+  "priced": 4,
   "tiers": {
    "play": 0,
    "lean": 0,
-   "coin_flip": 5,
+   "coin_flip": 4,
    "no_edge": 0
   },
-  "started": 1,
+  "started": 2,
   "not_priced": [
    {
     "key": "no_line",
@@ -1285,9 +1204,10 @@
     "key": "started",
     "label": "Already kicked off",
     "note": "Never priced after kickoff.",
-    "games": 1,
+    "games": 2,
     "examples": [
-     "SJS @ PIT"
+     "SJS @ PIT",
+     "NSH @ STL"
     ]
    },
    {
