@@ -1,31 +1,38 @@
 {
  "league": "nba",
- "generated_at": "2026-12-07T15:37:15Z",
+ "generated_at": "2026-12-13T01:31:29Z",
  "note": "Daily. The model is team-level: it has no injury or minutes layer, so late scratches and rest decisions are not in its price.",
  "slate": {
   "kind": "date",
-  "date": "2026-12-07"
+  "date": "2026-12-12"
  },
  "games": [
   {
-   "game_id": "401937103",
-   "home": "IND",
-   "away": "MIA",
-   "home_name": "Indiana Pacers",
-   "away_name": "Miami Heat",
-   "start": "2026-12-08T00:00:00Z",
+   "game_id": "401910090",
+   "home": "MEM",
+   "away": "MIL",
+   "home_name": "Memphis Grizzlies",
+   "away_name": "Milwaukee Bucks",
+   "start": "2026-12-12T22:00:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
     "team_level_model": true,
-    "home_rest_days": 5,
+    "home_rest_days": 3,
     "home_back_to_back": false,
-    "away_rest_days": 4,
-    "away_back_to_back": false,
-    "key_player": [],
+    "away_rest_days": 1,
+    "away_back_to_back": true,
+    "key_player": [
+     {
+      "team": "MIL",
+      "role": "starter",
+      "text": "Myles Turner Out",
+      "source": "ESPN injury report"
+     }
+    ],
     "venue": {
-     "name": "Gainbridge Fieldhouse",
-     "city": "Indianapolis",
+     "name": "FedExForum",
+     "city": "Memphis",
      "neutral": false,
      "in_price": false
     },
@@ -42,79 +49,84 @@
       "status": "reported",
       "shown": [
        {
-        "player": "Ben Sheppard",
-        "position": "G",
+        "player": "Cameron Boozer",
+        "position": "F",
         "status": "Out"
        },
        {
-        "player": "Quenton Jackson",
-        "position": "G",
+        "player": "GG Jackson",
+        "position": "F",
         "status": "Out"
        },
        {
-        "player": "Tyrese Haliburton",
-        "position": "G",
+        "player": "Jerami Grant",
+        "position": "F",
         "status": "Out"
        }
       ],
-      "more": 1,
+      "more": 2,
       "counts": {
-       "Out": 3,
-       "Day-To-Day": 1
+       "Out": 5
       }
      },
      "away": {
       "status": "reported",
       "shown": [
        {
-        "player": "Pelle Larsson",
+        "player": "Kasparas Jakucionis",
         "position": "G",
-        "status": "Day-To-Day"
+        "status": "Out"
+       },
+       {
+        "player": "Myles Turner",
+        "position": "C",
+        "status": "Out"
        }
       ],
       "more": 0,
       "counts": {
-       "Day-To-Day": 1
+       "Out": 2
       }
      },
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 5,
+     "home_rest_days": 3,
      "home_back_to_back": false,
-     "away_rest_days": 4,
-     "away_back_to_back": false,
+     "away_rest_days": 1,
+     "away_back_to_back": true,
      "in_price": false
     },
     "travel": {
-     "away_miles": 1027,
+     "away_miles": 557,
      "in_price": false
     },
     "players_link": true
    },
-   "refusal": "StaleResults: 7 regular-season game(s) tipped more than 6:00:00 before 2026-12-07 15:37:18.043998+00:00 and are not final in the 2027 file (latest 2026-12-07 02:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/ind.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mia.png"
+   "refusal": null,
+   "started": true,
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mem.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mil.png"
   },
   {
-   "game_id": "401937104",
-   "home": "TOR",
+   "game_id": "401910091",
+   "home": "WSH",
    "away": "CHA",
-   "home_name": "Toronto Raptors",
+   "home_name": "Washington Wizards",
    "away_name": "Charlotte Hornets",
-   "start": "2026-12-08T00:30:00Z",
+   "start": "2026-12-13T00:00:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
     "team_level_model": true,
-    "home_rest_days": 5,
+    "home_rest_days": 2,
     "home_back_to_back": false,
-    "away_rest_days": 5,
+    "away_rest_days": 2,
     "away_back_to_back": false,
     "key_player": [],
     "venue": {
-     "name": "Scotiabank Arena",
-     "city": "Toronto",
+     "name": "Capital One Arena",
+     "city": "Washington",
      "neutral": false,
      "in_price": false
     },
@@ -131,24 +143,24 @@
       "status": "reported",
       "shown": [
        {
-        "player": "Kawhi Leonard",
+        "player": "Felix Okpara",
         "position": "F",
         "status": "Out"
        },
        {
-        "player": "RJ Barrett",
-        "position": "F",
+        "player": "Jamir Watkins",
+        "position": "G",
         "status": "Out"
        },
        {
-        "player": "Trayce Jackson-Davis",
+        "player": "Justin Champagnie",
         "position": "F",
-        "status": "Day-To-Day"
+        "status": "Out"
        }
       ],
-      "more": 0,
+      "more": 2,
       "counts": {
-       "Out": 2,
+       "Out": 4,
        "Day-To-Day": 1
       }
      },
@@ -174,41 +186,42 @@
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 5,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 5,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 430,
+     "away_miles": 330,
      "in_price": false
     },
     "players_link": true
    },
-   "refusal": "StaleResults: 7 regular-season game(s) tipped more than 6:00:00 before 2026-12-07 15:37:18.048367+00:00 and are not final in the 2027 file (latest 2026-12-07 02:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/tor.png",
+   "refusal": null,
+   "started": true,
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/wsh.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/cha.png"
   },
   {
-   "game_id": "401937105",
-   "home": "CHI",
-   "away": "BKN",
-   "home_name": "Chicago Bulls",
-   "away_name": "Brooklyn Nets",
-   "start": "2026-12-08T01:00:00Z",
+   "game_id": "401910092",
+   "home": "PHI",
+   "away": "ORL",
+   "home_name": "Philadelphia 76ers",
+   "away_name": "Orlando Magic",
+   "start": "2026-12-13T00:30:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
     "team_level_model": true,
-    "home_rest_days": 4,
+    "home_rest_days": 2,
     "home_back_to_back": false,
-    "away_rest_days": 5,
+    "away_rest_days": 2,
     "away_back_to_back": false,
     "key_player": [],
     "venue": {
-     "name": "United Center",
-     "city": "Chicago",
+     "name": "Xfinity Mobile Arena",
+     "city": "Philadelphia",
      "neutral": false,
      "in_price": false
     },
@@ -225,78 +238,89 @@
       "status": "reported",
       "shown": [
        {
-        "player": "Caleb Wilson",
+        "player": "Ariel Hukporti",
+        "position": "C",
+        "status": "Out"
+       },
+       {
+        "player": "Dean Wade",
         "position": "F",
         "status": "Out"
        },
        {
-        "player": "Norman Powell",
+        "player": "Jaylen Brown",
         "position": "G",
         "status": "Out"
        }
       ],
       "more": 0,
       "counts": {
-       "Out": 2
+       "Out": 3
       }
      },
      "away": {
       "status": "reported",
       "shown": [
        {
-        "player": "Moritz Wagner",
-        "position": "C",
+        "player": "Izaiyah Nelson",
+        "position": "F",
         "status": "Out"
        },
        {
-        "player": "Nolan Traore",
-        "position": "G",
+        "player": "Jonathan Isaac",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Noah Penda",
+        "position": "F",
         "status": "Out"
        }
       ],
-      "more": 0,
+      "more": 1,
       "counts": {
-       "Out": 2
+       "Out": 4
       }
      },
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 4,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 5,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 692,
+     "away_miles": 864,
      "in_price": false
     },
     "players_link": true
    },
-   "refusal": "StaleResults: 7 regular-season game(s) tipped more than 6:00:00 before 2026-12-07 15:37:18.052357+00:00 and are not final in the 2027 file (latest 2026-12-07 02:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/chi.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bkn.png"
+   "refusal": null,
+   "started": true,
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/phi.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/orl.png"
   },
   {
-   "game_id": "401937106",
-   "home": "NO",
+   "game_id": "401910093",
+   "home": "CLE",
    "away": "GS",
-   "home_name": "New Orleans Pelicans",
+   "home_name": "Cleveland Cavaliers",
    "away_name": "Golden State Warriors",
-   "start": "2026-12-08T01:00:00Z",
+   "start": "2026-12-13T01:00:00Z",
    "markets": {},
    "headline": "spread",
    "context": {
     "team_level_model": true,
-    "home_rest_days": 5,
+    "home_rest_days": 2,
     "home_back_to_back": false,
-    "away_rest_days": 6,
+    "away_rest_days": 2,
     "away_back_to_back": false,
     "key_player": [],
     "venue": {
-     "name": "Smoothie King Center",
-     "city": "New Orleans",
+     "name": "Rocket Arena",
+     "city": "Cleveland",
      "neutral": false,
      "in_price": false
     },
@@ -313,24 +337,25 @@
       "status": "reported",
       "shown": [
        {
-        "player": "Bennedict Mathurin",
-        "position": "G",
-        "status": "Day-To-Day"
+        "player": "Evan Mobley",
+        "position": "C",
+        "status": "Out"
        },
        {
-        "player": "Herbert Jones",
+        "player": "Nae'Qwan Tomlin",
         "position": "F",
-        "status": "Day-To-Day"
+        "status": "Out"
        },
        {
-        "player": "Jalen Green",
-        "position": "G",
-        "status": "Day-To-Day"
+        "player": "Norchad Omier",
+        "position": "C",
+        "status": "Out"
        }
       ],
       "more": 1,
       "counts": {
-       "Day-To-Day": 4
+       "Out": 3,
+       "Day-To-Day": 1
       }
      },
      "away": {
@@ -360,29 +385,422 @@
      "counts_only": false
     },
     "rest": {
-     "home_rest_days": 5,
+     "home_rest_days": 2,
      "home_back_to_back": false,
-     "away_rest_days": 6,
+     "away_rest_days": 2,
      "away_back_to_back": false,
      "in_price": false
     },
     "travel": {
-     "away_miles": 1922,
+     "away_miles": 2162,
      "in_price": false
     },
     "players_link": true
    },
-   "refusal": "StaleResults: 7 regular-season game(s) tipped more than 6:00:00 before 2026-12-07 15:37:18.100612+00:00 and are not final in the 2027 file (latest 2026-12-07 02:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/no.png",
+   "refusal": null,
+   "started": true,
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/cle.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/gs.png"
+  },
+  {
+   "game_id": "401910094",
+   "home": "MIA",
+   "away": "NY",
+   "home_name": "Miami Heat",
+   "away_name": "New York Knicks",
+   "start": "2026-12-13T01:30:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 2,
+    "home_back_to_back": false,
+    "away_rest_days": 2,
+    "away_back_to_back": false,
+    "key_player": [],
+    "venue": {
+     "name": "Kaseya Center",
+     "city": "Miami",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Pelle Larsson",
+        "position": "G",
+        "status": "Day-To-Day"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Day-To-Day": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Jordan Clarkson",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Jaden Akins",
+        "position": "G",
+        "status": "Day-To-Day"
+       },
+       {
+        "player": "OG Anunoby",
+        "position": "F",
+        "status": "Day-To-Day"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 1,
+       "Day-To-Day": 2
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 2,
+     "home_back_to_back": false,
+     "away_rest_days": 2,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 655,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": null,
+   "started": true,
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mia.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/ny.png"
+  },
+  {
+   "game_id": "401910095",
+   "home": "PHX",
+   "away": "MIN",
+   "home_name": "Phoenix Suns",
+   "away_name": "Minnesota Timberwolves",
+   "start": "2026-12-13T02:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 2,
+    "home_back_to_back": false,
+    "away_rest_days": 2,
+    "away_back_to_back": false,
+    "key_player": [
+     {
+      "team": "MIN",
+      "role": "starter",
+      "text": "LaMelo Ball Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Mortgage Matchup Center",
+     "city": "Phoenix",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Dejounte Murray",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Mark Williams",
+        "position": "C",
+        "status": "Out"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 2
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Anthony Edwards",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Donte DiVincenzo",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Jaylen Clark",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Out": 4
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 2,
+     "home_back_to_back": false,
+     "away_rest_days": 2,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 634,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": "StaleResults: 26 regular-season game(s) tipped more than 6:00:00 before 2026-12-13 01:31:32.387634+00:00 and are not final in the 2027 file (latest 2026-12-11 03:30:00+00:00). The snapshot is behind; re-pull it before pricing.",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/phx.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/min.png"
+  },
+  {
+   "game_id": "401910096",
+   "home": "UTAH",
+   "away": "DEN",
+   "home_name": "Utah Jazz",
+   "away_name": "Denver Nuggets",
+   "start": "2026-12-13T02:30:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 2,
+    "home_back_to_back": false,
+    "away_rest_days": 2,
+    "away_back_to_back": false,
+    "key_player": [
+     {
+      "team": "UTAH",
+      "role": "starter",
+      "text": "Josh Green Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Delta Center",
+     "city": "Salt Lake City",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Jaren Jackson Jr.",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "Josh Green",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Lauri Markkanen",
+        "position": "F",
+        "status": "Out"
+       }
+      ],
+      "more": 1,
+      "counts": {
+       "Out": 4
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Spencer Jones",
+        "position": "F",
+        "status": "Out"
+       }
+      ],
+      "more": 0,
+      "counts": {
+       "Out": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 2,
+     "home_back_to_back": false,
+     "away_rest_days": 2,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 599,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": "StaleResults: 26 regular-season game(s) tipped more than 6:00:00 before 2026-12-13 01:31:32.391648+00:00 and are not final in the 2027 file (latest 2026-12-11 03:30:00+00:00). The snapshot is behind; re-pull it before pricing.",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/den.png"
+  },
+  {
+   "game_id": "401910097",
+   "home": "POR",
+   "away": "ATL",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Atlanta Hawks",
+   "start": "2026-12-13T03:00:00Z",
+   "markets": {},
+   "headline": "spread",
+   "context": {
+    "team_level_model": true,
+    "home_rest_days": 2,
+    "home_back_to_back": false,
+    "away_rest_days": 4,
+    "away_back_to_back": false,
+    "key_player": [
+     {
+      "team": "POR",
+      "role": "starter",
+      "text": "Damian Lillard Out",
+      "source": "ESPN injury report"
+     }
+    ],
+    "venue": {
+     "name": "Moda Center",
+     "city": "Portland",
+     "neutral": false,
+     "in_price": false
+    },
+    "weather": {
+     "status": "indoors",
+     "in_price": false
+    },
+    "injuries": {
+     "status": "reported",
+     "source": "ESPN",
+     "in_price": false,
+     "note": "Not in the price.",
+     "home": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Damian Lillard",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Shaedon Sharpe",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Vit Krejci",
+        "position": "G",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 4,
+       "Day-To-Day": 1
+      }
+     },
+     "away": {
+      "status": "reported",
+      "shown": [
+       {
+        "player": "Asa Newell",
+        "position": "F",
+        "status": "Out"
+       },
+       {
+        "player": "CJ McCollum",
+        "position": "G",
+        "status": "Out"
+       },
+       {
+        "player": "Henri Veesaar",
+        "position": "C",
+        "status": "Out"
+       }
+      ],
+      "more": 2,
+      "counts": {
+       "Out": 4,
+       "Day-To-Day": 1
+      }
+     },
+     "counts_only": false
+    },
+    "rest": {
+     "home_rest_days": 2,
+     "home_back_to_back": false,
+     "away_rest_days": 4,
+     "away_back_to_back": false,
+     "in_price": false
+    },
+    "travel": {
+     "away_miles": 2169,
+     "in_price": false
+    },
+    "players_link": true
+   },
+   "refusal": "StaleResults: 26 regular-season game(s) tipped more than 6:00:00 before 2026-12-13 01:31:32.395571+00:00 and are not final in the 2027 file (latest 2026-12-11 03:30:00+00:00). The snapshot is behind; re-pull it before pricing.",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/por.png",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/atl.png"
   }
  ],
  "refusals": [],
  "freshness": {
-  "odds_captured_at": "2026-12-07T15:31:41Z",
+  "odds_captured_at": "2026-12-13T01:35:00Z",
   "credits": {
-   "as_of": "2026-12-07T15:31:41Z",
-   "remaining": 19913,
+   "as_of": "2026-12-13T01:31:01Z",
+   "remaining": 19910,
    "monthly": 20000
   },
   "latest_final": "2026-12-06 03:00:00+00:00"
@@ -561,7 +979,7 @@
  },
  "status": {
   "state": "degraded",
-  "games": 4,
+  "games": 3,
   "priced": 0,
   "tiers": {
    "play": 0,
@@ -569,7 +987,7 @@
    "coin_flip": 0,
    "no_edge": 0
   },
-  "started": 0,
+  "started": 5,
   "not_priced": [
    {
     "key": "no_line",
@@ -596,8 +1014,12 @@
     "key": "started",
     "label": "Already kicked off",
     "note": "Never priced after kickoff.",
-    "games": 0,
-    "examples": []
+    "games": 5,
+    "examples": [
+     "MIL @ MEM",
+     "CHA @ WSH",
+     "ORL @ PHI"
+    ]
    },
    {
     "key": "neutral",
@@ -610,11 +1032,11 @@
     "key": "other",
     "label": "Other refusal",
     "note": "The reason is on the game.",
-    "games": 4,
+    "games": 3,
     "examples": [
-     "MIA @ IND",
-     "CHA @ TOR",
-     "BKN @ CHI"
+     "MIN @ PHX",
+     "DEN @ UTAH",
+     "ATL @ POR"
     ]
    }
   ],
@@ -622,19 +1044,15 @@
   "reason": null,
   "game_refusals": [
    {
-    "reason": "StaleResults: 7 regular-season game(s) tipped more than 6:00:00 before 2026-12-07 15:37:18.043998+00:00 and are not final in the 2027 file (latest 2026-12-07 02:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+    "reason": "StaleResults: 26 regular-season game(s) tipped more than 6:00:00 before 2026-12-13 01:31:32.387634+00:00 and are not final in the 2027 file (latest 2026-12-11 03:30:00+00:00). The snapshot is behind; re-pull it before pricing.",
     "games": 1
    },
    {
-    "reason": "StaleResults: 7 regular-season game(s) tipped more than 6:00:00 before 2026-12-07 15:37:18.048367+00:00 and are not final in the 2027 file (latest 2026-12-07 02:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+    "reason": "StaleResults: 26 regular-season game(s) tipped more than 6:00:00 before 2026-12-13 01:31:32.391648+00:00 and are not final in the 2027 file (latest 2026-12-11 03:30:00+00:00). The snapshot is behind; re-pull it before pricing.",
     "games": 1
    },
    {
-    "reason": "StaleResults: 7 regular-season game(s) tipped more than 6:00:00 before 2026-12-07 15:37:18.052357+00:00 and are not final in the 2027 file (latest 2026-12-07 02:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
-    "games": 1
-   },
-   {
-    "reason": "StaleResults: 7 regular-season game(s) tipped more than 6:00:00 before 2026-12-07 15:37:18.100612+00:00 and are not final in the 2027 file (latest 2026-12-07 02:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+    "reason": "StaleResults: 26 regular-season game(s) tipped more than 6:00:00 before 2026-12-13 01:31:32.395571+00:00 and are not final in the 2027 file (latest 2026-12-11 03:30:00+00:00). The snapshot is behind; re-pull it before pricing.",
     "games": 1
    }
   ]
