@@ -1,0 +1,2743 @@
+{
+  "computed_at": "2026-12-17T08:02:48.214346+00:00",
+  "season": 2026,
+  "week": 15,
+  "methodology_version": "1.4.0",
+  "note": null,
+  "qb1_map": {
+    "ARI": "Kedon Slovis",
+    "ATL": "Andy Dalton",
+    "BAL": "Jacoby Brissett",
+    "BUF": "Josh Allen",
+    "CAR": "Bryce Young",
+    "CHI": "Caleb Williams",
+    "CIN": "Joe Burrow",
+    "CLE": "Shedeur Sanders",
+    "DAL": "Dak Prescott",
+    "DEN": "Bo Nix",
+    "DET": "Jared Goff",
+    "GB": "Jordan Love",
+    "HOU": "C.J. Stroud",
+    "IND": "Anthony Richardson Sr.",
+    "JAX": "Trevor Lawrence",
+    "KC": "Patrick Mahomes",
+    "LA": "Matthew Stafford",
+    "LAC": "Justin Herbert",
+    "LV": "Fernando Mendoza",
+    "MIA": "Kyle McCord",
+    "MIN": "Kirk Cousins",
+    "NE": "Tommy DeVito",
+    "NO": "Tyler Shough",
+    "NYG": "J.J. McCarthy",
+    "NYJ": "Geno Smith",
+    "PHI": "Joe Milton III",
+    "PIT": "Mason Rudolph",
+    "SEA": "Sam Darnold",
+    "SF": "Brock Purdy",
+    "TB": "Baker Mayfield",
+    "TEN": "Cam Ward",
+    "WAS": "Jayden Daniels"
+  },
+  "debias_offsets": [
+    2.4181102216507275,
+    -2.185421427968457
+  ],
+  "provenance": {
+    "ngs": true,
+    "elo": true,
+    "weather": true,
+    "injuries": true
+  },
+  "coefficient_sets": [
+    "full_ensemble"
+  ],
+  "ngs_present_games": 16,
+  "dropped_no_pregame": [],
+  "divergences": [
+    {
+      "home_team": "LAC",
+      "away_team": "SF",
+      "home_name": "Los Angeles Chargers",
+      "away_name": "San Francisco 49ers",
+      "kickoff": "2026-12-18T01:15:00Z",
+      "market_win_prob_home_fair": 0.15999999999999998,
+      "market_spread": -10.5,
+      "market_total": 51.0,
+      "best_prices": {
+        "home_spread": {
+          "point": -11.0,
+          "price": -110,
+          "book": "BetUS"
+        },
+        "away_spread": {
+          "point": -10.5,
+          "price": -105,
+          "book": "LowVig.ag"
+        },
+        "over": {
+          "point": 50.0,
+          "price": -114,
+          "book": "BetRivers"
+        },
+        "under": {
+          "point": 51.0,
+          "price": -107,
+          "book": "LowVig.ag"
+        },
+        "home_ml": 540,
+        "away_ml": -599,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": -11.0,
+        "stale_books": [
+          {
+            "book": "DraftKings",
+            "point": -10.5,
+            "price": -110,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "Caesars",
+            "point": -10.5,
+            "price": -106,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "FanDuel",
+            "point": -10.5,
+            "price": -108,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "LowVig.ag",
+            "point": -10.5,
+            "price": -105,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "BetRivers",
+            "point": -10.5,
+            "price": -108,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "MyBookie.ag",
+            "point": -10.5,
+            "price": -110,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "BetMGM",
+            "point": -10.5,
+            "price": -110,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "Fanatics",
+            "point": -10.5,
+            "price": -110,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "Bovada",
+            "point": -10.5,
+            "price": -112,
+            "value_side": "away",
+            "gap_pts": 0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.45445265578509564,
+        "rest_diff": 0.0,
+        "cpoe_diff": -7.673351101174716,
+        "separation_diff": -0.08718888084492749,
+        "yac_oe_diff": -0.04331608993577618,
+        "ryoe_diff": -0.4117110542895238,
+        "elo_diff": -317.21877320923727,
+        "is_neutral_site": false
+      },
+      "spread_gap": -3.24055752615039,
+      "total_gap": -5.226183240283021,
+      "win_prob_gap": -0.014736439260483347,
+      "spread_flagged": true,
+      "total_flagged": true,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.139,
+      "injuries": {
+        "home": [
+          {
+            "player": "Daiyan Henley",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Kimani Vidal",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Derwin James",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tre Harris",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Travis Burke",
+            "position": "T",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Deommodore Lenoir",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Mike Evans",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Dre Greenlaw",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Deebo Samuel Sr.",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Dominick Puni",
+            "position": "G",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "dome"
+      }
+    },
+    {
+      "home_team": "PHI",
+      "away_team": "SEA",
+      "home_name": "Philadelphia Eagles",
+      "away_name": "Seattle Seahawks",
+      "kickoff": "2026-12-19T22:00:00Z",
+      "market_win_prob_home_fair": 0.16910808938169208,
+      "market_spread": -11.5,
+      "market_total": 39.0,
+      "best_prices": {
+        "home_spread": {
+          "point": -12.0,
+          "price": -110,
+          "book": "MyBookie.ag"
+        },
+        "away_spread": {
+          "point": -10.5,
+          "price": -112,
+          "book": "BetRivers"
+        },
+        "over": {
+          "point": 38.5,
+          "price": -115,
+          "book": "DraftKings"
+        },
+        "under": {
+          "point": 39.5,
+          "price": -110,
+          "book": "FanDuel"
+        },
+        "home_ml": 570,
+        "away_ml": -600,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": -11.5,
+        "stale_books": [
+          {
+            "book": "BetRivers",
+            "point": -10.5,
+            "price": -112,
+            "value_side": "away",
+            "gap_pts": 1.0
+          },
+          {
+            "book": "MyBookie.ag",
+            "point": -12.0,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.12016394903506308,
+        "rest_diff": 0.0,
+        "cpoe_diff": -6.319008677407448,
+        "separation_diff": -0.17334066982137175,
+        "yac_oe_diff": -1.2083105594270618,
+        "ryoe_diff": 0.18134181090367613,
+        "elo_diff": -258.2400236688229,
+        "is_neutral_site": false
+      },
+      "spread_gap": 0.2934410587167058,
+      "total_gap": 4.183190335339518,
+      "win_prob_gap": 0.025223839802728687,
+      "spread_flagged": false,
+      "total_flagged": true,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.114,
+      "injuries": {
+        "home": [
+          {
+            "player": "Jalyx Hunt",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Jonathan Greenard",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Riq Woolen",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jalen Carter",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jihaad Campbell",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jeremiah Trotter Jr.",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Darius Cooper",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Dallas Goedert",
+            "position": "TE",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Ty Okada",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Anthony Bradford",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "Jadarian Price",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Quenton Nelson",
+            "position": "G",
+            "status": "Questionable"
+          },
+          {
+            "player": "Irv Charles",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "DeMarcus Lawrence",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Nehemiah Pritchett",
+            "position": "CB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 40.3,
+        "wind_mph": 4.9,
+        "precip_prob": 0,
+        "forecast_hour": "2026-12-19T17:00"
+      }
+    },
+    {
+      "home_team": "BUF",
+      "away_team": "CHI",
+      "home_name": "Buffalo Bills",
+      "away_name": "Chicago Bears",
+      "kickoff": "2026-12-20T01:20:00Z",
+      "market_win_prob_home_fair": 0.5829926410466066,
+      "market_spread": 3.0,
+      "market_total": 56.5,
+      "best_prices": {
+        "home_spread": {
+          "point": 2.5,
+          "price": -122,
+          "book": "FanDuel"
+        },
+        "away_spread": {
+          "point": 3.0,
+          "price": -115,
+          "book": "DraftKings"
+        },
+        "over": {
+          "point": 56.5,
+          "price": -107,
+          "book": "LowVig.ag"
+        },
+        "under": {
+          "point": 56.5,
+          "price": -102,
+          "book": "DraftKings"
+        },
+        "home_ml": -153,
+        "away_ml": 135,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 3.0,
+        "stale_books": [
+          {
+            "book": "FanDuel",
+            "point": 2.5,
+            "price": -122,
+            "value_side": "home",
+            "gap_pts": -0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": 0.022244621144663287,
+        "rest_diff": 0.0,
+        "cpoe_diff": -1.7655068728522298,
+        "separation_diff": 0.2756363419172603,
+        "yac_oe_diff": -0.33915801804724,
+        "ryoe_diff": 1.1151789962135532,
+        "elo_diff": 46.15657024265738,
+        "is_neutral_site": false
+      },
+      "spread_gap": 0.18830805785399551,
+      "total_gap": -9.200626176134264,
+      "win_prob_gap": 0.013877655924449561,
+      "spread_flagged": false,
+      "total_flagged": true,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.602,
+      "injuries": {
+        "home": [
+          {
+            "player": "Joshua Palmer",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Dee Alford",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Greg Rousseau",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Keleki Latu",
+            "position": "TE",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Coby Bryant",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Cole Kmet",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Hayden Large",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Stephen Carlson",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Devin Bush",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Colston Loveland",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Cam Lewis",
+            "position": "CB",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Clark Phillips III",
+            "position": "CB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 30.2,
+        "wind_mph": 9.6,
+        "precip_prob": 18,
+        "forecast_hour": "2026-12-19T20:00"
+      }
+    },
+    {
+      "home_team": "WAS",
+      "away_team": "ATL",
+      "home_name": "Washington Commanders",
+      "away_name": "Atlanta Falcons",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "market_win_prob_home_fair": 0.693497524948989,
+      "market_spread": 5.5,
+      "market_total": 41.5,
+      "best_prices": {
+        "home_spread": {
+          "point": 5.0,
+          "price": -112,
+          "book": "BetRivers"
+        },
+        "away_spread": {
+          "point": 5.5,
+          "price": -105,
+          "book": "LowVig.ag"
+        },
+        "over": {
+          "point": 41.5,
+          "price": -106,
+          "book": "Caesars"
+        },
+        "under": {
+          "point": 42.0,
+          "price": -110,
+          "book": "BetMGM"
+        },
+        "home_ml": -240,
+        "away_ml": 220,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 5.5,
+        "stale_books": [
+          {
+            "book": "BetRivers",
+            "point": 5.0,
+            "price": -112,
+            "value_side": "home",
+            "gap_pts": -0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.007846398106321074,
+        "rest_diff": 0.0,
+        "cpoe_diff": 4.257036335659348,
+        "separation_diff": 0.03438605955068219,
+        "yac_oe_diff": -1.6592991162563646,
+        "ryoe_diff": -0.8035064052161309,
+        "elo_diff": 85.05529251821122,
+        "is_neutral_site": false
+      },
+      "spread_gap": 0.32741165333121725,
+      "total_gap": 2.3990795670985605,
+      "win_prob_gap": -0.02047942897086763,
+      "spread_flagged": false,
+      "total_flagged": true,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.777,
+      "injuries": {
+        "home": [
+          {
+            "player": "Dyami Brown",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Amik Robertson",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Colson Yankoff",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Lucas Patrick",
+            "position": "G",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jordan Magee",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "K'Lavon Chaisson",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Rachaad White",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Antonio Williams",
+            "position": "WR",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Brian Robinson Jr.",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "C.J. Henderson",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Gervon Dexter Sr.",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Brandon Dorlus",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Kyle Pitts Sr.",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "LaCale London",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Beaux Collins",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Billy Bowman Jr.",
+            "position": "CB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 46.9,
+        "wind_mph": 9.2,
+        "precip_prob": 0,
+        "forecast_hour": "2026-12-20T13:00"
+      }
+    },
+    {
+      "home_team": "PIT",
+      "away_team": "BAL",
+      "home_name": "Pittsburgh Steelers",
+      "away_name": "Baltimore Ravens",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "market_win_prob_home_fair": 0.5631237629465174,
+      "market_spread": 2.5,
+      "market_total": 39.5,
+      "best_prices": {
+        "home_spread": {
+          "point": 2.0,
+          "price": -115,
+          "book": "BetUS"
+        },
+        "away_spread": {
+          "point": 3.0,
+          "price": -122,
+          "book": "BetRivers"
+        },
+        "over": {
+          "point": 39.5,
+          "price": -105,
+          "book": "Bovada"
+        },
+        "under": {
+          "point": 40.0,
+          "price": -110,
+          "book": "Circa Sports"
+        },
+        "home_ml": -136,
+        "away_ml": 128,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 2.5,
+        "stale_books": [
+          {
+            "book": "BetUS",
+            "point": 2.0,
+            "price": -115,
+            "value_side": "home",
+            "gap_pts": -0.5
+          },
+          {
+            "book": "BetRivers",
+            "point": 3.0,
+            "price": -108,
+            "value_side": "away",
+            "gap_pts": 0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.1108728006950331,
+        "rest_diff": -1.0,
+        "cpoe_diff": -1.7292100766347054,
+        "separation_diff": -0.32697845842571516,
+        "yac_oe_diff": -0.6898532206980068,
+        "ryoe_diff": 0.7286082695190118,
+        "elo_diff": 123.67999503344913,
+        "is_neutral_site": false
+      },
+      "spread_gap": 1.5060769647450511,
+      "total_gap": 6.425015493564828,
+      "win_prob_gap": 0.057895854382940315,
+      "spread_flagged": false,
+      "total_flagged": true,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.675,
+      "injuries": {
+        "home": [
+          {
+            "player": "Mason McCormick",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "Travis Homer",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Donte Kent",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Zach Frazier",
+            "position": "C",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Chris Boswell",
+            "position": "PK",
+            "status": "Questionable"
+          },
+          {
+            "player": "Cole Holcomb",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jack Sawyer",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Brandin Echols",
+            "position": "CB",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Lamar Jackson",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "Tyler Loop",
+            "position": "PK",
+            "status": "Out"
+          },
+          {
+            "player": "Bilhal Kone",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Nate Wiggins",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Trey Hendrickson",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Devontez Walker",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Zay Flowers",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Keyon Martin",
+            "position": "CB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 42.6,
+        "wind_mph": 10.7,
+        "precip_prob": 13,
+        "forecast_hour": "2026-12-20T13:00"
+      }
+    },
+    {
+      "home_team": "CAR",
+      "away_team": "CIN",
+      "home_name": "Carolina Panthers",
+      "away_name": "Cincinnati Bengals",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "market_win_prob_home_fair": 0.3666600497849154,
+      "market_spread": -3.5,
+      "market_total": 56.0,
+      "best_prices": {
+        "home_spread": {
+          "point": -3.5,
+          "price": -102,
+          "book": "LowVig.ag"
+        },
+        "away_spread": {
+          "point": -3.5,
+          "price": -106,
+          "book": "BetRivers"
+        },
+        "over": {
+          "point": 55.5,
+          "price": -110,
+          "book": "BetMGM"
+        },
+        "under": {
+          "point": 56.5,
+          "price": -110,
+          "book": "BetRivers"
+        },
+        "home_ml": 170,
+        "away_ml": -188,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": -3.5,
+        "stale_books": []
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.042452434461056954,
+        "rest_diff": 0.0,
+        "cpoe_diff": -3.0791793168880535,
+        "separation_diff": 0.1744896664139559,
+        "yac_oe_diff": -0.6143825638358414,
+        "ryoe_diff": 1.0510005625853986,
+        "elo_diff": -108.46941837515874,
+        "is_neutral_site": false
+      },
+      "spread_gap": 0.35467732414937814,
+      "total_gap": -8.519559044763632,
+      "win_prob_gap": 0.037750217770928185,
+      "spread_flagged": false,
+      "total_flagged": true,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.376,
+      "injuries": {
+        "home": [
+          {
+            "player": "Jaycee Horn",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Devin Lloyd",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Ikem Ekwonu",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Darren Waller",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Damien Lewis",
+            "position": "G",
+            "status": "Questionable"
+          },
+          {
+            "player": "Derrick Brown",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Feleipe Franks",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Patrick Jones II",
+            "position": "LB",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Oren Burks",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "B.J. Hill",
+            "position": "DT",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 50.5,
+        "wind_mph": 5.3,
+        "precip_prob": 0,
+        "forecast_hour": "2026-12-20T13:00"
+      }
+    },
+    {
+      "home_team": "NYG",
+      "away_team": "CLE",
+      "home_name": "New York Giants",
+      "away_name": "Cleveland Browns",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "market_win_prob_home_fair": 0.5910205617981596,
+      "market_spread": 3.0,
+      "market_total": 41.5,
+      "best_prices": {
+        "home_spread": {
+          "point": 3.0,
+          "price": 102,
+          "book": "LowVig.ag"
+        },
+        "away_spread": {
+          "point": 3.0,
+          "price": -112,
+          "book": "Bovada"
+        },
+        "over": {
+          "point": 41.0,
+          "price": -110,
+          "book": "Caesars"
+        },
+        "under": {
+          "point": 41.5,
+          "price": -110,
+          "book": "BetMGM"
+        },
+        "home_ml": -150,
+        "away_ml": 140,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 3.0,
+        "stale_books": []
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": 0.07100495496809243,
+        "rest_diff": 0.0,
+        "cpoe_diff": -0.12408785575541526,
+        "separation_diff": -0.6625625035284717,
+        "yac_oe_diff": -0.7392043629910865,
+        "ryoe_diff": -0.14865812985260646,
+        "elo_diff": -21.854581833092652,
+        "is_neutral_site": false
+      },
+      "spread_gap": -4.51893579684771,
+      "total_gap": 0.8595104339895698,
+      "win_prob_gap": -0.13752762057102735,
+      "spread_flagged": true,
+      "total_flagged": false,
+      "win_prob_flagged": true,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.622,
+      "injuries": {
+        "home": [
+          {
+            "player": "Jaxson Dart",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "Chauncey Golston",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Bryan Hudson",
+            "position": "C",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Xavier Gipson",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Francis Mauigoa",
+            "position": "OT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Darnell Mooney",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jevon Holland",
+            "position": "S",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Denzel Boston",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Harold Fannin Jr.",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Quinshon Judkins",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Isaiah McGuire",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tytus Howard",
+            "position": "OT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Elgton Jenkins",
+            "position": "C",
+            "status": "Questionable"
+          },
+          {
+            "player": "Maliek Collins",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jared Verse",
+            "position": "DE",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 44.1,
+        "wind_mph": 9.2,
+        "precip_prob": 1,
+        "forecast_hour": "2026-12-20T13:00"
+      }
+    },
+    {
+      "home_team": "GB",
+      "away_team": "MIA",
+      "home_name": "Green Bay Packers",
+      "away_name": "Miami Dolphins",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "market_win_prob_home_fair": 0.866839021425926,
+      "market_spread": 13.5,
+      "market_total": 42.5,
+      "best_prices": {
+        "home_spread": {
+          "point": 13.0,
+          "price": -110,
+          "book": "MyBookie.ag"
+        },
+        "away_spread": {
+          "point": 13.5,
+          "price": -105,
+          "book": "LowVig.ag"
+        },
+        "over": {
+          "point": 42.5,
+          "price": -107,
+          "book": "LowVig.ag"
+        },
+        "under": {
+          "point": 42.5,
+          "price": -107,
+          "book": "LowVig.ag"
+        },
+        "home_ml": -870,
+        "away_ml": 750,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 13.5,
+        "stale_books": [
+          {
+            "book": "MyBookie.ag",
+            "point": 13.0,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": 0.15601809316722698,
+        "rest_diff": 0.0,
+        "cpoe_diff": 4.374020840636413,
+        "separation_diff": 0.037289245404035665,
+        "yac_oe_diff": 0.13706875139631625,
+        "ryoe_diff": -0.5045721725213234,
+        "elo_diff": 236.80215975914666,
+        "is_neutral_site": false
+      },
+      "spread_gap": -1.988403268349547,
+      "total_gap": 1.850965170462068,
+      "win_prob_gap": -0.05478052552899937,
+      "spread_flagged": false,
+      "total_flagged": false,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.871,
+      "injuries": {
+        "home": [
+          {
+            "player": "Warren Brinson",
+            "position": "DT",
+            "status": "Out"
+          },
+          {
+            "player": "Tucker Kraft",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Brandon Cisse",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Josh Whyle",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Karl Brooks",
+            "position": "DT",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Lukas Van Ness",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Micah Parsons",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Josh Jacobs",
+            "position": "RB",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Malik Willis",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "Chukwuebuka Godrick",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Chris Johnson",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Dante Trader Jr.",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Josh Uche",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Greg Dulcich",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Chop Robinson",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Zayne Anderson",
+            "position": "S",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 39.6,
+        "wind_mph": 11.5,
+        "precip_prob": 2,
+        "forecast_hour": "2026-12-20T13:00"
+      }
+    },
+    {
+      "home_team": "HOU",
+      "away_team": "JAX",
+      "home_name": "Houston Texans",
+      "away_name": "Jacksonville Jaguars",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "market_win_prob_home_fair": 0.5798319327731092,
+      "market_spread": 3.0,
+      "market_total": 42.5,
+      "best_prices": {
+        "home_spread": {
+          "point": 2.5,
+          "price": -120,
+          "book": "Fanatics"
+        },
+        "away_spread": {
+          "point": 3.0,
+          "price": -110,
+          "book": "MyBookie.ag"
+        },
+        "over": {
+          "point": 42.5,
+          "price": -108,
+          "book": "Bovada"
+        },
+        "under": {
+          "point": 43.0,
+          "price": -107,
+          "book": "LowVig.ag"
+        },
+        "home_ml": -147,
+        "away_ml": 135,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 3.0,
+        "stale_books": [
+          {
+            "book": "Fanatics",
+            "point": 2.5,
+            "price": -120,
+            "value_side": "home",
+            "gap_pts": -0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.1225436900906833,
+        "rest_diff": 1.0,
+        "cpoe_diff": 2.9397001912920318,
+        "separation_diff": 0.06884046375458652,
+        "yac_oe_diff": -0.42667129125252107,
+        "ryoe_diff": -0.18890217242979795,
+        "elo_diff": -101.15995004723845,
+        "is_neutral_site": false
+      },
+      "spread_gap": -3.792401475995046,
+      "total_gap": 4.0226333558245955,
+      "win_prob_gap": -0.10413399493413278,
+      "spread_flagged": true,
+      "total_flagged": true,
+      "win_prob_flagged": true,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.542,
+      "injuries": {
+        "home": [
+          {
+            "player": "Blake Fisher",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Reed Blankenship",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Marlin Klein",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tank Dell",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Xavier Hutchinson",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Naquan Jones",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Logan Hall",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Trent Brown",
+            "position": "OT",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Trevor Lawrence",
+            "position": "QB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Bhayshul Tuten",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Antonio Johnson",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Dennis Gardeck",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Parker Washington",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jalen McLeod",
+            "position": "LB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 61.7,
+        "wind_mph": 5.9,
+        "precip_prob": 23,
+        "forecast_hour": "2026-12-20T13:00"
+      }
+    },
+    {
+      "home_team": "TEN",
+      "away_team": "IND",
+      "home_name": "Tennessee Titans",
+      "away_name": "Indianapolis Colts",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "market_win_prob_home_fair": 0.48216639953196383,
+      "market_spread": -1.0,
+      "market_total": 48.0,
+      "best_prices": {
+        "home_spread": {
+          "point": -2.0,
+          "price": -110,
+          "book": "Circa Sports"
+        },
+        "away_spread": {
+          "point": 0.0,
+          "price": -110,
+          "book": "LowVig.ag"
+        },
+        "over": {
+          "point": 47.5,
+          "price": -115,
+          "book": "FanDuel"
+        },
+        "under": {
+          "point": 48.5,
+          "price": -115,
+          "book": "DraftKings"
+        },
+        "home_ml": 105,
+        "away_ml": -113,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 0.0,
+        "stale_books": [
+          {
+            "book": "DraftKings",
+            "point": -1.5,
+            "price": -113,
+            "value_side": "home",
+            "gap_pts": -1.5
+          },
+          {
+            "book": "BetUS",
+            "point": -1.0,
+            "price": -105,
+            "value_side": "home",
+            "gap_pts": -1.0
+          },
+          {
+            "book": "Caesars",
+            "point": -1.5,
+            "price": -122,
+            "value_side": "home",
+            "gap_pts": -1.5
+          },
+          {
+            "book": "FanDuel",
+            "point": -1.5,
+            "price": -115,
+            "value_side": "home",
+            "gap_pts": -1.5
+          },
+          {
+            "book": "BetRivers",
+            "point": -0.5,
+            "price": -114,
+            "value_side": "home",
+            "gap_pts": -0.5
+          },
+          {
+            "book": "Fanatics",
+            "point": -1.0,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -1.0
+          },
+          {
+            "book": "BetMGM",
+            "point": -1.0,
+            "price": -108,
+            "value_side": "home",
+            "gap_pts": -1.0
+          },
+          {
+            "book": "MyBookie.ag",
+            "point": -1.5,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -1.5
+          },
+          {
+            "book": "Bovada",
+            "point": -1.0,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -1.0
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.02102296342484447,
+        "rest_diff": 0.0,
+        "cpoe_diff": 3.458087417561099,
+        "separation_diff": 0.23546189084849134,
+        "yac_oe_diff": 1.0530233222373815,
+        "ryoe_diff": 0.33862693221800866,
+        "elo_diff": -125.381841453584,
+        "is_neutral_site": false
+      },
+      "spread_gap": 0.42092656899773395,
+      "total_gap": -4.7471222311923995,
+      "win_prob_gap": 6.894651476291314e-05,
+      "spread_flagged": false,
+      "total_flagged": true,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.43,
+      "injuries": {
+        "home": [
+          {
+            "player": "Tommy Townsend",
+            "position": "P",
+            "status": "Out"
+          },
+          {
+            "player": "James Williams Sr.",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Peter Skoronski",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "John Franklin-Myers",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tony Adams",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tony Pollard",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Truman Jones",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Dan Moore Jr.",
+            "position": "OT",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Sauce Gardner",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Alec Pierce",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Micheal Clemons",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Arden Key",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Drew Ogletree",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Will Mallory",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Ashton Dulin",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Seth McGowan",
+            "position": "RB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 52.2,
+        "wind_mph": 7.0,
+        "precip_prob": 0,
+        "forecast_hour": "2026-12-20T13:00"
+      }
+    },
+    {
+      "home_team": "TB",
+      "away_team": "NO",
+      "home_name": "Tampa Bay Buccaneers",
+      "away_name": "New Orleans Saints",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "market_win_prob_home_fair": 0.720565125861786,
+      "market_spread": 6.5,
+      "market_total": 43.0,
+      "best_prices": {
+        "home_spread": {
+          "point": 6.5,
+          "price": -105,
+          "book": "BetUS"
+        },
+        "away_spread": {
+          "point": 6.5,
+          "price": -104,
+          "book": "DraftKings"
+        },
+        "over": {
+          "point": 42.5,
+          "price": -110,
+          "book": "Circa Sports"
+        },
+        "under": {
+          "point": 43.5,
+          "price": -117,
+          "book": "BetRivers"
+        },
+        "home_ml": -295,
+        "away_ml": 262,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 6.5,
+        "stale_books": []
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": 0.06253085226065185,
+        "rest_diff": 0.0,
+        "cpoe_diff": -1.4564913421873866,
+        "separation_diff": 0.4278865353241508,
+        "yac_oe_diff": 0.3569257816066294,
+        "ryoe_diff": 0.5391831898595232,
+        "elo_diff": 122.67597364178096,
+        "is_neutral_site": false
+      },
+      "spread_gap": -0.18830805785399551,
+      "total_gap": 0.22842342845742536,
+      "win_prob_gap": -0.03422074678478504,
+      "spread_flagged": false,
+      "total_flagged": false,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": "Starter unconfirmed: the feeds disagree on who is starting"
+      },
+      "fpi_home_prob": 0.775,
+      "injuries": {
+        "home": [
+          {
+            "player": "Antoine Winfield Jr.",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Alex Anzalone",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Anthony Nelson",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Bucky Irving",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Justin Skule",
+            "position": "OT",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Tyler Shough",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "Barion Brown",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Jalen Moreno-Cropper",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Kaden Elliss",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Pete Werner",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Charlie Smyth",
+            "position": "PK",
+            "status": "Questionable"
+          },
+          {
+            "player": "Quincy Riley",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Kelvin Banks Jr.",
+            "position": "OT",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 60.9,
+        "wind_mph": 7.0,
+        "precip_prob": 0,
+        "forecast_hour": "2026-12-20T13:00"
+      }
+    },
+    {
+      "home_team": "ARI",
+      "away_team": "NYJ",
+      "home_name": "Arizona Cardinals",
+      "away_name": "New York Jets",
+      "kickoff": "2026-12-20T21:05:00Z",
+      "market_win_prob_home_fair": 0.33324788515765186,
+      "market_spread": -5.0,
+      "market_total": 43.5,
+      "best_prices": {
+        "home_spread": {
+          "point": -5.0,
+          "price": -105,
+          "book": "LowVig.ag"
+        },
+        "away_spread": {
+          "point": -4.5,
+          "price": -110,
+          "book": "BetRivers"
+        },
+        "over": {
+          "point": 43.5,
+          "price": -105,
+          "book": "FanDuel"
+        },
+        "under": {
+          "point": 43.5,
+          "price": -107,
+          "book": "LowVig.ag"
+        },
+        "home_ml": 205,
+        "away_ml": -225,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": -5.0,
+        "stale_books": [
+          {
+            "book": "DraftKings",
+            "point": -4.5,
+            "price": -105,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "FanDuel",
+            "point": -4.5,
+            "price": -105,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "BetRivers",
+            "point": -4.5,
+            "price": -112,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "MyBookie.ag",
+            "point": -4.5,
+            "price": -110,
+            "value_side": "away",
+            "gap_pts": 0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.07236830828804838,
+        "rest_diff": 7.0,
+        "cpoe_diff": 1.5255023238976106,
+        "separation_diff": -0.32085132888650447,
+        "yac_oe_diff": 0.2289974963782898,
+        "ryoe_diff": -0.10545776790362363,
+        "elo_diff": -28.281434992099776,
+        "is_neutral_site": false
+      },
+      "spread_gap": 5.253385042465904,
+      "total_gap": -0.3768692780431877,
+      "win_prob_gap": 0.17452746918919376,
+      "spread_flagged": true,
+      "total_flagged": false,
+      "win_prob_flagged": true,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.386,
+      "injuries": {
+        "home": [
+          {
+            "player": "Jeremiyah Love",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Carson Beck",
+            "position": "QB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Bam Knight",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Cody Simon",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Eku Leota",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Max Melton",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jon Gaines II",
+            "position": "G",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Tyler Baron",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Max Mitchell",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Blake Freeland",
+            "position": "OL",
+            "status": "Out"
+          },
+          {
+            "player": "Anez Cooper",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "Adonai Mitchell",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Harrison Phillips",
+            "position": "DT",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 71.2,
+        "wind_mph": 5.1,
+        "precip_prob": 0,
+        "forecast_hour": "2026-12-20T16:00"
+      }
+    },
+    {
+      "home_team": "LA",
+      "away_team": "DAL",
+      "home_name": "Los Angeles Rams",
+      "away_name": "Dallas Cowboys",
+      "kickoff": "2026-12-20T21:25:00Z",
+      "market_win_prob_home_fair": 0.6296527337440538,
+      "market_spread": 3.5,
+      "market_total": 51.5,
+      "best_prices": {
+        "home_spread": {
+          "point": 3.0,
+          "price": -119,
+          "book": "LowVig.ag"
+        },
+        "away_spread": {
+          "point": 3.5,
+          "price": -110,
+          "book": "Fanatics"
+        },
+        "over": {
+          "point": 51.5,
+          "price": -107,
+          "book": "LowVig.ag"
+        },
+        "under": {
+          "point": 51.5,
+          "price": -107,
+          "book": "DraftKings"
+        },
+        "home_ml": -177,
+        "away_ml": 167,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 3.0,
+        "stale_books": [
+          {
+            "book": "DraftKings",
+            "point": 3.5,
+            "price": -102,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "Caesars",
+            "point": 3.5,
+            "price": -103,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "FanDuel",
+            "point": 3.5,
+            "price": -108,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "BetUS",
+            "point": 3.5,
+            "price": 100,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "BetMGM",
+            "point": 3.5,
+            "price": -105,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "Fanatics",
+            "point": 3.5,
+            "price": -110,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "Bovada",
+            "point": 3.5,
+            "price": -108,
+            "value_side": "away",
+            "gap_pts": 0.5
+          },
+          {
+            "book": "MyBookie.ag",
+            "point": 3.5,
+            "price": -110,
+            "value_side": "away",
+            "gap_pts": 0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.007496084178821805,
+        "rest_diff": -6.0,
+        "cpoe_diff": -1.4669378781615239,
+        "separation_diff": 0.12468137663690948,
+        "yac_oe_diff": 0.2761558448823951,
+        "ryoe_diff": 0.7989294491408179,
+        "elo_diff": 152.2364028075997,
+        "is_neutral_site": false
+      },
+      "spread_gap": 2.9226422645213157,
+      "total_gap": -4.3167826617905405,
+      "win_prob_gap": 0.059711622020558686,
+      "spread_flagged": true,
+      "total_flagged": true,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.689,
+      "injuries": {
+        "home": [
+          {
+            "player": "Warren McClendon Jr.",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Davante Adams",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Puka Nacua",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Omar Speights",
+            "position": "LB",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Josh Wallace",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Trent McDuffie",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Konata Mumpfield",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Kyren Williams",
+            "position": "RB",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "T.J. Bass",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "LT Overton",
+            "position": "DT",
+            "status": "Out"
+          },
+          {
+            "player": "KaVontae Turpin",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jake Ferguson",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jonathan Mingo",
+            "position": "WR",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "dome"
+      }
+    },
+    {
+      "home_team": "LV",
+      "away_team": "DEN",
+      "home_name": "Las Vegas Raiders",
+      "away_name": "Denver Broncos",
+      "kickoff": "2026-12-20T21:25:00Z",
+      "market_win_prob_home_fair": 0.2701119500130174,
+      "market_spread": -7.0,
+      "market_total": 45.0,
+      "best_prices": {
+        "home_spread": {
+          "point": -7.0,
+          "price": -110,
+          "book": "LowVig.ag"
+        },
+        "away_spread": {
+          "point": -6.5,
+          "price": -120,
+          "book": "FanDuel"
+        },
+        "over": {
+          "point": 44.5,
+          "price": -116,
+          "book": "FanDuel"
+        },
+        "under": {
+          "point": 45.5,
+          "price": -110,
+          "book": "Fanatics"
+        },
+        "home_ml": 265,
+        "away_ml": -305,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": -7.0,
+        "stale_books": [
+          {
+            "book": "FanDuel",
+            "point": -6.5,
+            "price": 100,
+            "value_side": "away",
+            "gap_pts": 0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": 0.04631553721187823,
+        "rest_diff": 0.0,
+        "cpoe_diff": 1.7216129444543844,
+        "separation_diff": -0.6363178951792805,
+        "yac_oe_diff": 0.41786479318672376,
+        "ryoe_diff": 0.4395036628356087,
+        "elo_diff": -276.78942038072137,
+        "is_neutral_site": false
+      },
+      "spread_gap": -2.1227400940333965,
+      "total_gap": -0.22842342845742536,
+      "win_prob_gap": -0.028694169689018778,
+      "spread_flagged": true,
+      "total_flagged": false,
+      "win_prob_flagged": false,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.172,
+      "injuries": {
+        "home": [
+          {
+            "player": "Jalen Nailor",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jack Bech",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Brock Bowers",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Darrell Luter Jr.",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Spencer Burford",
+            "position": "G",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Caleb Lohner",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Jonathon Cooper",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Devon Key",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Taylor Rapp",
+            "position": "S",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "dome"
+      }
+    },
+    {
+      "home_team": "MIN",
+      "away_team": "DET",
+      "home_name": "Minnesota Vikings",
+      "away_name": "Detroit Lions",
+      "kickoff": "2026-12-21T01:20:00Z",
+      "market_win_prob_home_fair": 0.6615236072493751,
+      "market_spread": 4.5,
+      "market_total": 45.0,
+      "best_prices": {
+        "home_spread": {
+          "point": 4.5,
+          "price": -104,
+          "book": "FanDuel"
+        },
+        "away_spread": {
+          "point": 4.5,
+          "price": -105,
+          "book": "LowVig.ag"
+        },
+        "over": {
+          "point": 44.5,
+          "price": -112,
+          "book": "Bovada"
+        },
+        "under": {
+          "point": 45.5,
+          "price": -113,
+          "book": "BetRivers"
+        },
+        "home_ml": -195,
+        "away_ml": 195,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 4.5,
+        "stale_books": []
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": -0.11378014637433548,
+        "rest_diff": 3.0,
+        "cpoe_diff": -0.09980494690146557,
+        "separation_diff": 0.007401562536396344,
+        "yac_oe_diff": -0.5193301139380847,
+        "ryoe_diff": -1.2394767829378144,
+        "elo_diff": 1.2708100192355687,
+        "is_neutral_site": false
+      },
+      "spread_gap": -3.629546265952582,
+      "total_gap": -1.4184495152386702,
+      "win_prob_gap": -0.1348311850271232,
+      "spread_flagged": true,
+      "total_flagged": false,
+      "win_prob_flagged": true,
+      "line_status": "open",
+      "qb_alert": {
+        "home": null,
+        "away": null
+      },
+      "fpi_home_prob": 0.499,
+      "injuries": {
+        "home": [
+          {
+            "player": "Gavin Bartholomew",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Andrew Van Ginkel",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Josh Oliver",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Myles Price",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "T.J. Hockenson",
+            "position": "TE",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Thomas Harper",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Giovanni Manu",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Devin Cochran",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Chuck Clark",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Blake Miller",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Joe Bachie",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Penei Sewell",
+            "position": "OT",
+            "status": "Out"
+          },
+          {
+            "player": "Sione Vaki",
+            "position": "RB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "dome"
+      }
+    },
+    {
+      "home_team": "KC",
+      "away_team": "NE",
+      "home_name": "Kansas City Chiefs",
+      "away_name": "New England Patriots",
+      "kickoff": "2026-12-22T01:15:00Z",
+      "market_win_prob_home_fair": 0.8277347114556418,
+      "market_spread": 10.5,
+      "market_total": 37.5,
+      "best_prices": {
+        "home_spread": {
+          "point": 10.5,
+          "price": -107,
+          "book": "BetRivers"
+        },
+        "away_spread": {
+          "point": 11.0,
+          "price": -108,
+          "book": "LowVig.ag"
+        },
+        "over": {
+          "point": 37.5,
+          "price": -104,
+          "book": "LowVig.ag"
+        },
+        "under": {
+          "point": 38.0,
+          "price": -112,
+          "book": "BetRivers"
+        },
+        "home_ml": -530,
+        "away_ml": 500,
+        "n_books": 12
+      },
+      "sharp_anchor": {
+        "book": "BetOnline.ag",
+        "spread": 11.0,
+        "stale_books": [
+          {
+            "book": "DraftKings",
+            "point": 10.5,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -0.5
+          },
+          {
+            "book": "FanDuel",
+            "point": 10.5,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -0.5
+          },
+          {
+            "book": "BetRivers",
+            "point": 10.5,
+            "price": -107,
+            "value_side": "home",
+            "gap_pts": -0.5
+          },
+          {
+            "book": "BetMGM",
+            "point": 10.5,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -0.5
+          },
+          {
+            "book": "Fanatics",
+            "point": 10.5,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -0.5
+          },
+          {
+            "book": "MyBookie.ag",
+            "point": 10.5,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -0.5
+          },
+          {
+            "book": "Bovada",
+            "point": 10.5,
+            "price": -110,
+            "value_side": "home",
+            "gap_pts": -0.5
+          }
+        ]
+      },
+      "coefficient_set": "full_ensemble",
+      "features": {
+        "ngs": true,
+        "elo": true,
+        "wind": false
+      },
+      "feature_values": {
+        "rating_diff": 0.012455670363324636,
+        "rest_diff": -3.0,
+        "cpoe_diff": -2.983044268925381,
+        "separation_diff": 0.14464255977238238,
+        "yac_oe_diff": 0.09973370987720515,
+        "ryoe_diff": 0.6389414949118866,
+        "elo_diff": 39.589635914845076,
+        "is_neutral_site": false
+      },
+      "spread_gap": -8.648193044716141,
+      "total_gap": 9.195164566790588,
+      "win_prob_gap": -0.2710983044408676,
+      "spread_flagged": true,
+      "total_flagged": true,
+      "win_prob_flagged": true,
+      "line_status": "open",
+      "qb_alert": {
+        "home": "Patrick Mahomes listed Questionable",
+        "away": "Tommy DeVito listed Questionable"
+      },
+      "fpi_home_prob": 0.859,
+      "injuries": {
+        "home": [
+          {
+            "player": "Melvin Smith Jr.",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "L'Jarius Sneed",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Patrick Mahomes",
+            "position": "QB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Omarr Norman-Lott",
+            "position": "DT",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Drake Maye",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "TreVeyon Henderson",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "A.J. Brown",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Harold Landry III",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Caleb Lomu",
+            "position": "OT",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Tommy DeVito",
+            "position": "QB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "injury_source": "nflverse+espn",
+      "weather": {
+        "roof": "outdoors",
+        "temp_f": 58.7,
+        "wind_mph": 22.6,
+        "precip_prob": 3,
+        "forecast_hour": "2026-12-21T20:00"
+      }
+    }
+  ]
+}
