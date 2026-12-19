@@ -1,6 +1,6 @@
 {
  "league": "nba",
- "generated_at": "2026-12-19T17:02:15Z",
+ "generated_at": "2026-12-19T23:02:13Z",
  "note": "Daily. The model is team-level: it has no injury or minutes layer, so late scratches and rest decisions are not in its price.",
  "slate": {
   "kind": "date",
@@ -104,7 +104,8 @@
     },
     "players_link": true
    },
-   "refusal": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 17:02:17.585717+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/cha.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/por.png"
   },
@@ -203,7 +204,7 @@
     },
     "players_link": true
    },
-   "refusal": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 17:02:17.590352+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+   "refusal": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 23:02:15.706853+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/atl.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/orl.png"
   },
@@ -303,7 +304,7 @@
     },
     "players_link": true
    },
-   "refusal": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 17:02:17.594873+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+   "refusal": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 23:02:15.710489+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/dal.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/chi.png"
   },
@@ -373,22 +374,17 @@
     },
     "players_link": true
    },
-   "refusal": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 17:02:17.640996+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+   "refusal": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 23:02:15.759505+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/den.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/lal.png"
   }
  ],
- "refusals": [
-  {
-   "scope": "league",
-   "reason": "Odds are 48 hours old: the last capture was 2026-12-17T16:45:42Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now."
-  }
- ],
+ "refusals": [],
  "freshness": {
-  "odds_captured_at": "2026-12-17T16:45:42Z",
+  "odds_captured_at": "2026-12-19T23:05:00Z",
   "credits": {
-   "as_of": "2026-12-19T17:01:44Z",
-   "remaining": 19820,
+   "as_of": "2026-12-19T23:01:45Z",
+   "remaining": 19814,
    "monthly": 20000
   },
   "latest_final": "2026-12-06 03:00:00+00:00"
@@ -567,7 +563,7 @@
  },
  "status": {
   "state": "degraded",
-  "games": 4,
+  "games": 3,
   "priced": 0,
   "tiers": {
    "play": 0,
@@ -575,7 +571,7 @@
    "coin_flip": 0,
    "no_edge": 0
   },
-  "started": 0,
+  "started": 1,
   "not_priced": [
    {
     "key": "no_line",
@@ -602,8 +598,10 @@
     "key": "started",
     "label": "Already kicked off",
     "note": "Never priced after kickoff.",
-    "games": 0,
-    "examples": []
+    "games": 1,
+    "examples": [
+     "POR @ CHA"
+    ]
    },
    {
     "key": "neutral",
@@ -616,31 +614,27 @@
     "key": "other",
     "label": "Other refusal",
     "note": "The reason is on the game.",
-    "games": 4,
+    "games": 3,
     "examples": [
-     "POR @ CHA",
      "ORL @ ATL",
-     "CHI @ DAL"
+     "CHI @ DAL",
+     "LAL @ DEN"
     ]
    }
   ],
-  "refusals": 1,
-  "reason": "Odds are 48 hours old: the last capture was 2026-12-17T16:45:42Z, and captures run at least daily in season, so the capture job has stopped. Market prices and tiers below are from then, not now.",
+  "refusals": 0,
+  "reason": null,
   "game_refusals": [
    {
-    "reason": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 17:02:17.585717+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+    "reason": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 23:02:15.706853+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
     "games": 1
    },
    {
-    "reason": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 17:02:17.590352+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+    "reason": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 23:02:15.710489+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
     "games": 1
    },
    {
-    "reason": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 17:02:17.594873+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
-    "games": 1
-   },
-   {
-    "reason": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 17:02:17.640996+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
+    "reason": "StaleResults: 81 regular-season game(s) tipped more than 6:00:00 before 2026-12-19 23:02:15.759505+00:00 and are not final in the 2027 file (latest 2026-12-19 01:00:00+00:00). The snapshot is behind; re-pull it before pricing.",
     "games": 1
    }
   ]
