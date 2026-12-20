@@ -1,6 +1,6 @@
 {
  "league": "nhl",
- "generated_at": "2026-12-19T23:02:11Z",
+ "generated_at": "2026-12-20T02:02:24Z",
  "note": "Daily. Ratings reset every season, so early-season prices carry little information by design.",
  "slate": {
   "kind": "date",
@@ -377,7 +377,8 @@
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
-   "refusal": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.689420+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/tor.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/tb.png"
   },
@@ -469,7 +470,8 @@
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
-   "refusal": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.693458+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/stl.png"
   },
@@ -537,7 +539,8 @@
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
-   "refusal": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.697869+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cbj.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/la.png"
   },
@@ -624,7 +627,8 @@
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
-   "refusal": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.685808+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/min.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/mtl.png"
   },
@@ -693,7 +697,7 @@
       "more": 2,
       "counts": {
        "Injured Reserve": 4,
-       "Day-To-Day": 1
+       "Out": 1
       }
      },
      "counts_only": false
@@ -711,7 +715,8 @@
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
-   "refusal": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.678785+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
+   "refusal": null,
+   "started": true,
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wpg.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/dal.png"
   },
@@ -803,7 +808,7 @@
     },
     "key_player_note": "No automated goalie feed yet: a starter is flagged only when entered by hand."
    },
-   "refusal": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.703044+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
+   "refusal": "StaleResults: 93 game(s) started more than 6:00:00 before 2026-12-20 02:02:27.594966+00:00 and are not final in the 2027 pull (latest 2026-12-19 18:00:00+00:00). Re-pull before pricing.",
    "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/van.png",
    "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/sj.png"
   }
@@ -812,8 +817,8 @@
  "freshness": {
   "odds_captured_at": "2026-12-19T17:05:00Z",
   "credits": {
-   "as_of": "2026-12-19T23:01:45Z",
-   "remaining": 19814,
+   "as_of": "2026-12-20T02:02:01Z",
+   "remaining": 19811,
    "monthly": 20000
   },
   "latest_final": "2026-12-06 03:00:00+00:00"
@@ -1001,7 +1006,7 @@
  },
  "status": {
   "state": "degraded",
-  "games": 6,
+  "games": 1,
   "priced": 0,
   "tiers": {
    "play": 0,
@@ -1009,7 +1014,7 @@
    "coin_flip": 0,
    "no_edge": 0
   },
-  "started": 3,
+  "started": 8,
   "not_priced": [
    {
     "key": "no_line",
@@ -1036,7 +1041,7 @@
     "key": "started",
     "label": "Already kicked off",
     "note": "Never priced after kickoff.",
-    "games": 3,
+    "games": 8,
     "examples": [
      "BOS @ NJD",
      "CGY @ FLA",
@@ -1054,11 +1059,9 @@
     "key": "other",
     "label": "Other refusal",
     "note": "The reason is on the game.",
-    "games": 6,
+    "games": 1,
     "examples": [
-     "TBL @ TOR",
-     "STL @ WSH",
-     "LAK @ CBJ"
+     "SJS @ VAN"
     ]
    }
   ],
@@ -1066,27 +1069,7 @@
   "reason": null,
   "game_refusals": [
    {
-    "reason": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.689420+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
-    "games": 1
-   },
-   {
-    "reason": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.693458+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
-    "games": 1
-   },
-   {
-    "reason": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.697869+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
-    "games": 1
-   },
-   {
-    "reason": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.685808+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
-    "games": 1
-   },
-   {
-    "reason": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.678785+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
-    "games": 1
-   },
-   {
-    "reason": "StaleResults: 92 game(s) started more than 6:00:00 before 2026-12-19 23:02:13.703044+00:00 and are not final in the 2027 pull (latest 2026-12-19 17:00:00+00:00). Re-pull before pricing.",
+    "reason": "StaleResults: 93 game(s) started more than 6:00:00 before 2026-12-20 02:02:27.594966+00:00 and are not final in the 2027 pull (latest 2026-12-19 18:00:00+00:00). Re-pull before pricing.",
     "games": 1
    }
   ]
